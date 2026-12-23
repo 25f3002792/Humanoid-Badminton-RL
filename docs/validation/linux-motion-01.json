@@ -1,0 +1,32 @@
+{
+  "mode": "motion",
+  "success": true,
+  "failure": null,
+  "simulated_seconds": 20.00000000000146,
+  "requested_seconds": 20.0,
+  "wall_seconds": 20.000157192000188,
+  "setup_seconds": 1.6124947220005197,
+  "realtime_factor": 0.9999921404618365,
+  "control_steps": 1000,
+  "mean_control_compute_ms": 4.287472001999959,
+  "p95_control_compute_ms": 5.839008200337048,
+  "min_pelvis_height": 0.7504497516197952,
+  "max_tilt_deg": 11.997916767797287,
+  "mean_joint_rmse_rad": 0.10221409984443498,
+  "root_height_rmse_m": 0.015291581755348796,
+  "final_xy": [
+    2.6307891686693616,
+    1.0398952029948505
+  ],
+  "saturation_fraction": 0.098762,
+  "mujoco_warnings": {},
+  "python": "3.12.16",
+  "torch": "2.6.0+cu126",
+  "mujoco": "3.3.7",
+  "numpy": "2.2.6",
+  "device": "cpu",
+  "torch_threads": 1,
+  "viewer": true,
+  "video": false,
+  "realtime": true
+}

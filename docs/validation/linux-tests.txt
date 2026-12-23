@@ -1,0 +1,16 @@
+...................                                                      [100%]
+=============================== warnings summary ===============================
+tests/test_env.py::test_gym_api_and_deterministic_seed[balance]
+tests/test_env.py::test_gym_api_and_deterministic_seed[intercept]
+tests/test_env.py::test_gym_api_and_deterministic_seed[return]
+  /mnt/d/Projects/Humanoid-Badminton-RL/badminton_humanoid/.venv-twist/lib/python3.12/site-packages/gymnasium/utils/env_checker.py:311: UserWarning: [33mWARN: A Box observation space minimum value is -infinity. This is probably too low.[0m
+    logger.warn(
+
+tests/test_env.py::test_gym_api_and_deterministic_seed[balance]
+tests/test_env.py::test_gym_api_and_deterministic_seed[intercept]
+tests/test_env.py::test_gym_api_and_deterministic_seed[return]
+  /mnt/d/Projects/Humanoid-Badminton-RL/badminton_humanoid/.venv-twist/lib/python3.12/site-packages/gymnasium/utils/env_checker.py:315: UserWarning: [33mWARN: A Box observation space maximum value is infinity. This is probably too high.[0m
+    logger.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+19 passed, 6 warnings in 18.99s

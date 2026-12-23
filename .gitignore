@@ -1,7 +1,14 @@
 .venv/
+.venv-twist/
+.cache/
+assets/g1/
+assets/twist_general_motion_tracker.pt
+assets/motions/*.pkl
 __pycache__/
 *.pyc
 .pytest_cache/
 *.egg-info/
 runs/
 results/
+
+.venv-twist-windows-backup/
