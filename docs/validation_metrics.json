@@ -1,0 +1,59 @@
+{
+  "smoke_intercept": {
+    "task": "intercept",
+    "episodes": 10,
+    "seed_start": 10000,
+    "seed_end": 10009,
+    "policy": "runs/smoke_transfer",
+    "randomize": false,
+    "feed_spread": 0.03,
+    "hit_rate": 0.0,
+    "net_clear_rate": 0.0,
+    "success_rate": 0.0,
+    "fall_rate": 0.0,
+    "mean_episode_seconds": 0.8988000000000007,
+    "mean_raw_reward": -1.746228418657185,
+    "mean_legal_landing_error_m": null,
+    "outcomes": {
+      "miss_or_out": 10
+    }
+  },
+  "zero_balance": {
+    "task": "balance",
+    "episodes": 10,
+    "seed_start": 10000,
+    "seed_end": 10009,
+    "policy": "zero",
+    "randomize": false,
+    "feed_spread": 0.03,
+    "hit_rate": 0.0,
+    "net_clear_rate": 0.0,
+    "success_rate": 0.0,
+    "fall_rate": 1.0,
+    "mean_episode_seconds": 1.730000000000001,
+    "mean_raw_reward": -3.7464394839217214,
+    "mean_legal_landing_error_m": null,
+    "outcomes": {
+      "fall": 10
+    }
+  },
+  "smoke_balance": {
+    "task": "balance",
+    "episodes": 10,
+    "seed_start": 10000,
+    "seed_end": 10009,
+    "policy": "runs/smoke_final",
+    "randomize": false,
+    "feed_spread": 0.03,
+    "hit_rate": 0.0,
+    "net_clear_rate": 0.0,
+    "success_rate": 0.0,
+    "fall_rate": 1.0,
+    "mean_episode_seconds": 1.6438000000000013,
+    "mean_raw_reward": -3.8171990760544774,
+    "mean_legal_landing_error_m": null,
+    "outcomes": {
+      "fall": 10
+    }
+  }
+}
