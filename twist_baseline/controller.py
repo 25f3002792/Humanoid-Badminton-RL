@@ -121,12 +121,14 @@ def pd_control(target, data):
 class Controller:
     """Headless simulator used by the demo. Each instance owns its physics and history."""
 
-    def __init__(self, checkpoint=CHECKPOINT, *, weights=None):
+    def __init__(self, checkpoint=CHECKPOINT, *, weights=None, model=None):
         if weights is None:
             weights = FrozenPolicy(checkpoint)
         elif checkpoint != CHECKPOINT:
             raise ValueError("Supply a checkpoint or preloaded weights")
-        self.model = mujoco.MjModel.from_xml_path(str(ROOT / "assets/g1/g1_sim2sim_with_wrist_roll.xml"))
+        if model is None:
+            model = mujoco.MjModel.from_xml_path(str(ROOT / "assets/g1/g1_sim2sim_with_wrist_roll.xml"))
+        self.model = model
         self.model.opt.timestep = 0.001
         self.data = mujoco.MjData(self.model)
         actual = [self.model.joint(i).name for i in range(1, self.model.njnt)]

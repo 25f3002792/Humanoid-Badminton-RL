@@ -1,3 +1,23 @@
+# Phase 3 G1 racket feasibility
+
+**36 tests passed** in 27.25 s on the WSL laptop, including all 26 prior tests,
+CUDA parity and ten new G1 court cases. The six Gymnasium observation-bound
+warnings are the existing advisories. Original standing (15 s) and mocap (20 s)
+trajectory CSVs matched Phase 1 byte for byte. All 97 pinned manifest files
+matched SHA-256, including the frozen checkpoint.
+
+The 6 s nominal return reproduced every archived reference, robot and shuttle sample
+in the isolated WSLg viewer and offscreen video runs. The verified MP4 contains
+300 frames at 640 × 480 and 50 fps.
+
+The court-only simulator at the original world poses reproduced the original
+root XYZ and all 25 joint angles at every recorded frame exactly. Own-half
+paired tests passed with and without the payload. With the 96° grip, two feeds
+cleared the net and landed in the opponent's singles court. One missed.
+The [experiment report](docs/swing_feasibility.md) gives the measurements,
+all failed grip/feed combinations, commands and physical assumptions. The
+[run records](docs/validation/phase3/experiments.json) include per-episode latency.
+
 # Phase 2 G1 controller validation
 
 On 23 December 2026 the WSL laptop reproduced the Phase 1 Linux standing and

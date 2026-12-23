@@ -1,0 +1,1739 @@
+{
+  "contact-nominal": {
+    "mode": "contact",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 6.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7797687075541894,
+    "max_tilt_deg": 6.001962465129917,
+    "mean_joint_rmse_rad": 0.06336057185428275,
+    "root_height_rmse_m": 0.01150498565719354,
+    "saturation_fraction": 0.030206666666666666,
+    "control_mean_ms": 2.850385469998097,
+    "control_p95_ms": 3.367271602655819,
+    "max_foot_xy_drift_m": [
+      0.01618812733518634,
+      0.0191778908513157
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922612364907937,
+      0.45413858797365647
+    ],
+    "supported_frame_fraction": [
+      0.9966666666666667,
+      0.9966666666666667
+    ],
+    "face_center_rmse_m": 0.08435330168723244,
+    "mean_face_normal_error_deg": 3.95227207113567,
+    "peak_face_speed_m_s": 3.967935765371823,
+    "recovery_max_tilt_deg": 4.290218840455916,
+    "recovery_min_height_m": 0.7807122614360292,
+    "recovery_xy_excursion_m": 0.0021487494032888022,
+    "feed": {
+      "release": 2.35,
+      "position": [
+        -1.41834,
+        -0.77396,
+        0.80759
+      ],
+      "velocity": [
+        -2.0133,
+        0.0,
+        1.48186
+      ]
+    },
+    "hit": {
+      "time": 2.600001325423192,
+      "point": [
+        -1.8935201243971431,
+        -0.77396,
+        0.8616384813299699
+      ],
+      "normal": [
+        0.5589310458982633,
+        -0.3812038249982031,
+        -0.7363964487542106
+      ],
+      "incoming": [
+        -1.7999968403961475,
+        0.0,
+        -1.0000129467573715
+      ],
+      "outgoing": [
+        0.3422244507997285,
+        -1.4610441774334704,
+        -3.8224078787602074
+      ],
+      "surface": [
+        3.872787962698798,
+        0.3552909128870925,
+        0.23026631140380663
+      ]
+    },
+    "net": null,
+    "landing": {
+      "time": 2.796639811979869,
+      "point": [
+        -1.8322853217273396,
+        -1.035387118044703,
+        0.0
+      ],
+      "region": "own"
+    },
+    "legal_return": false
+  },
+  "contact-offset": {
+    "mode": "contact",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 6.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7797687075541894,
+    "max_tilt_deg": 6.001962465129917,
+    "mean_joint_rmse_rad": 0.06336057185428275,
+    "root_height_rmse_m": 0.01150498565719354,
+    "saturation_fraction": 0.030206666666666666,
+    "control_mean_ms": 2.417704003134228,
+    "control_p95_ms": 2.9767920008453075,
+    "max_foot_xy_drift_m": [
+      0.01618812733518634,
+      0.0191778908513157
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922612364907937,
+      0.45413858797365647
+    ],
+    "supported_frame_fraction": [
+      0.9966666666666667,
+      0.9966666666666667
+    ],
+    "face_center_rmse_m": 0.08435330168723244,
+    "mean_face_normal_error_deg": 3.95227207113567,
+    "peak_face_speed_m_s": 3.967935765371823,
+    "recovery_max_tilt_deg": 4.290218840455916,
+    "recovery_min_height_m": 0.7807122614360292,
+    "recovery_xy_excursion_m": 0.0021487494032888022,
+    "feed": {
+      "release": 2.35,
+      "position": [
+        -1.41834,
+        -0.73396,
+        0.80759
+      ],
+      "velocity": [
+        -2.0133,
+        0.0,
+        1.48186
+      ]
+    },
+    "hit": {
+      "time": 2.591871565064405,
+      "point": [
+        -1.8788596910552628,
+        -0.73396,
+        0.8694581600641665
+      ],
+      "normal": [
+        0.5226577802612804,
+        -0.40367651518095743,
+        -0.7509155184331386
+      ],
+      "incoming": [
+        -1.8065890251515413,
+        0.0,
+        -0.9237767824526258
+      ],
+      "outgoing": [
+        -0.1693750031562331,
+        -1.2645078213014915,
+        -3.276003157994228
+      ],
+      "surface": [
+        3.599872031022237,
+        0.4391208682183277,
+        0.2856809391121029
+      ]
+    },
+    "net": null,
+    "landing": {
+      "time": 2.809971817050698,
+      "point": [
+        -1.9125136784055163,
+        -0.9852115390663856,
+        0.0
+      ],
+      "region": "own"
+    },
+    "legal_return": false
+  },
+  "contact-wide": {
+    "mode": "contact",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 6.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7797687075541894,
+    "max_tilt_deg": 6.001962465129917,
+    "mean_joint_rmse_rad": 0.06336057185428275,
+    "root_height_rmse_m": 0.01150498565719354,
+    "saturation_fraction": 0.030206666666666666,
+    "control_mean_ms": 2.4003077100011674,
+    "control_p95_ms": 2.8235983014383237,
+    "max_foot_xy_drift_m": [
+      0.01618812733518634,
+      0.0191778908513157
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922612364907937,
+      0.45413858797365647
+    ],
+    "supported_frame_fraction": [
+      0.9966666666666667,
+      0.9966666666666667
+    ],
+    "face_center_rmse_m": 0.08435330168723244,
+    "mean_face_normal_error_deg": 3.95227207113567,
+    "peak_face_speed_m_s": 3.967935765371823,
+    "recovery_max_tilt_deg": 4.290218840455916,
+    "recovery_min_height_m": 0.7807122614360292,
+    "recovery_xy_excursion_m": 0.0021487494032888022,
+    "feed": {
+      "release": 2.35,
+      "position": [
+        -1.41834,
+        -0.42396,
+        0.80759
+      ],
+      "velocity": [
+        -2.0133,
+        0.0,
+        1.48186
+      ]
+    },
+    "hit": null,
+    "net": null,
+    "landing": {
+      "time": 2.94696765807357,
+      "point": [
+        -2.458632257068732,
+        -0.42396,
+        0.0
+      ],
+      "region": "own"
+    },
+    "legal_return": false
+  },
+  "flight-clear": {
+    "mode": "flight",
+    "racket": false,
+    "amplitude": 1.0,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 3.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7802266985173851,
+    "max_tilt_deg": 5.387948558256076,
+    "mean_joint_rmse_rad": 0.06297063227842327,
+    "root_height_rmse_m": 0.01128164544586549,
+    "saturation_fraction": 0.061906666666666665,
+    "control_mean_ms": 3.321899352619463,
+    "control_p95_ms": 4.923706450063036,
+    "max_foot_xy_drift_m": [
+      0.016093959680372794,
+      0.0187148337049697
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.29271217180127596,
+      0.4471479609769063
+    ],
+    "supported_frame_fraction": [
+      0.9933333333333333,
+      0.9933333333333333
+    ],
+    "feed": {
+      "release": 0,
+      "position": [
+        -2,
+        0,
+        1.3
+      ],
+      "velocity": [
+        5,
+        0,
+        4
+      ]
+    },
+    "hit": null,
+    "net": {
+      "time": 0.5177737822739763,
+      "point": [
+        0.0,
+        0.0,
+        1.7668480988235618
+      ],
+      "clearance_m": 0.24284809882356173,
+      "clear": true
+    },
+    "landing": {
+      "time": 1.0262014815204485,
+      "point": [
+        1.265093338384308,
+        0.0,
+        0.0
+      ],
+      "region": "opponent"
+    },
+    "legal_return": false
+  },
+  "flight-net": {
+    "mode": "flight",
+    "racket": false,
+    "amplitude": 1.0,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 3.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7802266985173851,
+    "max_tilt_deg": 5.387948558256076,
+    "mean_joint_rmse_rad": 0.06297063227842327,
+    "root_height_rmse_m": 0.01128164544586549,
+    "saturation_fraction": 0.061906666666666665,
+    "control_mean_ms": 2.7026505865918202,
+    "control_p95_ms": 3.3445717003814925,
+    "max_foot_xy_drift_m": [
+      0.016093959680372794,
+      0.0187148337049697
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.29271217180127596,
+      0.4471479609769063
+    ],
+    "supported_frame_fraction": [
+      0.9933333333333333,
+      0.9933333333333333
+    ],
+    "feed": {
+      "release": 0,
+      "position": [
+        -2,
+        0,
+        1.3
+      ],
+      "velocity": [
+        5,
+        0,
+        0
+      ]
+    },
+    "hit": null,
+    "net": {
+      "time": 0.5132499592745345,
+      "point": [
+        0.0,
+        0.0,
+        0.20353280626917208
+      ],
+      "clearance_m": -1.3204671937308279,
+      "clear": false
+    },
+    "landing": null,
+    "legal_return": false
+  },
+  "lift-motion": {
+    "mode": "motion",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -3.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 20.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7474806959834127,
+    "max_tilt_deg": 12.051322982812213,
+    "mean_joint_rmse_rad": 0.09735852949307079,
+    "root_height_rmse_m": 0.01376800838389201,
+    "saturation_fraction": 0.046552,
+    "control_mean_ms": 1.976532809827404,
+    "control_p95_ms": 2.7364297015992634,
+    "max_foot_xy_drift_m": [
+      2.735058523699081,
+      2.2420911904208305
+    ],
+    "max_loaded_contact_slip_m_s": [
+      1.0848825087780072,
+      0.8468093546656014
+    ],
+    "supported_frame_fraction": [
+      0.659,
+      0.71
+    ],
+    "face_center_rmse_m": 1.5755852070971113,
+    "mean_face_normal_error_deg": 74.48164550573989,
+    "peak_face_speed_m_s": 4.7041088584582536,
+    "grip": {
+      "pos": [
+        0.045,
+        0,
+        0
+      ],
+      "quat": [
+        0.7061377159181262,
+        0.037007109559268,
+        -0.037007109559268,
+        -0.7061377159181262
+      ],
+      "mass": 0.085,
+      "rim_mass_fraction": 0.35294117647058826
+    }
+  },
+  "lift-nominal": {
+    "mode": "contact",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 6.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7797686931914779,
+    "max_tilt_deg": 6.001893091496094,
+    "mean_joint_rmse_rad": 0.06336026708214229,
+    "root_height_rmse_m": 0.011504963610172664,
+    "saturation_fraction": 0.030426666666666668,
+    "control_mean_ms": 2.563612710000598,
+    "control_p95_ms": 3.1721546486551233,
+    "max_foot_xy_drift_m": [
+      0.01618826756273971,
+      0.01917812420302612
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922613333824475,
+      0.45413513282469775
+    ],
+    "supported_frame_fraction": [
+      0.9966666666666667,
+      0.9966666666666667
+    ],
+    "face_center_rmse_m": 0.08435274233487544,
+    "mean_face_normal_error_deg": 4.043289912756472,
+    "peak_face_speed_m_s": 3.9669532392393703,
+    "recovery_max_tilt_deg": 4.290233372016749,
+    "recovery_min_height_m": 0.7807122658512543,
+    "recovery_xy_excursion_m": 0.002148456447592872,
+    "grip": {
+      "pos": [
+        0.045,
+        0,
+        0
+      ],
+      "quat": [
+        0.7061377159181262,
+        0.037007109559268,
+        -0.037007109559268,
+        -0.7061377159181262
+      ],
+      "mass": 0.085,
+      "rim_mass_fraction": 0.35294117647058826
+    },
+    "feed": {
+      "release": 2.35,
+      "position": [
+        -1.41834,
+        -0.77396,
+        0.80759
+      ],
+      "velocity": [
+        -2.0133,
+        0.0,
+        1.48186
+      ]
+    },
+    "hit": {
+      "time": 2.5999962120078806,
+      "point": [
+        -1.8935109192571846,
+        -0.77396,
+        0.8616435832226192
+      ],
+      "normal": [
+        0.740864682978916,
+        0.07013953496659756,
+        0.6679820110970203
+      ],
+      "incoming": [
+        -1.8000010099309194,
+        0.0,
+        -0.9999651005373295
+      ],
+      "outgoing": [
+        4.932571000688516,
+        0.6373896351156162,
+        5.070289150787357
+      ],
+      "surface": [
+        3.8718090269718353,
+        0.3552788083789951,
+        0.23004022846805383
+      ]
+    },
+    "net": {
+      "time": 3.102295647847704,
+      "point": [
+        0.0,
+        -0.5292794401572106,
+        1.743218954150255
+      ],
+      "clearance_m": 0.21470706384071803,
+      "clear": true
+    },
+    "landing": {
+      "time": 3.665880486919631,
+      "point": [
+        1.3717428913978225,
+        -0.35202204215960364,
+        0.0
+      ],
+      "region": "opponent"
+    },
+    "legal_return": true
+  },
+  "lift-offset": {
+    "mode": "contact",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 6.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7797686931914779,
+    "max_tilt_deg": 6.001893091496094,
+    "mean_joint_rmse_rad": 0.06336026708214229,
+    "root_height_rmse_m": 0.011504963610172664,
+    "saturation_fraction": 0.030426666666666668,
+    "control_mean_ms": 2.811139716704929,
+    "control_p95_ms": 3.7001520983722007,
+    "max_foot_xy_drift_m": [
+      0.01618826756273971,
+      0.01917812420302612
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922613333824475,
+      0.45413513282469775
+    ],
+    "supported_frame_fraction": [
+      0.9966666666666667,
+      0.9966666666666667
+    ],
+    "face_center_rmse_m": 0.08435274233487544,
+    "mean_face_normal_error_deg": 4.043289912756472,
+    "peak_face_speed_m_s": 3.9669532392393703,
+    "recovery_max_tilt_deg": 4.290233372016749,
+    "recovery_min_height_m": 0.7807122658512543,
+    "recovery_xy_excursion_m": 0.002148456447592872,
+    "grip": {
+      "pos": [
+        0.045,
+        0,
+        0
+      ],
+      "quat": [
+        0.7061377159181262,
+        0.037007109559268,
+        -0.037007109559268,
+        -0.7061377159181262
+      ],
+      "mass": 0.085,
+      "rim_mass_fraction": 0.35294117647058826
+    },
+    "feed": {
+      "release": 2.35,
+      "position": [
+        -1.41834,
+        -0.73396,
+        0.80759
+      ],
+      "velocity": [
+        -2.0133,
+        0.0,
+        1.48186
+      ]
+    },
+    "hit": {
+      "time": 2.6005740115205063,
+      "point": [
+        -1.8945507245843127,
+        -0.73396,
+        0.861063116096469
+      ],
+      "normal": [
+        0.7393717706853155,
+        0.07231545136011949,
+        0.6694026144318854
+      ],
+      "incoming": [
+        -1.7995296756392893,
+        0.0,
+        -1.0053707283745987
+      ],
+      "outgoing": [
+        4.680757737981678,
+        0.6338149870462845,
+        4.861666003264675
+      ],
+      "surface": [
+        3.6728038555576865,
+        0.34550803867988716,
+        0.1869459466115586
+      ]
+    },
+    "net": {
+      "time": 3.129393901352157,
+      "point": [
+        0.0,
+        -0.47742148419150965,
+        1.6472819190095407
+      ],
+      "clearance_m": 0.11921209652135079,
+      "clear": true
+    },
+    "landing": {
+      "time": 3.6437588178562375,
+      "point": [
+        1.210548412770586,
+        -0.3135027835219193,
+        0.0
+      ],
+      "region": "opponent"
+    },
+    "legal_return": true
+  },
+  "lift-stand": {
+    "mode": "stand",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -3.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 15.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7794491001112911,
+    "max_tilt_deg": 6.001893004282166,
+    "mean_joint_rmse_rad": 0.06469545098880151,
+    "root_height_rmse_m": 0.012107165648279692,
+    "saturation_fraction": 0.027352,
+    "control_mean_ms": 2.3490270575081618,
+    "control_p95_ms": 2.6442764441526374,
+    "max_foot_xy_drift_m": [
+      0.016188267562738806,
+      0.018212678006701538
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.29226133338244803,
+      0.45413513282469753
+    ],
+    "supported_frame_fraction": [
+      0.9986666666666667,
+      0.9986666666666667
+    ],
+    "face_center_rmse_m": 0.09655186993207977,
+    "mean_face_normal_error_deg": 4.4315193304565215,
+    "peak_face_speed_m_s": 1.558470082227326,
+    "grip": {
+      "pos": [
+        0.045,
+        0,
+        0
+      ],
+      "quat": [
+        0.7061377159181262,
+        0.037007109559268,
+        -0.037007109559268,
+        -0.7061377159181262
+      ],
+      "mass": 0.085,
+      "rim_mass_fraction": 0.35294117647058826
+    }
+  },
+  "lift-swing": {
+    "mode": "swing",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 6.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7797686931914779,
+    "max_tilt_deg": 6.001893091496094,
+    "mean_joint_rmse_rad": 0.06336026708214229,
+    "root_height_rmse_m": 0.011504963610172664,
+    "saturation_fraction": 0.030426666666666668,
+    "control_mean_ms": 2.5827959900137407,
+    "control_p95_ms": 3.3208551499228633,
+    "max_foot_xy_drift_m": [
+      0.01618826756273971,
+      0.01917812420302612
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922613333824475,
+      0.45413513282469775
+    ],
+    "supported_frame_fraction": [
+      0.9966666666666667,
+      0.9966666666666667
+    ],
+    "face_center_rmse_m": 0.08435274233487544,
+    "mean_face_normal_error_deg": 4.043289912756472,
+    "peak_face_speed_m_s": 3.9669532392393703,
+    "recovery_max_tilt_deg": 4.290233372016749,
+    "recovery_min_height_m": 0.7807122658512543,
+    "recovery_xy_excursion_m": 0.002148456447592872,
+    "grip": {
+      "pos": [
+        0.045,
+        0,
+        0
+      ],
+      "quat": [
+        0.7061377159181262,
+        0.037007109559268,
+        -0.037007109559268,
+        -0.7061377159181262
+      ],
+      "mass": 0.085,
+      "rim_mass_fraction": 0.35294117647058826
+    }
+  },
+  "lift-wide": {
+    "mode": "contact",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 6.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7797686931914779,
+    "max_tilt_deg": 6.001893091496094,
+    "mean_joint_rmse_rad": 0.06336026708214229,
+    "root_height_rmse_m": 0.011504963610172664,
+    "saturation_fraction": 0.030426666666666668,
+    "control_mean_ms": 2.6375799867855676,
+    "control_p95_ms": 3.4830528999009402,
+    "max_foot_xy_drift_m": [
+      0.01618826756273971,
+      0.01917812420302612
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922613333824475,
+      0.45413513282469775
+    ],
+    "supported_frame_fraction": [
+      0.9966666666666667,
+      0.9966666666666667
+    ],
+    "face_center_rmse_m": 0.08435274233487544,
+    "mean_face_normal_error_deg": 4.043289912756472,
+    "peak_face_speed_m_s": 3.9669532392393703,
+    "recovery_max_tilt_deg": 4.290233372016749,
+    "recovery_min_height_m": 0.7807122658512543,
+    "recovery_xy_excursion_m": 0.002148456447592872,
+    "grip": {
+      "pos": [
+        0.045,
+        0,
+        0
+      ],
+      "quat": [
+        0.7061377159181262,
+        0.037007109559268,
+        -0.037007109559268,
+        -0.7061377159181262
+      ],
+      "mass": 0.085,
+      "rim_mass_fraction": 0.35294117647058826
+    },
+    "feed": {
+      "release": 2.35,
+      "position": [
+        -1.41834,
+        -0.42396,
+        0.80759
+      ],
+      "velocity": [
+        -2.0133,
+        0.0,
+        1.48186
+      ]
+    },
+    "hit": null,
+    "net": null,
+    "landing": {
+      "time": 2.94696765807357,
+      "point": [
+        -2.458632257068732,
+        -0.42396,
+        0.0
+      ],
+      "region": "own"
+    },
+    "legal_return": false
+  },
+  "motion-0-1": {
+    "mode": "motion",
+    "racket": false,
+    "amplitude": 1,
+    "origin": [
+      0.49070802330970764,
+      1.6854079961776733
+    ],
+    "heading_rad": 0.0,
+    "seconds": 20.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7504497516197952,
+    "max_tilt_deg": 11.997916767797287,
+    "mean_joint_rmse_rad": 0.102214099844435,
+    "root_height_rmse_m": 0.015291581755348796,
+    "saturation_fraction": 0.098762,
+    "control_mean_ms": 2.1009026051433466,
+    "control_p95_ms": 3.0425435964389176,
+    "max_foot_xy_drift_m": [
+      2.7362990711735473,
+      2.185234000655732
+    ],
+    "max_loaded_contact_slip_m_s": [
+      1.0618024383241802,
+      1.0395700412957758
+    ],
+    "supported_frame_fraction": [
+      0.633,
+      0.692
+    ]
+  },
+  "motion-1-1": {
+    "mode": "motion",
+    "racket": true,
+    "amplitude": 1,
+    "origin": [
+      0.49070802330970764,
+      1.6854079961776733
+    ],
+    "heading_rad": 0.0,
+    "seconds": 20.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7479445039620272,
+    "max_tilt_deg": 12.068128791518605,
+    "mean_joint_rmse_rad": 0.09732601458162947,
+    "root_height_rmse_m": 0.013776077037060923,
+    "saturation_fraction": 0.046616,
+    "control_mean_ms": 1.981827195002552,
+    "control_p95_ms": 2.739090048362413,
+    "max_foot_xy_drift_m": [
+      2.7376437617883314,
+      2.22125026523785
+    ],
+    "max_loaded_contact_slip_m_s": [
+      1.070144712439698,
+      0.867821842929201
+    ],
+    "supported_frame_fraction": [
+      0.661,
+      0.712
+    ],
+    "face_center_rmse_m": 1.5769151820675467,
+    "mean_face_normal_error_deg": 27.69692747838964,
+    "peak_face_speed_m_s": 4.703887199760234
+  },
+  "open-motion": {
+    "mode": "motion",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -3.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 20.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7476006993717708,
+    "max_tilt_deg": 12.318139350691549,
+    "mean_joint_rmse_rad": 0.09742454913381637,
+    "root_height_rmse_m": 0.013806149839575592,
+    "saturation_fraction": 0.046572,
+    "control_mean_ms": 1.8469281610341568,
+    "control_p95_ms": 2.3658251960114285,
+    "max_foot_xy_drift_m": [
+      2.755660960904691,
+      2.22569620811236
+    ],
+    "max_loaded_contact_slip_m_s": [
+      1.7740569186320858,
+      1.0216589245148795
+    ],
+    "supported_frame_fraction": [
+      0.663,
+      0.712
+    ],
+    "face_center_rmse_m": 1.5915807249331217,
+    "mean_face_normal_error_deg": 77.60625994830284,
+    "peak_face_speed_m_s": 4.696511750765297,
+    "grip": {
+      "pos": [
+        0.045,
+        0,
+        0
+      ],
+      "quat": [
+        0.7044160264027586,
+        -0.06162841671621938,
+        0.06162841671621938,
+        -0.7044160264027586
+      ],
+      "mass": 0.085
+    }
+  },
+  "open-nominal": {
+    "mode": "contact",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 6.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7797687442915914,
+    "max_tilt_deg": 6.001862854427401,
+    "mean_joint_rmse_rad": 0.06336027828872111,
+    "root_height_rmse_m": 0.0115049637077502,
+    "saturation_fraction": 0.030153333333333334,
+    "control_mean_ms": 2.30741162658281,
+    "control_p95_ms": 2.6342110450968903,
+    "max_foot_xy_drift_m": [
+      0.01618818053731951,
+      0.01917782381664427
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922617380673225,
+      0.4541368896129399
+    ],
+    "supported_frame_fraction": [
+      0.9966666666666667,
+      0.9966666666666667
+    ],
+    "face_center_rmse_m": 0.08434949352065217,
+    "mean_face_normal_error_deg": 4.479617327472752,
+    "peak_face_speed_m_s": 3.9668370619564683,
+    "recovery_max_tilt_deg": 4.29022704346378,
+    "recovery_min_height_m": 0.7807122718146875,
+    "recovery_xy_excursion_m": 0.0021485024737512228,
+    "grip": {
+      "pos": [
+        0.045,
+        0,
+        0
+      ],
+      "quat": [
+        0.7044160264027586,
+        -0.06162841671621938,
+        0.06162841671621938,
+        -0.7044160264027586
+      ],
+      "mass": 0.085
+    },
+    "feed": {
+      "release": 2.35,
+      "position": [
+        -1.41834,
+        -0.77396,
+        0.80759
+      ],
+      "velocity": [
+        -2.0133,
+        0.0,
+        1.48186
+      ]
+    },
+    "hit": {
+      "time": 2.599990995620483,
+      "point": [
+        -1.893501527644955,
+        -0.77396,
+        0.8616487752035967
+      ],
+      "normal": [
+        0.8885625509094209,
+        -0.03616841301116184,
+        0.4573274964635264
+      ],
+      "incoming": [
+        -1.8000052633993329,
+        0.0,
+        -0.9999162906707089
+      ],
+      "outgoing": [
+        7.139655487336295,
+        -0.3638836026584239,
+        3.6011696612218733
+      ],
+      "surface": [
+        3.871725766972353,
+        0.35532383794807215,
+        0.2300637479687038
+      ]
+    },
+    "net": {
+      "time": 2.9338376491377645,
+      "point": [
+        0.0,
+        -0.8704652387668832,
+        1.3405980204785597
+      ],
+      "clearance_m": -0.19082233893387923,
+      "clear": false
+    },
+    "landing": null,
+    "legal_return": false
+  },
+  "open-offset": {
+    "mode": "contact",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 6.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7797687442915914,
+    "max_tilt_deg": 6.001862854427401,
+    "mean_joint_rmse_rad": 0.06336027828872111,
+    "root_height_rmse_m": 0.0115049637077502,
+    "saturation_fraction": 0.030153333333333334,
+    "control_mean_ms": 2.322859946780227,
+    "control_p95_ms": 2.754636555800972,
+    "max_foot_xy_drift_m": [
+      0.01618818053731951,
+      0.01917782381664427
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922617380673225,
+      0.4541368896129399
+    ],
+    "supported_frame_fraction": [
+      0.9966666666666667,
+      0.9966666666666667
+    ],
+    "face_center_rmse_m": 0.08434949352065217,
+    "mean_face_normal_error_deg": 4.479617327472752,
+    "peak_face_speed_m_s": 3.9668370619564683,
+    "recovery_max_tilt_deg": 4.29022704346378,
+    "recovery_min_height_m": 0.7807122718146875,
+    "recovery_xy_excursion_m": 0.0021485024737512228,
+    "grip": {
+      "pos": [
+        0.045,
+        0,
+        0
+      ],
+      "quat": [
+        0.7044160264027586,
+        -0.06162841671621938,
+        0.06162841671621938,
+        -0.7044160264027586
+      ],
+      "mass": 0.085
+    },
+    "feed": {
+      "release": 2.35,
+      "position": [
+        -1.41834,
+        -0.73396,
+        0.80759
+      ],
+      "velocity": [
+        -2.0133,
+        0.0,
+        1.48186
+      ]
+    },
+    "hit": {
+      "time": 2.599723296810143,
+      "point": [
+        -1.8930195612514784,
+        -0.73396,
+        0.8619152215054148
+      ],
+      "normal": [
+        0.8889124977948577,
+        -0.0374044388737496,
+        0.4565473460843321
+      ],
+      "incoming": [
+        -1.80022350445884,
+        0.0,
+        -0.9974112406850532
+      ],
+      "outgoing": [
+        6.843399727678426,
+        -0.363713951188943,
+        3.441972002294
+      ],
+      "surface": [
+        3.66114979643493,
+        0.35881709585129806,
+        0.2310690347967666
+      ]
+    },
+    "net": {
+      "time": 2.9476478194288895,
+      "point": [
+        -4.336808689942018e-19,
+        -0.8345704643450815,
+        1.2966544426923363
+      ],
+      "clearance_m": -0.23445992847913,
+      "clear": false
+    },
+    "landing": null,
+    "legal_return": false
+  },
+  "open-stand": {
+    "mode": "stand",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -3.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 15.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7794491464041419,
+    "max_tilt_deg": 6.001862854387127,
+    "mean_joint_rmse_rad": 0.06469553161527598,
+    "root_height_rmse_m": 0.012107173702265469,
+    "saturation_fraction": 0.027397333333333333,
+    "control_mean_ms": 2.8278138546544747,
+    "control_p95_ms": 4.11641235332354,
+    "max_foot_xy_drift_m": [
+      0.01618818053731838,
+      0.01821282469111013
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.29226173806732214,
+      0.45413688961294046
+    ],
+    "supported_frame_fraction": [
+      0.9986666666666667,
+      0.9986666666666667
+    ],
+    "face_center_rmse_m": 0.09655174281792904,
+    "mean_face_normal_error_deg": 5.212353646801274,
+    "peak_face_speed_m_s": 1.558915762930324,
+    "grip": {
+      "pos": [
+        0.045,
+        0,
+        0
+      ],
+      "quat": [
+        0.7044160264027586,
+        -0.06162841671621938,
+        0.06162841671621938,
+        -0.7044160264027586
+      ],
+      "mass": 0.085
+    }
+  },
+  "open-swing": {
+    "mode": "swing",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 6.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7797687442915914,
+    "max_tilt_deg": 6.001862854427401,
+    "mean_joint_rmse_rad": 0.06336027828872111,
+    "root_height_rmse_m": 0.0115049637077502,
+    "saturation_fraction": 0.030153333333333334,
+    "control_mean_ms": 2.2868415100977777,
+    "control_p95_ms": 2.625406602055591,
+    "max_foot_xy_drift_m": [
+      0.01618818053731951,
+      0.01917782381664427
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922617380673225,
+      0.4541368896129399
+    ],
+    "supported_frame_fraction": [
+      0.9966666666666667,
+      0.9966666666666667
+    ],
+    "face_center_rmse_m": 0.08434949352065217,
+    "mean_face_normal_error_deg": 4.479617327472752,
+    "peak_face_speed_m_s": 3.9668370619564683,
+    "recovery_max_tilt_deg": 4.29022704346378,
+    "recovery_min_height_m": 0.7807122718146875,
+    "recovery_xy_excursion_m": 0.0021485024737512228,
+    "grip": {
+      "pos": [
+        0.045,
+        0,
+        0
+      ],
+      "quat": [
+        0.7044160264027586,
+        -0.06162841671621938,
+        0.06162841671621938,
+        -0.7044160264027586
+      ],
+      "mass": 0.085
+    }
+  },
+  "open-wide": {
+    "mode": "contact",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 6.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7797687442915914,
+    "max_tilt_deg": 6.001862854427401,
+    "mean_joint_rmse_rad": 0.06336027828872111,
+    "root_height_rmse_m": 0.0115049637077502,
+    "saturation_fraction": 0.030153333333333334,
+    "control_mean_ms": 2.386268473437667,
+    "control_p95_ms": 2.923327196549508,
+    "max_foot_xy_drift_m": [
+      0.01618818053731951,
+      0.01917782381664427
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922617380673225,
+      0.4541368896129399
+    ],
+    "supported_frame_fraction": [
+      0.9966666666666667,
+      0.9966666666666667
+    ],
+    "face_center_rmse_m": 0.08434949352065217,
+    "mean_face_normal_error_deg": 4.479617327472752,
+    "peak_face_speed_m_s": 3.9668370619564683,
+    "recovery_max_tilt_deg": 4.29022704346378,
+    "recovery_min_height_m": 0.7807122718146875,
+    "recovery_xy_excursion_m": 0.0021485024737512228,
+    "grip": {
+      "pos": [
+        0.045,
+        0,
+        0
+      ],
+      "quat": [
+        0.7044160264027586,
+        -0.06162841671621938,
+        0.06162841671621938,
+        -0.7044160264027586
+      ],
+      "mass": 0.085
+    },
+    "feed": {
+      "release": 2.35,
+      "position": [
+        -1.41834,
+        -0.42396,
+        0.80759
+      ],
+      "velocity": [
+        -2.0133,
+        0.0,
+        1.48186
+      ]
+    },
+    "hit": null,
+    "net": null,
+    "landing": {
+      "time": 2.94696765807357,
+      "point": [
+        -2.458632257068732,
+        -0.42396,
+        0.0
+      ],
+      "region": "own"
+    },
+    "legal_return": false
+  },
+  "original-motion": {
+    "mode": "motion",
+    "success": true,
+    "failure": null,
+    "simulated_seconds": 20.00000000000146,
+    "requested_seconds": 20.0,
+    "wall_seconds": 2.3808799229991564,
+    "setup_seconds": 1.4710048369997821,
+    "realtime_factor": 8.400255639439296,
+    "control_steps": 1000,
+    "mean_control_compute_ms": 2.1848698900103045,
+    "p95_control_compute_ms": 2.9163249994780926,
+    "min_pelvis_height": 0.7504497516197952,
+    "max_tilt_deg": 11.997916767797287,
+    "mean_joint_rmse_rad": 0.10221409984443498,
+    "root_height_rmse_m": 0.015291581755348796,
+    "final_xy": [
+      2.6307891686693616,
+      1.0398952029948505
+    ],
+    "saturation_fraction": 0.098762,
+    "mujoco_warnings": {},
+    "python": "3.12.16",
+    "torch": "2.6.0+cu126",
+    "mujoco": "3.3.7",
+    "numpy": "2.2.6",
+    "device": "cpu",
+    "torch_threads": 1,
+    "viewer": false,
+    "video": false,
+    "realtime": false
+  },
+  "original-stand": {
+    "mode": "stand",
+    "success": true,
+    "failure": null,
+    "simulated_seconds": 14.999999999997126,
+    "requested_seconds": 15.0,
+    "wall_seconds": 2.151245275999827,
+    "setup_seconds": 1.526318997000999,
+    "realtime_factor": 6.972705607930099,
+    "control_steps": 750,
+    "mean_control_compute_ms": 2.786763648005338,
+    "p95_control_compute_ms": 3.686395949898724,
+    "min_pelvis_height": 0.7802239825970609,
+    "max_tilt_deg": 5.387948558283579,
+    "mean_joint_rmse_rad": 0.06285129377673682,
+    "root_height_rmse_m": 0.0114956535957043,
+    "final_xy": [
+      0.03757090455387669,
+      0.004064453017893975
+    ],
+    "saturation_fraction": 0.054592,
+    "mujoco_warnings": {},
+    "python": "3.12.16",
+    "torch": "2.6.0+cu126",
+    "mujoco": "3.3.7",
+    "numpy": "2.2.6",
+    "device": "cpu",
+    "torch_threads": 1,
+    "viewer": false,
+    "video": false,
+    "realtime": false
+  },
+  "own-motion-0": {
+    "mode": "motion",
+    "racket": false,
+    "amplitude": 1.0,
+    "origin": [
+      -3.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 20.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7504982726349446,
+    "max_tilt_deg": 12.032081499445203,
+    "mean_joint_rmse_rad": 0.10226385385502418,
+    "root_height_rmse_m": 0.015293694324823774,
+    "saturation_fraction": 0.098682,
+    "control_mean_ms": 1.8919238120524824,
+    "control_p95_ms": 2.4786767947261974,
+    "max_foot_xy_drift_m": [
+      2.7204766129434113,
+      2.1690487496439887
+    ],
+    "max_loaded_contact_slip_m_s": [
+      1.0985646832581926,
+      1.0818967181730699
+    ],
+    "supported_frame_fraction": [
+      0.632,
+      0.693
+    ]
+  },
+  "own-motion-1": {
+    "mode": "motion",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -3.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 20.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7477270614601972,
+    "max_tilt_deg": 12.087079880425767,
+    "mean_joint_rmse_rad": 0.09738508065705784,
+    "root_height_rmse_m": 0.013797510886865219,
+    "saturation_fraction": 0.046612,
+    "control_mean_ms": 2.1210834061857895,
+    "control_p95_ms": 3.331871847876754,
+    "max_foot_xy_drift_m": [
+      2.727154953153118,
+      2.2208756867290242
+    ],
+    "max_loaded_contact_slip_m_s": [
+      1.0701443423454653,
+      0.765232302108722
+    ],
+    "supported_frame_fraction": [
+      0.659,
+      0.711
+    ],
+    "face_center_rmse_m": 1.5706765949244215,
+    "mean_face_normal_error_deg": 27.664934277957194,
+    "peak_face_speed_m_s": 4.7038870550210685,
+    "grip": {
+      "pos": [
+        0.045,
+        0,
+        0
+      ],
+      "quat": [
+        0.5,
+        -0.5,
+        0.5,
+        -0.5
+      ],
+      "mass": 0.085
+    }
+  },
+  "own-stand-0": {
+    "mode": "stand",
+    "racket": false,
+    "amplitude": 1.0,
+    "origin": [
+      -3.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 15.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7802273479438306,
+    "max_tilt_deg": 5.387948558235006,
+    "mean_joint_rmse_rad": 0.06285126949099679,
+    "root_height_rmse_m": 0.011495762572164756,
+    "saturation_fraction": 0.054608,
+    "control_mean_ms": 2.6458091467623794,
+    "control_p95_ms": 3.4922750465739223,
+    "max_foot_xy_drift_m": [
+      0.01609395968037309,
+      0.020833582462701956
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2927121718012761,
+      0.44714796097690696
+    ],
+    "supported_frame_fraction": [
+      0.9986666666666667,
+      0.9986666666666667
+    ]
+  },
+  "own-stand-1": {
+    "mode": "stand",
+    "racket": true,
+    "amplitude": 1.0,
+    "origin": [
+      -3.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 15.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7794490761748376,
+    "max_tilt_deg": 6.001962465136062,
+    "mean_joint_rmse_rad": 0.06469572619703272,
+    "root_height_rmse_m": 0.012107180457302155,
+    "saturation_fraction": 0.027226666666666666,
+    "control_mean_ms": 2.481786317342388,
+    "control_p95_ms": 3.0727822983863007,
+    "max_foot_xy_drift_m": [
+      0.016188127335185674,
+      0.01821338750996773
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.29226123649079416,
+      0.45413858797365697
+    ],
+    "supported_frame_fraction": [
+      0.9986666666666667,
+      0.9986666666666667
+    ],
+    "face_center_rmse_m": 0.09654699840950522,
+    "mean_face_normal_error_deg": 3.2307793431994907,
+    "peak_face_speed_m_s": 1.5591617500389845,
+    "grip": {
+      "pos": [
+        0.045,
+        0,
+        0
+      ],
+      "quat": [
+        0.5,
+        -0.5,
+        0.5,
+        -0.5
+      ],
+      "mass": 0.085
+    }
+  },
+  "stand-0-1": {
+    "mode": "stand",
+    "racket": false,
+    "amplitude": 1,
+    "origin": [
+      0.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 15.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7802239825970609,
+    "max_tilt_deg": 5.387948558283579,
+    "mean_joint_rmse_rad": 0.06285129377673682,
+    "root_height_rmse_m": 0.0114956535957043,
+    "saturation_fraction": 0.054592,
+    "control_mean_ms": 2.599637853219368,
+    "control_p95_ms": 3.8091210501079313,
+    "max_foot_xy_drift_m": [
+      0.01609395968037338,
+      0.020787561662106848
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.29271217180127596,
+      0.4471479609769058
+    ],
+    "supported_frame_fraction": [
+      0.9986666666666667,
+      0.9986666666666667
+    ]
+  },
+  "stand-1-1": {
+    "mode": "stand",
+    "racket": true,
+    "amplitude": 1,
+    "origin": [
+      0.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 15.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7794490838045975,
+    "max_tilt_deg": 6.001962465200729,
+    "mean_joint_rmse_rad": 0.06469565783182547,
+    "root_height_rmse_m": 0.012107184145143675,
+    "saturation_fraction": 0.027338666666666667,
+    "control_mean_ms": 2.506986955884107,
+    "control_p95_ms": 3.229560550062159,
+    "max_foot_xy_drift_m": [
+      0.016188127335186424,
+      0.018213387510000872
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922612364907933,
+      0.4541385879736567
+    ],
+    "supported_frame_fraction": [
+      0.9986666666666667,
+      0.9986666666666667
+    ],
+    "face_center_rmse_m": 0.09654858675811004,
+    "mean_face_normal_error_deg": 3.230822773605989,
+    "peak_face_speed_m_s": 1.5591617500389818
+  },
+  "swing-1-0.5": {
+    "mode": "swing",
+    "racket": true,
+    "amplitude": 0.5,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 6.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7796323204731367,
+    "max_tilt_deg": 6.001962465129917,
+    "mean_joint_rmse_rad": 0.06214558339006588,
+    "root_height_rmse_m": 0.011697499776149185,
+    "saturation_fraction": 0.02916,
+    "control_mean_ms": 2.640766309996252,
+    "control_p95_ms": 3.3070484004383616,
+    "max_foot_xy_drift_m": [
+      0.01618812733518634,
+      0.018213387510003114
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922612364907937,
+      0.45413858797365647
+    ],
+    "supported_frame_fraction": [
+      0.9966666666666667,
+      0.9966666666666667
+    ],
+    "face_center_rmse_m": 0.08216118385389297,
+    "mean_face_normal_error_deg": 3.4209088427882066,
+    "peak_face_speed_m_s": 2.0375137206606984,
+    "recovery_max_tilt_deg": 4.274479020586632,
+    "recovery_min_height_m": 0.7807591978668211,
+    "recovery_xy_excursion_m": 0.001641495867401994
+  },
+  "swing-1-0.75": {
+    "mode": "swing",
+    "racket": true,
+    "amplitude": 0.75,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 6.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7796986140423581,
+    "max_tilt_deg": 6.001962465129917,
+    "mean_joint_rmse_rad": 0.06244435387600751,
+    "root_height_rmse_m": 0.011591403057589919,
+    "saturation_fraction": 0.029826666666666668,
+    "control_mean_ms": 2.797605316663976,
+    "control_p95_ms": 3.576849346609379,
+    "max_foot_xy_drift_m": [
+      0.01618812733518634,
+      0.018542544669882973
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922612364907937,
+      0.45413858797365647
+    ],
+    "supported_frame_fraction": [
+      0.9966666666666667,
+      0.9966666666666667
+    ],
+    "face_center_rmse_m": 0.08196771909105488,
+    "mean_face_normal_error_deg": 3.6292912836062254,
+    "peak_face_speed_m_s": 3.0235459711880166,
+    "recovery_max_tilt_deg": 4.284894397299219,
+    "recovery_min_height_m": 0.7807305421586259,
+    "recovery_xy_excursion_m": 0.0019840529442513902
+  },
+  "swing-1-1": {
+    "mode": "swing",
+    "racket": true,
+    "amplitude": 1,
+    "origin": [
+      -2.0,
+      0.0
+    ],
+    "heading_rad": 0.0,
+    "seconds": 6.0,
+    "fall": false,
+    "warnings": [],
+    "min_pelvis_m": 0.7797687075541894,
+    "max_tilt_deg": 6.001962465129917,
+    "mean_joint_rmse_rad": 0.06336057185428275,
+    "root_height_rmse_m": 0.01150498565719354,
+    "saturation_fraction": 0.030206666666666666,
+    "control_mean_ms": 2.4873146131479493,
+    "control_p95_ms": 3.2462220467095926,
+    "max_foot_xy_drift_m": [
+      0.01618812733518634,
+      0.0191778908513157
+    ],
+    "max_loaded_contact_slip_m_s": [
+      0.2922612364907937,
+      0.45413858797365647
+    ],
+    "supported_frame_fraction": [
+      0.9966666666666667,
+      0.9966666666666667
+    ],
+    "face_center_rmse_m": 0.08435330168723244,
+    "mean_face_normal_error_deg": 3.95227207113567,
+    "peak_face_speed_m_s": 3.967935765371823,
+    "recovery_max_tilt_deg": 4.290218840455916,
+    "recovery_min_height_m": 0.7807122614360292,
+    "recovery_xy_excursion_m": 0.0021487494032888022
+  }
+}

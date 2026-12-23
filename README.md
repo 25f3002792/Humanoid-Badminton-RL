@@ -9,6 +9,21 @@ real-hardware transfer are future work. No successful-learning claim is made.
 
 ![Initial simulated environment](docs/environment_preview.png)
 
+## Scripted G1 badminton swing
+
+The frozen TWIST controller executed a stationary forehand with an 85 g racket.
+Two predetermined feeds produced in-court returns at the tested 96° grip
+setting. A wider feed missed. Run the nominal experiment from this WSL checkout
+with a fresh output directory.
+
+```bash
+.venv-twist/bin/python -m g1_badminton.demo contact --grip-roll 96 --output runs/my-g1-return
+```
+
+Add `--viewer` for interactive playback or `--video` for MP4. See the
+[swing feasibility report](docs/swing_feasibility.md) for all six demo modes,
+trajectory files, failure cases and the limits of this scripted result.
+
 ## Pretrained Unitree G1 controller
 
 The G1 research path runs the pinned TWIST checkpoint directly in MuJoCo.
