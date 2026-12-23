@@ -9,6 +9,21 @@ real-hardware transfer are future work. No successful-learning claim is made.
 
 ![Initial simulated environment](docs/environment_preview.png)
 
+## Pretrained Unitree G1 controller
+
+The G1 research path runs the pinned TWIST checkpoint directly in MuJoCo.
+From this WSL checkout with the assets installed, run a headless demonstration
+using a fresh output directory.
+
+```bash
+.venv-twist/bin/python -m twist_baseline.demo --mode stand --seconds 15 --output runs/twist/my-stand
+```
+
+The [controller contract](docs/controller_contract.md) covers integration and
+reference coordinates. See the [laptop benchmark](docs/controller_benchmark.md),
+[regression results](VALIDATION.md) and [G1 roadmap](ROADMAP.md). The training
+instructions below apply to the separate generic humanoid.
+
 ## Get running
 
 Use Python 3.10 or newer (tested on Python 3.12). Extract this directory and open a terminal here.

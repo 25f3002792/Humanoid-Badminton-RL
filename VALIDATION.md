@@ -1,4 +1,78 @@
-# Validation performed on 23 December 2026
+# Phase 2 G1 controller validation
+
+On 23 December 2026 the WSL laptop reproduced the Phase 1 Linux standing and
+motion trajectories byte for byte, both headless and in the real-time viewer.
+The 15 s standing run completed 750 policy updates and the 20 s clip completed
+1,000. All four runs finished without a fall or MuJoCo warning.
+
+| Physical metric, identical across phases | Standing | Motion |
+|---|---:|---:|
+| Minimum pelvis height (m) | 0.780224 | 0.750450 |
+| Maximum body tilt (degrees) | 5.38795 | 11.99792 |
+| Mean body-joint tracking RMSE (rad) | 0.062851 | 0.102214 |
+| Root-height RMSE (m) | 0.011496 | 0.015292 |
+| Saturated actuator-ticks (%) | 5.4592 | 9.8762 |
+
+| Mean / P95 controller + simulation time (ms per frame) | Standing | Motion |
+|---|---:|---:|
+| Phase 1 real-time viewer | 5.23 / 7.60 | 4.29 / 5.84 |
+| Phase 2 real-time viewer | 4.29 / 6.28 | 3.55 / 4.65 |
+| Phase 2 headless | 2.40 / 2.78 | 2.05 / 2.46 |
+
+These latencies time Controller.step separately from rendering and pacing.
+Timing varies with host load. See the [four demo records](docs/validation/phase2-demos.json)
+and [isolated benchmark](docs/controller_benchmark.md).
+
+## Equivalence and isolation
+
+The final GPU-enabled combined run passed all **26 tests** in 18.69 s (19 original
+and seven new cases). Gymnasium emitted the six existing observation-bound warnings.
+
+The original 19 tests include a 25-update comparison executing the pinned sim
+loop with service, viewer and clock stubs. It compares final qpos (absolute
+tolerance 1e-10), raw actions and history (1e-7). The original motion test
+executes the pinned MotionLib and high-level builder on CPU at nine times
+(maximum absolute difference below 2e-4). It substitutes CPU for the upstream
+hardcoded CUDA device and supplies Torch implementations of quaternion helpers.
+
+New intermediate tests feed identical nonstanding state, populated history,
+previous output and nonzero wrists into the adapter and a reference calculation.
+The latter reads gain/default assignments from the vendored constructor, uses
+its state extractor, quaternion conversion and wrist helpers, assembles the
+documented slices, and calls the checkpoint directly. Absolute tolerances are
+1e-7 for observation, action and targets, 1e-5 N·m for clipped PD, and exact
+float32 history/saturation counts. The common checkpoint is the oracle for
+adapter wiring. This comparison cannot validate the learned policy itself.
+
+Two independently simulated environments share one evaluation module and replay
+the same seeded clip offset exactly after reset. Invalid references (length,
+rank, NaN, infinity) leave physics, history and action intact.
+The CUDA-specific test compares 20 identical CPU-rollout inputs, repeats each
+CUDA inference exactly, and bounds CPU/CUDA absolute action error by 2e-5.
+Long CUDA trajectories and simultaneous multithreaded stepping are outside the
+tested scope. Full pinned asset manifest verification matched all 97 hashes.
+
+## Reproduction
+
+Run in the project directory with the supplied assets. CUDA tests require WSL
+GPU passthrough, and the viewer requires WSLg. A timestamped directory keeps
+previous demo runs available for comparison.
+
+```bash
+.venv-twist/bin/python -m pytest -q tests tests_controller
+run=runs/twist/replay-$(date +%s)
+for mode in stand motion; do
+    seconds=15
+    if [ "$mode" = motion ]; then seconds=20; fi
+    .venv-twist/bin/python -m twist_baseline.demo --mode "$mode" --seconds "$seconds" --output "$run/headless-$mode"
+    .venv-twist/bin/python -m twist_baseline.demo --mode "$mode" --seconds "$seconds" --viewer --realtime --output "$run/viewer-$mode"
+done
+sha256sum assets/twist_general_motion_tracker.pt
+.venv-twist/bin/python -m twist_baseline.benchmark --device cpu
+.venv-twist/bin/python -m twist_baseline.benchmark --device cuda
+```
+
+# Historical generic-humanoid validation
 
 These results are from the provided execution environment, **not Naman's RTX 3050 laptop**.
 

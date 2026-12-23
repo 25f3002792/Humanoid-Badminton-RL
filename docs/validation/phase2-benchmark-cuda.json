@@ -1,0 +1,59 @@
+{
+  "pageable_host_to_device_us": {
+    "mean": 39.17630333333333,
+    "median": 30.633000000000003,
+    "p95": 72.08350000000004
+  },
+  "forward_batch_1_us": {
+    "mean": 283.54106666666667,
+    "median": 254.0205,
+    "p95": 506.34495
+  },
+  "forward_batch_4_us": {
+    "mean": 252.50833,
+    "median": 244.68,
+    "p95": 305.22385
+  },
+  "forward_batch_16_us": {
+    "mean": 277.19724999999994,
+    "median": 269.956,
+    "p95": 331.93505
+  },
+  "inference_round_trip_us": {
+    "mean": 355.09799,
+    "median": 346.6445,
+    "p95": 403.88655
+  },
+  "observation_us": {
+    "mean": 33.43137,
+    "median": 32.6245,
+    "p95": 37.16450000000001
+  },
+  "pd_tick_us": {
+    "mean": 8.045043333333334,
+    "median": 7.2485,
+    "p95": 12.159300000000002
+  },
+  "physics_tick_us": {
+    "mean": 78.05791033333334,
+    "median": 72.77950000000001,
+    "p95": 101.37070000000001
+  },
+  "physics_ticks_per_s": 12811.001418429805,
+  "full_frame_us": {
+    "mean": 2587.5416499999997,
+    "median": 2481.538,
+    "p95": 3294.7289
+  },
+  "full_frames_per_s": 386.46720913651774,
+  "process_peak_rss_mib": 1231.8515625,
+  "cuda_peak_allocated_mib": 13.5048828125,
+  "device": "cuda",
+  "warmup": 50,
+  "iterations": 300,
+  "python": "3.12.16",
+  "torch": "2.6.0+cu126",
+  "mujoco": "3.3.7",
+  "threads": 1,
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+}
