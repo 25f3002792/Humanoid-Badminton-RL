@@ -9,6 +9,7 @@ import mujoco
 import numpy as np
 
 from .experiment import run
+from .reference import Forehand
 from .shuttle import Feed
 from .scene import Grip
 
@@ -23,7 +24,10 @@ def main():
     parser.add_argument("mode", choices=["stand","motion","swing","contact","flight"])
     parser.add_argument("--racket", action="store_true")
     parser.add_argument("--amplitude", type=float, default=1.)
-    parser.add_argument("--grip-roll", type=float, default=0., help="Rotation about racket shaft in degrees")
+    parser.add_argument("--timing-offset-ms", type=float, default=0., help="Positive delays the swing")
+    parser.add_argument("--duration-multiplier", type=float, default=1.)
+    parser.add_argument("--wrist-roll-deg", type=float, default=0., help="Right wrist reference bias")
+    parser.add_argument("--grip-roll", type=float, help="Physical shaft rotation in degrees (swing/contact default 96)")
     parser.add_argument("--xy", type=float, nargs=2)
     parser.add_argument("--heading", type=float, default=0., help="World yaw offset in radians")
     parser.add_argument("--variation", choices=["nominal","offset","wide"], default="nominal")
@@ -37,6 +41,13 @@ def main():
     args = parser.parse_args()
     if args.output.exists():
         parser.error("Choose a fresh output directory")
+    try:
+        swing = Forehand(args.timing_offset_ms, args.duration_multiplier, args.amplitude, args.wrist_roll_deg)
+    except ValueError as exc:
+        parser.error(str(exc))
+    if args.mode not in ("swing", "contact") and swing != Forehand():
+        parser.error("Swing parameters require swing or contact mode")
+    grip = None if args.grip_roll is None else Grip.rolled(args.grip_roll)
     feed = None
     if args.mode == "contact":
         feed = contact_feed(args.variation)
@@ -79,8 +90,8 @@ def main():
                     raise SystemExit("Viewer closed before completion")
                 viewer.sync()
                 time.sleep(max(0,t-(time.perf_counter()-start)))
-        result = run(args.output,args.mode,racket=args.racket,amplitude=args.amplitude,
-                     grip=Grip.rolled(args.grip_roll),origin=args.xy,heading=args.heading,feed=feed,seconds=args.seconds,
+        result = run(args.output,args.mode,racket=args.racket,**vars(swing),
+                     grip=grip,origin=args.xy,heading=args.heading,feed=feed,seconds=args.seconds,
                      display=draw if args.viewer or args.video else None)
     print(json.dumps(result,indent=2))
     if result["fall"] or result["warnings"]:

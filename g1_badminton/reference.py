@@ -1,4 +1,7 @@
 """Stationary two-foot forehand and world placement of complete reference poses."""
+from dataclasses import dataclass
+from numbers import Real
+
 import mujoco
 import numpy as np
 
@@ -18,20 +21,53 @@ KEYS = np.array([
 ])
 
 
+BOUNDS = dict(timing_offset_ms=(-120, 120), duration_multiplier=(.85, 1.15),
+              amplitude=(.85, 1.15), wrist_roll_deg=(-10, 10))
+# Ramp the wrist bias in during preparation and out during recovery.
+WRIST_WEIGHT = np.array([0, 0, 0, 1, 1, 1, 0, 0])
+
+
 def standing():
     return STAND.copy(), np.r_[0,0,STAND[0],1,0,0,0,STAND[8:]]
 
 
-def forehand(t, amplitude=1.0):
-    if not 0 < amplitude <= 1:
-        raise ValueError("Validated swing amplitude range is (0,1]")
-    i = np.searchsorted(TIMES[1:-1], t)
-    u = np.clip((t-TIMES[i])/(TIMES[i+1]-TIMES[i]), 0, 1)
-    blend = u**3*(10-15*u+6*u*u)
-    ref, qpos = standing()
-    ref[8+np.array(INDICES)] += amplitude*((1-blend)*KEYS[i]+blend*KEYS[i+1])
-    qpos[7:] = ref[8:]
-    return ref, qpos
+@dataclass(frozen=True)
+class Forehand:
+    """Sample a stationary forehand at episode time t (seconds). Positive offset delays it."""
+    timing_offset_ms: float = 0.
+    duration_multiplier: float = 1.
+    amplitude: float = 1.
+    wrist_roll_deg: float = 0.
+
+    def __post_init__(self):
+        for name, (low, high) in BOUNDS.items():
+            value = getattr(self, name)
+            if isinstance(value, bool) or not isinstance(value, Real) or not low <= value <= high:
+                raise ValueError(f"{name} must be in [{low}, {high}]")
+            object.__setattr__(self, name, float(value))
+
+    @property
+    def times(self):
+        # Dilate about nominal impact. Adding a delta preserves the original knots exactly.
+        return TIMES + (TIMES - 2.60)*(self.duration_multiplier - 1) + self.timing_offset_ms/1000
+
+    def __call__(self, t):
+        if not np.isfinite(t):
+            raise ValueError("Sample time must be finite")
+        times = self.times
+        i = np.searchsorted(times[1:-1], t)
+        u = np.clip((t-times[i])/(times[i+1]-times[i]), 0, 1)
+        blend = u**3*(10-15*u+6*u*u)
+        ref, qpos = standing()
+        ref[8+np.array(INDICES)] += self.amplitude*((1-blend)*KEYS[i]+blend*KEYS[i+1])
+        weight = (1-blend)*WRIST_WEIGHT[i] + blend*WRIST_WEIGHT[i+1]
+        ref[32] += weight*np.deg2rad(self.wrist_roll_deg)
+        qpos[7:] = ref[8:]
+        return ref, qpos
+
+
+def forehand(t, amplitude=1.0, *, timing_offset_ms=0., duration_multiplier=1., wrist_roll_deg=0.):
+    return Forehand(timing_offset_ms, duration_multiplier, amplitude, wrist_roll_deg)(t)
 
 
 def place(frame, origin, heading, anchor):

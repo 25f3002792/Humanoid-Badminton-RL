@@ -8,11 +8,22 @@ from badminton_humanoid.physics import (HALF_LENGTH, HALF_WIDTH, flight_step, im
 from .scene import DOUBLES, RADIUS, net_height
 
 
+RESTITUTION = .8
+
+
 @dataclass(frozen=True)
 class Feed:
     release: float
     position: tuple
     velocity: tuple
+
+
+def disk_distance(point, center, normal):
+    """Distance to the closed string disk, given a unit face normal."""
+    delta = point - center
+    depth = np.dot(delta, normal)
+    outside = max(0., np.linalg.norm(delta - depth*normal) - RADIUS)
+    return float(np.hypot(depth, outside))
 
 
 class Shuttle:
@@ -24,10 +35,17 @@ class Shuttle:
                 not np.isfinite(np.r_[self.p,self.v,feed.release]).all() or feed.release < 0):
             raise ValueError("Expected finite launch state above ground and nonnegative release time")
         self.samples = []
+        self.min_miss_m = None
+        self.closest = None
         self.hit = None
         self.net = None
         self.landing = None
         self.stopped = False
+
+    def _record_gap(self, gap, time, normal):
+        if self.min_miss_m is None or gap < self.min_miss_m:
+            self.min_miss_m = gap
+            self.closest = dict(time=float(time), normal=normal.tolist())
 
     def advance(self, time, dt, before=None, after=None):
         # Call at integer simulation ticks. All configured releases lie on a tick.
@@ -35,6 +53,9 @@ class Shuttle:
             return
         if not self.samples:
             self.samples.append(np.r_[time,self.p,self.v])
+        if before is not None and self.hit is None:
+            gap = disk_distance(self.p, before.center, before.normal)
+            self._record_gap(gap, time, before.normal)
         end, velocity = flight_step(self.p, self.v, dt)
         events = []
         for event, axis in (("net",0), ("ground",2)):
@@ -62,17 +83,26 @@ class Shuttle:
             self.v = flight_step(self.p, self.v, dt*f)[1]
             self.p = point
             if event == "face":
+                self.min_miss_m = 0.
+                self.closest = dict(time=float(at), normal=contact[2].tolist())
                 center = (1-f)*before.center+f*after.center
                 omega = (1-f)*before.omega+f*after.omega
-                surface = (1-f)*before.velocity+f*after.velocity+np.cross(omega,point-center)
-                outgoing = impact_velocity(self.v, surface, contact[2], .8)
+                linear = (1-f)*before.velocity+f*after.velocity
+                surface = linear+np.cross(omega,point-center)
+                outgoing = impact_velocity(self.v, surface, contact[2], RESTITUTION)
                 self.hit = dict(time=at, point=point.tolist(), normal=contact[2].tolist(),
+                                center_speed_m_s=float(np.linalg.norm(linear)),
                                 incoming=self.v.tolist(), outgoing=outgoing.tolist(), surface=surface.tolist())
                 self.v = outgoing
                 self.samples.append(np.r_[at,self.p,self.v])
                 if f < 1:
                     self.advance(at, dt*(1-f))
             else:
+                if before is not None and self.hit is None:
+                    center = (1-f)*before.center+f*after.center
+                    normal = (1-f)*before.normal+f*after.normal
+                    gap = disk_distance(point, center, normal/np.linalg.norm(normal))
+                    self._record_gap(gap, at, normal/np.linalg.norm(normal))
                 self.stopped = True
                 self.samples.append(np.r_[at,self.p,self.v])
             return

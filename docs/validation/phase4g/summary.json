@@ -1,0 +1,122 @@
+{
+  "original": {
+    "trials": 2500,
+    "feeds": 500,
+    "contacts": 783,
+    "legal_returns": 396,
+    "contact_feeds": 250,
+    "legal_feeds": 199,
+    "supported_recovered_legal_feeds": 198,
+    "outside_feeds": 166,
+    "outside_solved": 5,
+    "falls": 0,
+    "recovered": 2500,
+    "supported": 2476,
+    "warnings": 0,
+    "stroke_slip_m_s": {
+      "mean": 0.08558180046464338,
+      "low": 0.009198295522150079,
+      "high": 0.5532189336380156
+    },
+    "stroke_rmse_m": {
+      "mean": 0.09628160291892465,
+      "low": 0.067350129666011,
+      "high": 0.16425253103176632
+    },
+    "joint_rmse_rad": {
+      "mean": 0.06339066222822372,
+      "low": 0.06241424526902965,
+      "high": 0.0650123595789969
+    },
+    "normal_error_deg": {
+      "mean": 4.317957617717302,
+      "low": 3.68290943654021,
+      "high": 8.377892545349095
+    },
+    "saturation_fraction": {
+      "mean": 0.030664450666666666,
+      "low": 0.029886666666666666,
+      "high": 0.03202
+    },
+    "recovery_xy_excursion_m": {
+      "mean": 0.002011457153466487,
+      "low": 0.00046253421444903276,
+      "high": 0.002780928568249394
+    },
+    "crossing_y": {
+      "mean": -0.7721735132532999,
+      "low": -0.7822277525493411,
+      "high": -0.7539442366667496
+    },
+    "crossing_z": {
+      "mean": 0.8581172718728358,
+      "low": 0.7882459952337736,
+      "high": 0.9208501267875994
+    }
+  },
+  "expanded": {
+    "trials": 2500,
+    "feeds": 500,
+    "contacts": 837,
+    "legal_returns": 440,
+    "contact_feeds": 280,
+    "legal_feeds": 228,
+    "supported_recovered_legal_feeds": 228,
+    "outside_feeds": 166,
+    "outside_solved": 15,
+    "falls": 0,
+    "recovered": 2481,
+    "supported": 2487,
+    "warnings": 0,
+    "stroke_slip_m_s": {
+      "mean": 0.08544123449404292,
+      "low": 0.00870040351380407,
+      "high": 0.5479628788189075
+    },
+    "stroke_rmse_m": {
+      "mean": 0.09725561859130466,
+      "low": 0.06182565399790393,
+      "high": 0.17204309952891278
+    },
+    "joint_rmse_rad": {
+      "mean": 0.06355788629211993,
+      "low": 0.062361289231173296,
+      "high": 0.06582768801546557
+    },
+    "normal_error_deg": {
+      "mean": 4.3425073097228495,
+      "low": 3.593738873874623,
+      "high": 8.282895911111158
+    },
+    "saturation_fraction": {
+      "mean": 0.030725368000000003,
+      "low": 0.02978,
+      "high": 0.03236
+    },
+    "recovery_xy_excursion_m": {
+      "mean": 0.00256898756679561,
+      "low": 0.0006693068562636284,
+      "high": 0.005873894080828472
+    },
+    "crossing_y": {
+      "mean": -0.7717352435033596,
+      "low": -0.8020825033941207,
+      "high": -0.7359203995512029
+    },
+    "crossing_z": {
+      "mean": 0.856838023426399,
+      "low": 0.7339218924933892,
+      "high": 0.9826725357209398
+    }
+  },
+  "expanded_vs_original": {
+    "wins": 36,
+    "losses": 6,
+    "both": 192,
+    "neither": 266,
+    "rate_difference": 0.06,
+    "exact_mcnemar_p": 2.8288777684792876e-06,
+    "max_abs_y_shift_m": 0.026946607913856835,
+    "max_abs_z_shift_m": 0.1197405976350846
+  }
+}

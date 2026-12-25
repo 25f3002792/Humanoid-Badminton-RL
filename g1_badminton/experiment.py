@@ -9,7 +9,7 @@ import numpy as np
 
 from twist_baseline.controller import BODY, Controller, pd_control
 from twist_baseline.motion import Motion
-from .reference import forehand, place, standing
+from .reference import Forehand, place, standing
 from .scene import Grip, face, make_model
 from .shuttle import Shuttle
 
@@ -43,14 +43,25 @@ def support(model, data, feet, floor):
 
 
 def run(output, mode, *, racket=False, amplitude=1., origin=None, heading=0., feed=None,
-        seconds=None, grip=Grip(), display=None, weights=None):
+        seconds=None, grip=None, display=None, weights=None, timing_offset_ms=0.,
+        duration_multiplier=1., wrist_roll_deg=0., swing_reference=None, shuttle_samples=None):
+    """Return episode metrics. Pass output=None to skip per-episode files in batch runs."""
     if mode not in ("stand", "motion", "swing", "contact", "flight"):
         raise ValueError("Unknown court experiment")
     if (mode in ("contact","flight")) != (feed is not None):
         raise ValueError("Contact and flight experiments require a predetermined feed")
-    output = Path(output)
-    output.mkdir(parents=True, exist_ok=False)
-    loaded = racket or mode in ("swing","contact")
+    swing = Forehand(timing_offset_ms, duration_multiplier, amplitude, wrist_roll_deg)
+    swinging = mode in ("swing", "contact")
+    if swing_reference is not None and (not swinging or swing != Forehand()):
+        raise ValueError("Supply a custom swing reference alone in swing or contact mode")
+    if not swinging and swing != Forehand():
+        raise ValueError("Swing parameters require swing or contact mode")
+    if grip is None:
+        grip = Grip.rolled(96) if swinging else Grip()
+    if output is not None:
+        output = Path(output)
+        output.mkdir(parents=True, exist_ok=False)
+    loaded = racket or swinging
     model = make_model(grip if loaded else None)
     sim = Controller(weights=weights, model=model)
     data = sim.data
@@ -58,8 +69,8 @@ def run(output, mode, *, racket=False, amplitude=1., origin=None, heading=0., fe
     def source(t):
         if motion:
             return motion.frame(t)
-        if mode in ("swing","contact"):
-            return forehand(t, amplitude)
+        if swinging:
+            return swing(t) if swing_reference is None else swing_reference(t)
         return standing()
     anchor = source(0)[1][:2].copy()
     if origin is None:
@@ -145,7 +156,7 @@ def run(output, mode, *, racket=False, amplitude=1., origin=None, heading=0., fe
     errors = states[:,7:][:,BODY]-refs[:,8:][:,BODY]
     angles = tilt(states.T)
     warnings = [mujoco.mjtWarning(i).name for i,w in enumerate(data.warning) if w.number]
-    result = dict(mode=mode, racket=loaded, amplitude=amplitude, origin=list(origin),
+    result = dict(mode=mode, racket=loaded, amplitude=swing.amplitude, origin=list(origin),
                   heading_rad=heading, seconds=times[-1], fall=bool(fall), warnings=warnings,
                   min_pelvis_m=states[:,2].min(), max_tilt_deg=angles.max(),
                   mean_joint_rmse_rad=np.sqrt(np.mean(errors**2,axis=1)).mean(),
@@ -155,11 +166,12 @@ def run(output, mode, *, racket=False, amplitude=1., origin=None, heading=0., fe
                   max_foot_xy_drift_m=np.linalg.norm(np.asarray(foot_xy)-foot_xy[0],axis=2).max(axis=0).tolist(),
                   max_loaded_contact_slip_m_s=np.max(slip,axis=0).tolist(),
                   supported_frame_fraction=np.mean(loaded_feet,axis=0).tolist())
-    np.savez_compressed(output/"reference.npz",time=times,reference=refs,qpos=qrefs,
-                        face_center=desired_centers,face_rotation=desired_rotations)
-    np.savez_compressed(output/"actual.npz",time=times,qpos=states,face_center=centers,
-                        face_rotation=orientations,face_twist=velocities,foot_xy=foot_xy,
-                        sole_slip=slip,foot_loaded=loaded_feet)
+    if output is not None:
+        np.savez_compressed(output/"reference.npz",time=times,reference=refs,qpos=qrefs,
+                            face_center=desired_centers,face_rotation=desired_rotations)
+        np.savez_compressed(output/"actual.npz",time=times,qpos=states,face_center=centers,
+                            face_rotation=orientations,face_twist=velocities,foot_xy=foot_xy,
+                            sole_slip=slip,foot_loaded=loaded_feet)
     if loaded:
         error = np.asarray(centers)-desired_centers
         normals = np.asarray(orientations)[:,:,2]
@@ -167,7 +179,12 @@ def run(output, mode, *, racket=False, amplitude=1., origin=None, heading=0., fe
         result.update(face_center_rmse_m=np.sqrt(np.mean(np.sum(error**2,axis=1))),
                       mean_face_normal_error_deg=np.rad2deg(np.arccos(np.clip(alignment,-1,1))).mean(),
                       peak_face_speed_m_s=np.linalg.norm(np.array(velocities)[:,:3],axis=1).max())
-    if mode in ("swing","contact"):
+    if swinging:
+        if swing_reference is None:
+            result.update(vars(swing))
+        else:
+            result.pop("amplitude")
+            result["custom_reference"] = True
         recovery = np.array(times) >= 5
         if recovery.any():
             result.update(recovery_max_tilt_deg=angles[recovery].max(),
@@ -176,12 +193,17 @@ def run(output, mode, *, racket=False, amplitude=1., origin=None, heading=0., fe
     if loaded:
         result["grip"] = vars(grip)
     if shuttle:
-        np.savetxt(output/"shuttle.csv",shuttle.samples,delimiter=",",header="time,x,y,z,vx,vy,vz",comments="")
-        result.update(feed=vars(feed), hit=shuttle.hit, net=shuttle.net, landing=shuttle.landing,
+        if shuttle_samples is not None:
+            shuttle_samples.extend(shuttle.samples)
+        if output is not None:
+            np.savetxt(output/"shuttle.csv",shuttle.samples,delimiter=",",header="time,x,y,z,vx,vy,vz",comments="")
+        result.update(feed=vars(feed), min_miss_m=shuttle.min_miss_m, closest=shuttle.closest,
+                      hit=shuttle.hit, net=shuttle.net, landing=shuttle.landing,
                       legal_return=bool(shuttle.hit and shuttle.net and shuttle.net["clear"]
                                         and shuttle.hit["point"][0] < 0 and shuttle.net["time"] > shuttle.hit["time"]
                                         and shuttle.landing and shuttle.landing["region"]=="opponent"))
-    (output/"metrics.json").write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
+    if output is not None:
+        (output/"metrics.json").write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
     return result
 
 

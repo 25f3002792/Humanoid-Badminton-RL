@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "trials": 5000,
+  "seed": 49,
+  "feeds": 500,
+  "budget": 5,
+  "offsets_m": [
+    0.05,
+    0.06
+  ],
+  "checkpoint": "0ec24c54c1e1502f5c7bd27efb39ecc0630c06b5c01dc640a6d493d672fc515c",
+  "grip_deg": 96,
+  "bounds": {
+    "timing_offset_ms": [
+      -120,
+      120
+    ],
+    "duration_multiplier": [
+      0.85,
+      1.15
+    ],
+    "amplitude": [
+      0.85,
+      1.15
+    ],
+    "wrist_roll_deg": [
+      -10,
+      10
+    ]
+  }
+}
