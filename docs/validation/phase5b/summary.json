@@ -1,0 +1,259 @@
+{
+  "seed": 51,
+  "per_stage": 2,
+  "episodes": 40,
+  "methods": {
+    "fixed": {
+      "n": 10,
+      "sparse": 0.5,
+      "shaped": 8.617803092129668,
+      "contact": 0.8,
+      "legal_return": 0.5,
+      "recovered": 1.0,
+      "fall": 0.0,
+      "abstained": 0.0
+    },
+    "random": {
+      "n": 10,
+      "sparse": 0.2,
+      "shaped": 4.2764040862609525,
+      "contact": 0.6,
+      "legal_return": 0.2,
+      "recovered": 1.0,
+      "fall": 0.0,
+      "abstained": 0.0
+    },
+    "bc": {
+      "n": 10,
+      "sparse": 0.9,
+      "shaped": 14.342259482901008,
+      "contact": 0.9,
+      "legal_return": 0.9,
+      "recovered": 1.0,
+      "fall": 0.0,
+      "abstained": 0.0
+    },
+    "planner": {
+      "n": 10,
+      "sparse": 0.9,
+      "shaped": 14.326930049622987,
+      "contact": 0.9,
+      "legal_return": 0.9,
+      "recovered": 1.0,
+      "fall": 0.0,
+      "abstained": 0.1
+    }
+  },
+  "stages": {
+    "nominal": {
+      "fixed": {
+        "n": 2,
+        "sparse": 1.0,
+        "shaped": 15.934803775579967,
+        "contact": 1.0,
+        "legal_return": 1.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "random": {
+        "n": 2,
+        "sparse": 0.5,
+        "shaped": 8.901087812359743,
+        "contact": 1.0,
+        "legal_return": 0.5,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "bc": {
+        "n": 2,
+        "sparse": 1.0,
+        "shaped": 15.921233565495182,
+        "contact": 1.0,
+        "legal_return": 1.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "planner": {
+        "n": 2,
+        "sparse": 1.0,
+        "shaped": 15.918998962169507,
+        "contact": 1.0,
+        "legal_return": 1.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      }
+    },
+    "central": {
+      "fixed": {
+        "n": 2,
+        "sparse": 1.0,
+        "shaped": 15.934803775579967,
+        "contact": 1.0,
+        "legal_return": 1.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "random": {
+        "n": 2,
+        "sparse": 0.5,
+        "shaped": 9.413209396469757,
+        "contact": 1.0,
+        "legal_return": 0.5,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "bc": {
+        "n": 2,
+        "sparse": 1.0,
+        "shaped": 15.91883135928142,
+        "contact": 1.0,
+        "legal_return": 1.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "planner": {
+        "n": 2,
+        "sparse": 1.0,
+        "shaped": 15.916909441662746,
+        "contact": 1.0,
+        "legal_return": 1.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      }
+    },
+    "timing_velocity": {
+      "fixed": {
+        "n": 2,
+        "sparse": 0.5,
+        "shaped": 8.934803775579967,
+        "contact": 1.0,
+        "legal_return": 0.5,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "random": {
+        "n": 2,
+        "sparse": 0.0,
+        "shaped": 1.1307165214115282,
+        "contact": 0.5,
+        "legal_return": 0.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "bc": {
+        "n": 2,
+        "sparse": 1.0,
+        "shaped": 15.904895318513415,
+        "contact": 1.0,
+        "legal_return": 1.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "planner": {
+        "n": 2,
+        "sparse": 1.0,
+        "shaped": 15.929285263992295,
+        "contact": 1.0,
+        "legal_return": 1.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      }
+    },
+    "expanded": {
+      "fixed": {
+        "n": 2,
+        "sparse": 0.0,
+        "shaped": 1.1785575672245747,
+        "contact": 0.5,
+        "legal_return": 0.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "random": {
+        "n": 2,
+        "sparse": 0.0,
+        "shaped": 1.5635176764420065,
+        "contact": 0.5,
+        "legal_return": 0.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "bc": {
+        "n": 2,
+        "sparse": 1.0,
+        "shaped": 15.921839289313258,
+        "contact": 1.0,
+        "legal_return": 1.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "planner": {
+        "n": 2,
+        "sparse": 1.0,
+        "shaped": 15.932771823111604,
+        "contact": 1.0,
+        "legal_return": 1.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      }
+    },
+    "full": {
+      "fixed": {
+        "n": 2,
+        "sparse": 0.0,
+        "shaped": 1.1060465666838666,
+        "contact": 0.5,
+        "legal_return": 0.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "random": {
+        "n": 2,
+        "sparse": 0.0,
+        "shaped": 0.3734890246217258,
+        "contact": 0.0,
+        "legal_return": 0.0,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "bc": {
+        "n": 2,
+        "sparse": 0.5,
+        "shaped": 8.044497881901759,
+        "contact": 0.5,
+        "legal_return": 0.5,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.0
+      },
+      "planner": {
+        "n": 2,
+        "sparse": 0.5,
+        "shaped": 7.936684757178786,
+        "contact": 0.5,
+        "legal_return": 0.5,
+        "recovered": 1.0,
+        "fall": 0.0,
+        "abstained": 0.5
+      }
+    }
+  }
+}

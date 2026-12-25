@@ -61,6 +61,25 @@ def run(output, mode, *, racket=False, amplitude=1., origin=None, heading=0., fe
     if output is not None:
         output = Path(output)
         output.mkdir(parents=True, exist_ok=False)
+    return next(_episode(output, mode, swing, grip, racket=racket, origin=origin, heading=heading,
+                         feed=feed, seconds=seconds, display=display, weights=weights,
+                         swing_reference=swing_reference, shuttle_samples=shuttle_samples))
+
+
+def contact_episode(feed, weights, seconds=6.):
+    """Yield the observed launch, then accept a causal reference and yield final metrics.
+
+    The suspended frame owns all physics and tracker state. Close it on early reset.
+    """
+    return _episode(None, "contact", Forehand(), Grip.rolled(96), feed=feed, weights=weights,
+                    seconds=seconds, pause_at_release=True)
+
+
+def _episode(output, mode, swing, grip, *, racket=False, origin=None, heading=0., feed=None,
+             seconds=None, display=None, weights=None, swing_reference=None, shuttle_samples=None,
+             pause_at_release=False):
+    swinging = mode in ("swing", "contact")
+    release_tick = round(feed.release*1000) if pause_at_release else None
     loaded = racket or swinging
     model = make_model(grip if loaded else None)
     sim = Controller(weights=weights, model=model)
@@ -102,6 +121,9 @@ def run(output, mode, *, racket=False, amplitude=1., origin=None, heading=0., fe
         elapsed = time.perf_counter()-start
         active = shuttle is not None and not shuttle.stopped and t >= feed.release
         for tick in range(20):
+            if pause_at_release and 20*k+tick == release_tick:
+                # Any in-flight 20 ms PD command belongs to the shared nominal prefix.
+                swing_reference = yield np.r_[feed.release, shuttle.p, shuttle.v]
             start = time.perf_counter()
             data.ctrl[:], count = pd_control(target, data)
             saturation += count
@@ -193,6 +215,10 @@ def run(output, mode, *, racket=False, amplitude=1., origin=None, heading=0., fe
     if loaded:
         result["grip"] = vars(grip)
     if shuttle:
+        if pause_at_release:
+            result["last_shuttle"] = shuttle.samples[-1].copy()
+            stroke = (np.array(times) >= 2.30) & (np.array(times) <= 2.90)
+            result["stroke_slip_m_s"] = float(np.max(np.asarray(slip)[stroke], initial=0.))
         if shuttle_samples is not None:
             shuttle_samples.extend(shuttle.samples)
         if output is not None:
@@ -204,7 +230,7 @@ def run(output, mode, *, racket=False, amplitude=1., origin=None, heading=0., fe
                                         and shuttle.landing and shuttle.landing["region"]=="opponent"))
     if output is not None:
         (output/"metrics.json").write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
-    return result
+    yield result
 
 
 def tilt(qpos):

@@ -24,6 +24,9 @@ Add `--viewer` for interactive playback or `--video` for MP4. See the
 [swing feasibility report](docs/swing_feasibility.md) for all six demo modes,
 trajectory files, failure cases and the limits of this scripted result.
 
+The [G1 Gymnasium environment](docs/forehand_env.md) exposes one stationary
+swing decision per feed with six bounded actions and frozen TWIST execution.
+
 ## Pretrained Unitree G1 controller
 
 The G1 research path runs the pinned TWIST checkpoint directly in MuJoCo.
