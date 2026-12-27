@@ -12,6 +12,7 @@ import numpy as np
 import torch
 
 ROOT = Path(__file__).resolve().parents[1]
+SOLVERS = {"PGS": mujoco.mjtSolver.mjSOL_PGS, "Newton": mujoco.mjtSolver.mjSOL_NEWTON}
 BODY = np.array(list(range(19)) + list(range(20, 24)))
 WRISTS = np.array([19, 24])
 DEFAULT = np.array([-0.2, 0, 0, 0.4, -0.2, 0] * 2 +
@@ -121,7 +122,9 @@ def pd_control(target, data):
 class Controller:
     """Headless simulator used by the demo. Each instance owns its physics and history."""
 
-    def __init__(self, checkpoint=CHECKPOINT, *, weights=None, model=None):
+    def __init__(self, checkpoint=CHECKPOINT, *, weights=None, model=None, solver=None):
+        if solver is not None and solver not in SOLVERS:
+            raise ValueError("Expected solver 'PGS' or 'Newton'")
         if weights is None:
             weights = FrozenPolicy(checkpoint)
         elif checkpoint != CHECKPOINT:
@@ -129,6 +132,8 @@ class Controller:
         if model is None:
             model = mujoco.MjModel.from_xml_path(str(ROOT / "assets/g1/g1_sim2sim_with_wrist_roll.xml"))
         self.model = model
+        if solver is not None:
+            self.model.opt.solver = SOLVERS[solver]
         self.model.opt.timestep = 0.001
         self.data = mujoco.MjData(self.model)
         actual = [self.model.joint(i).name for i in range(1, self.model.njnt)]

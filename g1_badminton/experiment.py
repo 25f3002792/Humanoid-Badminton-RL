@@ -44,7 +44,8 @@ def support(model, data, feet, floor):
 
 def run(output, mode, *, racket=False, amplitude=1., origin=None, heading=0., feed=None,
         seconds=None, grip=None, display=None, weights=None, timing_offset_ms=0.,
-        duration_multiplier=1., wrist_roll_deg=0., swing_reference=None, shuttle_samples=None):
+        duration_multiplier=1., wrist_roll_deg=0., swing_reference=None, shuttle_samples=None,
+        solver=None):
     """Return episode metrics. Pass output=None to skip per-episode files in batch runs."""
     if mode not in ("stand", "motion", "swing", "contact", "flight"):
         raise ValueError("Unknown court experiment")
@@ -63,7 +64,7 @@ def run(output, mode, *, racket=False, amplitude=1., origin=None, heading=0., fe
         output.mkdir(parents=True, exist_ok=False)
     return next(_episode(output, mode, swing, grip, racket=racket, origin=origin, heading=heading,
                          feed=feed, seconds=seconds, display=display, weights=weights,
-                         swing_reference=swing_reference, shuttle_samples=shuttle_samples))
+                         swing_reference=swing_reference, shuttle_samples=shuttle_samples, solver=solver))
 
 
 def contact_episode(feed, weights, seconds=6.):
@@ -77,12 +78,12 @@ def contact_episode(feed, weights, seconds=6.):
 
 def _episode(output, mode, swing, grip, *, racket=False, origin=None, heading=0., feed=None,
              seconds=None, display=None, weights=None, swing_reference=None, shuttle_samples=None,
-             pause_at_release=False):
+             pause_at_release=False, solver=None):
     swinging = mode in ("swing", "contact")
     release_tick = round(feed.release*1000) if pause_at_release else None
     loaded = racket or swinging
     model = make_model(grip if loaded else None)
-    sim = Controller(weights=weights, model=model)
+    sim = Controller(weights=weights, model=model, solver=solver)
     data = sim.data
     motion = Motion() if mode == "motion" else None
     def source(t):
@@ -188,6 +189,10 @@ def _episode(output, mode, swing, grip, *, racket=False, origin=None, heading=0.
                   max_foot_xy_drift_m=np.linalg.norm(np.asarray(foot_xy)-foot_xy[0],axis=2).max(axis=0).tolist(),
                   max_loaded_contact_slip_m_s=np.max(slip,axis=0).tolist(),
                   supported_frame_fraction=np.mean(loaded_feet,axis=0).tolist())
+    if solver is not None:
+        result.update(solver=solver,
+                      timestep_s=model.opt.timestep, iterations=model.opt.iterations,
+                      tolerance=model.opt.tolerance)
     if output is not None:
         np.savez_compressed(output/"reference.npz",time=times,reference=refs,qpos=qrefs,
                             face_center=desired_centers,face_rotation=desired_rotations)

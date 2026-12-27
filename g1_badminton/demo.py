@@ -8,6 +8,7 @@ import time
 import mujoco
 import numpy as np
 
+from twist_baseline.controller import SOLVERS
 from .experiment import run
 from .reference import Forehand
 from .shuttle import Feed
@@ -34,6 +35,7 @@ def main():
     parser.add_argument("--launch-position", type=float, nargs=3)
     parser.add_argument("--launch-velocity", type=float, nargs=3)
     parser.add_argument("--seconds", type=float)
+    parser.add_argument("--solver", choices=SOLVERS)
     parser.add_argument("--viewer", action="store_true")
     parser.add_argument("--video", action="store_true")
     parser.add_argument("--camera", choices=["player","court"], default="player")
@@ -92,7 +94,7 @@ def main():
                 time.sleep(max(0,t-(time.perf_counter()-start)))
         result = run(args.output,args.mode,racket=args.racket,**vars(swing),
                      grip=grip,origin=args.xy,heading=args.heading,feed=feed,seconds=args.seconds,
-                     display=draw if args.viewer or args.video else None)
+                     display=draw if args.viewer or args.video else None, solver=args.solver)
     print(json.dumps(result,indent=2))
     if result["fall"] or result["warnings"]:
         raise SystemExit(1)

@@ -1,0 +1,581 @@
+{
+  "16": {
+    "mujoco": "4.2.0",
+    "torch": "2.6.0+cu126",
+    "solver": "Newton",
+    "grip_deg": 96,
+    "controller_hz": 50,
+    "physics_hz": 1000,
+    "warmup_frames": 10,
+    "smoke": false,
+    "forehand": {
+      "base": {
+        "timing_offset_ms": 80.0,
+        "duration_multiplier": 1.08,
+        "amplitude": 0.9,
+        "wrist_roll_deg": 8.0
+      },
+      "lateral_m": 0.02,
+      "vertical_m": -0.03
+    },
+    "results": {
+      "stand": [
+        {
+          "backend": "warp",
+          "workers_or_batch": 16,
+          "frames_per_episode": 750,
+          "physics_steps_s": 2076.634055483966,
+          "controller_frames_s": 103.8317027741983,
+          "episodes_s": 0.13844227036559775,
+          "init_s": 6.445349179999539,
+          "first_frame_s": 1.0301951029996417,
+          "warmup_s": 1.844072526000673,
+          "wall_s": 115.57163832799961,
+          "host_loop_s": 115.5716018080002,
+          "final_sync_s": 3.651999941212125e-05,
+          "falls": 0,
+          "warnings": {},
+          "peak_mib": {
+            "torch_allocated": 13.8564453125,
+            "torch_reserved": 24.0,
+            "warp_pool": 84.09329891204834
+          },
+          "instrumented": {
+            "backend": "warp",
+            "workers_or_batch": 16,
+            "frames_per_episode": 750,
+            "physics_steps_s": 2167.881937489615,
+            "controller_frames_s": 108.39409687448077,
+            "episodes_s": 0.1445254624993077,
+            "wall_s": 110.70713577599963,
+            "host_loop_s": 110.70711056099935,
+            "final_sync_s": 2.5215000277967192e-05,
+            "falls": 0,
+            "warnings": {}
+          },
+          "wall_overhead_pct": -4.209079859363252,
+          "throughput_loss_pct": -4.394028007230366,
+          "mean_ms_per_batched_frame": {
+            "reference_generation": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.033905923992278986,
+              "cuda_stream_ms": 0.04446779764862731
+            },
+            "reference_upload": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.052550483970359586,
+              "cuda_stream_ms": 0.06811153071559965
+            },
+            "observation": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.882285773390322,
+              "cuda_stream_ms": 0.9072375883062681
+            },
+            "twist_inference": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.6643880320625613,
+              "cuda_stream_ms": 0.6993952006101608
+            },
+            "target_mapping": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.4098050640168367,
+              "cuda_stream_ms": 0.42114773311217624
+            },
+            "diagnostics": {
+              "calls_per_frame": 21,
+              "host_dispatch_ms": 10.54187968642509,
+              "cuda_stream_ms": 11.476046978722016
+            },
+            "pd_control": {
+              "calls_per_frame": 20,
+              "host_dispatch_ms": 6.770921682737632,
+              "cuda_stream_ms": 7.237026174217463
+            },
+            "physics": {
+              "calls_per_frame": 20,
+              "host_dispatch_ms": 126.61242331201356,
+              "cuda_stream_ms": 126.73412680371602
+            }
+          },
+          "vs_cpu_1": null,
+          "vs_cpu_fastest": null
+        }
+      ],
+      "forehand": [
+        {
+          "backend": "warp",
+          "workers_or_batch": 16,
+          "frames_per_episode": 300,
+          "physics_steps_s": 2383.678912585073,
+          "controller_frames_s": 119.18394562925363,
+          "episodes_s": 0.3972798187641787,
+          "init_s": 5.231228329999794,
+          "first_frame_s": 0.45975196300059906,
+          "warmup_s": 1.2470294760005345,
+          "wall_s": 40.273880635999376,
+          "host_loop_s": 40.2738557749999,
+          "final_sync_s": 2.486099947418552e-05,
+          "falls": 0,
+          "warnings": {},
+          "peak_mib": {
+            "torch_allocated": 13.69140625,
+            "torch_reserved": 24.0,
+            "warp_pool": 84.09329891204834
+          },
+          "instrumented": {
+            "backend": "warp",
+            "workers_or_batch": 16,
+            "frames_per_episode": 300,
+            "physics_steps_s": 2291.6339895673354,
+            "controller_frames_s": 114.58169947836677,
+            "episodes_s": 0.3819389982612226,
+            "wall_s": 41.89150642599998,
+            "host_loop_s": 41.891479593999975,
+            "final_sync_s": 2.68320000031963e-05,
+            "falls": 0,
+            "warnings": {}
+          },
+          "wall_overhead_pct": 4.01656300424813,
+          "throughput_loss_pct": 3.8614648362146786,
+          "mean_ms_per_batched_frame": {
+            "reference_generation": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.7149234233111201,
+              "cuda_stream_ms": 0.7412916264931361
+            },
+            "reference_upload": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.0592397833194506,
+              "cuda_stream_ms": 0.06574336025243004
+            },
+            "observation": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.7945821632893058,
+              "cuda_stream_ms": 0.8117991451422374
+            },
+            "twist_inference": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.6171599434613503,
+              "cuda_stream_ms": 0.6535610664884249
+            },
+            "target_mapping": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.36037347662083147,
+              "cuda_stream_ms": 0.3729925324519475
+            },
+            "diagnostics": {
+              "calls_per_frame": 21,
+              "host_dispatch_ms": 9.39869855653645,
+              "cuda_stream_ms": 10.388448001220823
+            },
+            "pd_control": {
+              "calls_per_frame": 20,
+              "host_dispatch_ms": 6.078338686438656,
+              "cuda_stream_ms": 6.504149973466992
+            },
+            "physics": {
+              "calls_per_frame": 20,
+              "host_dispatch_ms": 120.12474826034425,
+              "cuda_stream_ms": 120.08206032594045
+            }
+          },
+          "vs_cpu_1": null,
+          "vs_cpu_fastest": null
+        }
+      ]
+    },
+    "profile": {
+      "cuda_graph": "No explicit capture or replay",
+      "host_dispatch_ms": "CPU wall time including blocking calls, excluding event markers",
+      "cuda_stream_ms": "CUDA event spans include idle gaps during host dispatch. Times overlap host.",
+      "comparison": "Ordinary first, instrumented second after reset. Both include final device sync."
+    },
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "128": {
+    "mujoco": "4.2.0",
+    "torch": "2.6.0+cu126",
+    "solver": "Newton",
+    "grip_deg": 96,
+    "controller_hz": 50,
+    "physics_hz": 1000,
+    "warmup_frames": 10,
+    "smoke": false,
+    "forehand": {
+      "base": {
+        "timing_offset_ms": 80.0,
+        "duration_multiplier": 1.08,
+        "amplitude": 0.9,
+        "wrist_roll_deg": 8.0
+      },
+      "lateral_m": 0.02,
+      "vertical_m": -0.03
+    },
+    "results": {
+      "stand": [
+        {
+          "backend": "warp",
+          "workers_or_batch": 128,
+          "frames_per_episode": 750,
+          "physics_steps_s": 10545.157817857023,
+          "controller_frames_s": 527.2578908928512,
+          "episodes_s": 0.7030105211904681,
+          "init_s": 4.662009798999861,
+          "first_frame_s": 0.633008744000108,
+          "warmup_s": 2.314979480999682,
+          "wall_s": 182.0740887110005,
+          "host_loop_s": 182.07405576900055,
+          "final_sync_s": 3.294199996162206e-05,
+          "falls": 0,
+          "warnings": {},
+          "peak_mib": {
+            "torch_allocated": 17.53173828125,
+            "torch_reserved": 26.0,
+            "warp_pool": 344.1575689315796
+          },
+          "instrumented": {
+            "backend": "warp",
+            "workers_or_batch": 128,
+            "frames_per_episode": 750,
+            "physics_steps_s": 10304.393229122325,
+            "controller_frames_s": 515.2196614561162,
+            "episodes_s": 0.686959548608155,
+            "wall_s": 186.3282929240013,
+            "host_loop_s": 186.32825399000103,
+            "final_sync_s": 3.8934000258450396e-05,
+            "falls": 0,
+            "warnings": {}
+          },
+          "wall_overhead_pct": 2.3365236883065243,
+          "throughput_loss_pct": 2.283176723320257,
+          "mean_ms_per_batched_frame": {
+            "reference_generation": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.032122434611665085,
+              "cuda_stream_ms": 0.041393322773588204
+            },
+            "reference_upload": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.04930489731244355,
+              "cuda_stream_ms": 0.0618717867291222
+            },
+            "observation": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.7436853573599365,
+              "cuda_stream_ms": 0.7621512103279432
+            },
+            "twist_inference": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.6145114599809555,
+              "cuda_stream_ms": 0.6455119785666465
+            },
+            "target_mapping": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.3571394240158649,
+              "cuda_stream_ms": 0.3660640426874161
+            },
+            "diagnostics": {
+              "calls_per_frame": 21,
+              "host_dispatch_ms": 10.091971784245592,
+              "cuda_stream_ms": 10.866375250170629
+            },
+            "pd_control": {
+              "calls_per_frame": 20,
+              "host_dispatch_ms": 6.577584333283691,
+              "cuda_stream_ms": 6.839593598032991
+            },
+            "physics": {
+              "calls_per_frame": 20,
+              "host_dispatch_ms": 228.2742186868284,
+              "cuda_stream_ms": 228.83898856099447
+            }
+          },
+          "vs_cpu_1": null,
+          "vs_cpu_fastest": null
+        }
+      ],
+      "forehand": [
+        {
+          "backend": "warp",
+          "workers_or_batch": 128,
+          "frames_per_episode": 300,
+          "physics_steps_s": 9847.352265894702,
+          "controller_frames_s": 492.3676132947351,
+          "episodes_s": 1.6412253776491172,
+          "init_s": 5.317381517001195,
+          "first_frame_s": 0.6841886709989922,
+          "warmup_s": 2.6263628270007757,
+          "wall_s": 77.99050742399959,
+          "host_loop_s": 77.99046834600085,
+          "final_sync_s": 3.90779987355927e-05,
+          "falls": 0,
+          "warnings": {},
+          "peak_mib": {
+            "torch_allocated": 16.21337890625,
+            "torch_reserved": 28.0,
+            "warp_pool": 344.1575689315796
+          },
+          "instrumented": {
+            "backend": "warp",
+            "workers_or_batch": 128,
+            "frames_per_episode": 300,
+            "physics_steps_s": 9146.438320479776,
+            "controller_frames_s": 457.3219160239888,
+            "episodes_s": 1.5244063867466295,
+            "wall_s": 83.96711081300055,
+            "host_loop_s": 83.96706796400031,
+            "final_sync_s": 4.284900023776572e-05,
+            "falls": 0,
+            "warnings": {}
+          },
+          "wall_overhead_pct": 7.663244651696943,
+          "throughput_loss_pct": 7.1177909197223554,
+          "mean_ms_per_batched_frame": {
+            "reference_generation": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 5.237693470044178,
+              "cuda_stream_ms": 5.322140798568726
+            },
+            "reference_upload": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.10359488000782828,
+              "cuda_stream_ms": 0.1075303466587017
+            },
+            "observation": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.8507021366494882,
+              "cuda_stream_ms": 0.8668284752964973
+            },
+            "twist_inference": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.638096673325587,
+              "cuda_stream_ms": 0.663503252863884
+            },
+            "target_mapping": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.33578938334054936,
+              "cuda_stream_ms": 0.3540587737907966
+            },
+            "diagnostics": {
+              "calls_per_frame": 21,
+              "host_dispatch_ms": 10.968374066627197,
+              "cuda_stream_ms": 11.557393915454547
+            },
+            "pd_control": {
+              "calls_per_frame": 20,
+              "host_dispatch_ms": 7.162210336203619,
+              "cuda_stream_ms": 7.526933550015092
+            },
+            "physics": {
+              "calls_per_frame": 20,
+              "host_dispatch_ms": 252.60606036352934,
+              "cuda_stream_ms": 253.47833576202393
+            }
+          },
+          "vs_cpu_1": null,
+          "vs_cpu_fastest": null
+        }
+      ]
+    },
+    "profile": {
+      "cuda_graph": "No explicit capture or replay",
+      "host_dispatch_ms": "CPU wall time including blocking calls, excluding event markers",
+      "cuda_stream_ms": "CUDA event spans include idle gaps during host dispatch. Times overlap host.",
+      "comparison": "Ordinary first, instrumented second after reset. Both include final device sync."
+    },
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  },
+  "256": {
+    "mujoco": "4.2.0",
+    "torch": "2.6.0+cu126",
+    "solver": "Newton",
+    "grip_deg": 96,
+    "controller_hz": 50,
+    "physics_hz": 1000,
+    "warmup_frames": 10,
+    "smoke": false,
+    "forehand": {
+      "base": {
+        "timing_offset_ms": 80.0,
+        "duration_multiplier": 1.08,
+        "amplitude": 0.9,
+        "wrist_roll_deg": 8.0
+      },
+      "lateral_m": 0.02,
+      "vertical_m": -0.03
+    },
+    "results": {
+      "stand": [
+        {
+          "backend": "warp",
+          "workers_or_batch": 256,
+          "frames_per_episode": 750,
+          "physics_steps_s": 19482.486653645232,
+          "controller_frames_s": 974.1243326822616,
+          "episodes_s": 1.2988324435763487,
+          "init_s": 5.360835825000322,
+          "first_frame_s": 0.7577247009994608,
+          "warmup_s": 2.8291116790005617,
+          "wall_s": 197.10009652600093,
+          "host_loop_s": 197.10006402600084,
+          "final_sync_s": 3.2500000088475645e-05,
+          "falls": 0,
+          "warnings": {},
+          "peak_mib": {
+            "torch_allocated": 22.30126953125,
+            "torch_reserved": 44.0,
+            "warp_pool": 363.5613775253296
+          },
+          "instrumented": {
+            "backend": "warp",
+            "workers_or_batch": 256,
+            "frames_per_episode": 750,
+            "physics_steps_s": 20098.84158181153,
+            "controller_frames_s": 1004.9420790905765,
+            "episodes_s": 1.3399227721207687,
+            "wall_s": 191.0557871889996,
+            "host_loop_s": 191.05575409499943,
+            "final_sync_s": 3.309400017315056e-05,
+            "falls": 0,
+            "warnings": {}
+          },
+          "wall_overhead_pct": -3.06661916637061,
+          "throughput_loss_pct": -3.1636358290586974,
+          "mean_ms_per_batched_frame": {
+            "reference_generation": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.032018445340023995,
+              "cuda_stream_ms": 0.03844723216661562
+            },
+            "reference_upload": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.044734351952987104,
+              "cuda_stream_ms": 0.059145515110964574
+            },
+            "observation": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.7011104440049772,
+              "cuda_stream_ms": 0.7257180164853732
+            },
+            "twist_inference": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.5817316612786575,
+              "cuda_stream_ms": 0.6339909555912018
+            },
+            "target_mapping": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.34799892537557753,
+              "cuda_stream_ms": 0.3310396159887314
+            },
+            "diagnostics": {
+              "calls_per_frame": 21,
+              "host_dispatch_ms": 9.043741729292378,
+              "cuda_stream_ms": 9.97442116423448
+            },
+            "pd_control": {
+              "calls_per_frame": 20,
+              "host_dispatch_ms": 5.877200072017634,
+              "cuda_stream_ms": 5.987530451123913
+            },
+            "physics": {
+              "calls_per_frame": 20,
+              "host_dispatch_ms": 236.6247763331538,
+              "cuda_stream_ms": 236.97490614700317
+            }
+          },
+          "vs_cpu_1": null,
+          "vs_cpu_fastest": null
+        }
+      ],
+      "forehand": [
+        {
+          "backend": "warp",
+          "workers_or_batch": 256,
+          "frames_per_episode": 300,
+          "physics_steps_s": 19397.61147959868,
+          "controller_frames_s": 969.880573979934,
+          "episodes_s": 3.2329352465997796,
+          "init_s": 4.923742822998975,
+          "first_frame_s": 0.5831059070005722,
+          "warmup_s": 2.6957127549994766,
+          "wall_s": 79.18500695900002,
+          "host_loop_s": 79.18494483299946,
+          "final_sync_s": 6.212600055732764e-05,
+          "falls": 0,
+          "warnings": {},
+          "peak_mib": {
+            "torch_allocated": 19.59716796875,
+            "torch_reserved": 24.0,
+            "warp_pool": 363.5613775253296
+          },
+          "instrumented": {
+            "backend": "warp",
+            "workers_or_batch": 256,
+            "frames_per_episode": 300,
+            "physics_steps_s": 17552.091205408557,
+            "controller_frames_s": 877.6045602704279,
+            "episodes_s": 2.9253485342347596,
+            "wall_s": 87.51093998000033,
+            "host_loop_s": 87.51089046400011,
+            "final_sync_s": 4.951600021740887e-05,
+            "falls": 0,
+            "warnings": {}
+          },
+          "wall_overhead_pct": 10.514532157976909,
+          "throughput_loss_pct": 9.514162484031264,
+          "mean_ms_per_batched_frame": {
+            "reference_generation": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 9.584823786735797,
+              "cuda_stream_ms": 9.673355525334676
+            },
+            "reference_upload": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.1020855534200867,
+              "cuda_stream_ms": 0.09376864021023114
+            },
+            "observation": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.8189565633438178,
+              "cuda_stream_ms": 0.8431080547968547
+            },
+            "twist_inference": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.600722053344119,
+              "cuda_stream_ms": 0.6617097609241803
+            },
+            "target_mapping": {
+              "calls_per_frame": 1,
+              "host_dispatch_ms": 0.3398628899230971,
+              "cuda_stream_ms": 0.32096991886695225
+            },
+            "diagnostics": {
+              "calls_per_frame": 21,
+              "host_dispatch_ms": 10.467046966550697,
+              "cuda_stream_ms": 11.253126078099012
+            },
+            "pd_control": {
+              "calls_per_frame": 20,
+              "host_dispatch_ms": 6.7756955668846786,
+              "cuda_stream_ms": 7.04330634628733
+            },
+            "physics": {
+              "calls_per_frame": 20,
+              "host_dispatch_ms": 261.1769016598919,
+              "cuda_stream_ms": 261.7969405523936
+            }
+          },
+          "vs_cpu_1": null,
+          "vs_cpu_fastest": null
+        }
+      ]
+    },
+    "profile": {
+      "cuda_graph": "No explicit capture or replay",
+      "host_dispatch_ms": "CPU wall time including blocking calls, excluding event markers",
+      "cuda_stream_ms": "CUDA event spans include idle gaps during host dispatch. Times overlap host.",
+      "comparison": "Ordinary first, instrumented second after reset. Both include final device sync."
+    },
+    "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU"
+  }
+}

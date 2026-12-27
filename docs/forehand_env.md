@@ -15,6 +15,39 @@ with ForehandEnv(arrival_ranges={"y_m": (-.85, -.70)},
     last, reward, terminated, truncated, info = env.step(fixed_action(obs))
 ```
 
+## Phase 5C.4D batched CUDA decisions
+
+```python
+import torch
+from g1_badminton.curriculum import Curriculum
+from g1_badminton.warp_env import WarpForehandEnv
+
+env = WarpForehandEnv(nworld=256, curriculum=Curriculum(), reward="shaped")
+try:
+    launch, _ = env.reset(seed=51)
+    action = torch.zeros((env.nworld, 6), device=env.device)
+    final, reward, terminated, truncated, info = env.step(action)
+finally:
+    env.close()
+```
+
+Each decision accepts a full batch of six normalized coordinates per world.
+Both observations have shape `[nworld, 7]` in scalar feature order.
+Rewards and boolean termination and truncation flags have shape `[nworld]`.
+`info["action"]` contains decoded parameters in action order.
+`info["reward_components"]` maps term names to CUDA vectors.
+Absent event times and unsampled minimum distances use positive infinity.
+The integer landing codes are defined in `warp_shuttle.py`.
+
+Use `reset(mask=boolean_vector)` to restart selected rows. The next step
+consumes all pending decisions, including any previously pending rows.
+Use `info["valid"]` to select their results. Inactive rows retain their last
+observation and receive zero reward and two false completion flags. Reset
+before acting again. Pass a single `Feed` or a full list in world order via
+`options={"feed": feeds}` for evaluation. Training resets read the current
+curriculum stage. Host RNG streams and curriculum split checks run at reset.
+Physics, references, event recording and scoring run on the device.
+
 ## Decision boundary
 
 The headless simulator runs the nominal preparation at reset and pauses at

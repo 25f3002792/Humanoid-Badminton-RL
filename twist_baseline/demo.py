@@ -10,7 +10,7 @@ import mujoco
 import numpy as np
 import torch
 
-from .controller import BODY, Controller, ROOT, STAND, euler
+from .controller import BODY, Controller, ROOT, SOLVERS, STAND, euler
 from .motion import Motion
 
 
@@ -18,6 +18,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--mode", choices=["stand", "motion"], default="stand")
     parser.add_argument("--seconds", type=float, default=None)
+    parser.add_argument("--solver", choices=SOLVERS)
     parser.add_argument("--viewer", action="store_true")
     parser.add_argument("--realtime", action="store_true")
     parser.add_argument("--output", type=Path, required=True, help="New output directory; never overwritten")
@@ -29,7 +30,7 @@ def main():
         parser.error("--seconds must be finite and at least 0.02")
     args.output.mkdir(parents=True)
     setup_start = time.perf_counter()
-    controller = Controller()
+    controller = Controller(solver=args.solver)
     motion = Motion() if args.mode == "motion" else None
     duration = args.seconds if args.seconds is not None else (motion.duration if motion else 30.0)
     if motion:
@@ -97,6 +98,8 @@ def main():
                   torch=torch.__version__, mujoco=mujoco.__version__, numpy=np.__version__,
                   device="cpu", torch_threads=torch.get_num_threads(),
                   viewer=args.viewer, video=args.video, realtime=args.realtime)
+    if args.solver is not None:
+        result["solver"] = args.solver
     (args.output / "metrics.json").write_text(json.dumps(result, indent=2)+"\n")
     print(json.dumps(result, indent=2))
     if not result["success"]:

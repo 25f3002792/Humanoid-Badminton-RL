@@ -1,0 +1,4395 @@
+{
+  "1": {
+    "worlds": 1,
+    "mujoco": "4.2.0",
+    "solver": "Newton",
+    "seconds": 15.0,
+    "preflight": {
+      "frames": 12,
+      "passed": true,
+      "atol": {
+        "observation": 1e-06,
+        "action": 0.0001,
+        "target": 5e-05,
+        "torque": 0.008
+      },
+      "max_abs_error": {
+        "observation": 7.450580596923828e-09,
+        "action": 7.450580596923828e-07,
+        "target": 3.725290298461914e-07,
+        "torque": 2.0146369930751362e-05
+      }
+    },
+    "cpu": {
+      "frames": 750,
+      "finite": true,
+      "fell": false,
+      "min_pelvis_m": 0.7802182426772206,
+      "max_tilt_deg": 5.404117156957904,
+      "mean_joint_rmse_rad": 0.06233463309377989,
+      "saturation_fraction": 0.054728
+    },
+    "warp": {
+      "frames": 750,
+      "finite": true,
+      "fell": false,
+      "min_pelvis_m": 0.7802205681800842,
+      "max_tilt_deg": 5.404730499134389,
+      "mean_joint_rmse_rad": 0.06233475464091649,
+      "saturation_fraction": 0.05532533333333333
+    },
+    "falls": 0,
+    "nonfinite_worlds": 0,
+    "peak_mib": {
+      "torch_allocated": 13.439453125,
+      "torch_reserved": 24.0,
+      "warp_pool": 49.1801061630249
+    },
+    "cpu_warnings": 0,
+    "overflow_warnings": []
+  },
+  "16": {
+    "worlds": 16,
+    "mujoco": "4.2.0",
+    "solver": "Newton",
+    "seconds": 15.0,
+    "preflight": {
+      "frames": 12,
+      "passed": true,
+      "atol": {
+        "observation": 1e-06,
+        "action": 0.0001,
+        "target": 5e-05,
+        "torque": 0.008
+      },
+      "max_abs_error": {
+        "observation": 7.450580596923828e-09,
+        "action": 7.152557373046875e-07,
+        "target": 3.5762786865234375e-07,
+        "torque": 1.78813934361699e-05
+      }
+    },
+    "cpu": {
+      "frames": 750,
+      "finite": true,
+      "fell": false,
+      "min_pelvis_m": 0.7802182426772206,
+      "max_tilt_deg": 5.404117156957904,
+      "mean_joint_rmse_rad": 0.06233463309377989,
+      "saturation_fraction": 0.054728
+    },
+    "warp": [
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802191972732544,
+        "max_tilt_deg": 5.371632770304447,
+        "mean_joint_rmse_rad": 0.062325839823523514,
+        "saturation_fraction": 0.05538933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802190184593201,
+        "max_tilt_deg": 5.379613930690325,
+        "mean_joint_rmse_rad": 0.062326698341430356,
+        "saturation_fraction": 0.05528
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802197337150574,
+        "max_tilt_deg": 5.371845243196042,
+        "mean_joint_rmse_rad": 0.06232533187761542,
+        "saturation_fraction": 0.05507466666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802211046218872,
+        "max_tilt_deg": 5.387113428876555,
+        "mean_joint_rmse_rad": 0.062326572486213684,
+        "saturation_fraction": 0.05510933333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802224159240723,
+        "max_tilt_deg": 5.371616275454364,
+        "mean_joint_rmse_rad": 0.06232065573278119,
+        "saturation_fraction": 0.054984
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802215218544006,
+        "max_tilt_deg": 5.375311027631082,
+        "mean_joint_rmse_rad": 0.06232688309837677,
+        "saturation_fraction": 0.05523733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802196145057678,
+        "max_tilt_deg": 5.403585061687917,
+        "mean_joint_rmse_rad": 0.06233086430164603,
+        "saturation_fraction": 0.05524
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802256941795349,
+        "max_tilt_deg": 5.371574525883218,
+        "mean_joint_rmse_rad": 0.06232119362905231,
+        "saturation_fraction": 0.054984
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802208065986633,
+        "max_tilt_deg": 5.404386892285304,
+        "mean_joint_rmse_rad": 0.062334328787700795,
+        "saturation_fraction": 0.05509066666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802246809005737,
+        "max_tilt_deg": 5.371785959150695,
+        "mean_joint_rmse_rad": 0.062317556394381454,
+        "saturation_fraction": 0.05508533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802205085754395,
+        "max_tilt_deg": 5.3759857392054835,
+        "mean_joint_rmse_rad": 0.062323895307466085,
+        "saturation_fraction": 0.05507733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802236676216125,
+        "max_tilt_deg": 5.371874511046688,
+        "mean_joint_rmse_rad": 0.0623251712643445,
+        "saturation_fraction": 0.055184
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802202701568604,
+        "max_tilt_deg": 5.372036469191449,
+        "mean_joint_rmse_rad": 0.06232195550821183,
+        "saturation_fraction": 0.05506933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802236676216125,
+        "max_tilt_deg": 5.375117944872567,
+        "mean_joint_rmse_rad": 0.06232670581031196,
+        "saturation_fraction": 0.05512533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802202105522156,
+        "max_tilt_deg": 5.377576417722275,
+        "mean_joint_rmse_rad": 0.06231965430003178,
+        "saturation_fraction": 0.055149333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802207469940186,
+        "max_tilt_deg": 5.404447138779619,
+        "mean_joint_rmse_rad": 0.062335030520239795,
+        "saturation_fraction": 0.05523733333333333
+      }
+    ],
+    "falls": 0,
+    "nonfinite_worlds": 0,
+    "peak_mib": {
+      "torch_allocated": 15.046875,
+      "torch_reserved": 24.0,
+      "warp_pool": 83.98084545135498
+    },
+    "cpu_warnings": 0,
+    "overflow_warnings": []
+  },
+  "64": {
+    "worlds": 64,
+    "mujoco": "4.2.0",
+    "solver": "Newton",
+    "seconds": 15.0,
+    "preflight": {
+      "frames": 12,
+      "passed": true,
+      "atol": {
+        "observation": 1e-06,
+        "action": 0.0001,
+        "target": 5e-05,
+        "torque": 0.008
+      },
+      "max_abs_error": {
+        "observation": 7.450580596923828e-09,
+        "action": 8.940696716308594e-07,
+        "target": 4.470348358154297e-07,
+        "torque": 1.78813934361699e-05
+      }
+    },
+    "cpu": {
+      "frames": 750,
+      "finite": true,
+      "fell": false,
+      "min_pelvis_m": 0.7802182426772206,
+      "max_tilt_deg": 5.404117156957904,
+      "mean_joint_rmse_rad": 0.06233463309377989,
+      "saturation_fraction": 0.054728
+    },
+    "warp": [
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802238464355469,
+        "max_tilt_deg": 5.371482340825531,
+        "mean_joint_rmse_rad": 0.062321858264460406,
+        "saturation_fraction": 0.055205333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802248597145081,
+        "max_tilt_deg": 5.371958264780764,
+        "mean_joint_rmse_rad": 0.062315537863875343,
+        "saturation_fraction": 0.05513333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802260518074036,
+        "max_tilt_deg": 5.371667180075194,
+        "mean_joint_rmse_rad": 0.06231854428978043,
+        "saturation_fraction": 0.055101333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242040634155,
+        "max_tilt_deg": 5.37162705446391,
+        "mean_joint_rmse_rad": 0.062321788622604554,
+        "saturation_fraction": 0.055266666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802234292030334,
+        "max_tilt_deg": 5.370511148783652,
+        "mean_joint_rmse_rad": 0.06232110475783865,
+        "saturation_fraction": 0.05513066666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802249789237976,
+        "max_tilt_deg": 5.371790243782379,
+        "mean_joint_rmse_rad": 0.06232500901699702,
+        "saturation_fraction": 0.05512533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802252173423767,
+        "max_tilt_deg": 5.3860751087032135,
+        "mean_joint_rmse_rad": 0.06232277475204307,
+        "saturation_fraction": 0.05517866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802217602729797,
+        "max_tilt_deg": 5.370950915151873,
+        "mean_joint_rmse_rad": 0.06232510935708521,
+        "saturation_fraction": 0.055384
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802201509475708,
+        "max_tilt_deg": 5.37489748692597,
+        "mean_joint_rmse_rad": 0.06232438011470358,
+        "saturation_fraction": 0.05516533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802233695983887,
+        "max_tilt_deg": 5.374926978049733,
+        "mean_joint_rmse_rad": 0.062322707642036713,
+        "saturation_fraction": 0.05518133333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780222475528717,
+        "max_tilt_deg": 5.370870806543345,
+        "mean_joint_rmse_rad": 0.062323323549825754,
+        "saturation_fraction": 0.054949333333333336
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802268862724304,
+        "max_tilt_deg": 5.371724528536246,
+        "mean_joint_rmse_rad": 0.062322383326277625,
+        "saturation_fraction": 0.05524266666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802255749702454,
+        "max_tilt_deg": 5.3720373691448255,
+        "mean_joint_rmse_rad": 0.06231910029040629,
+        "saturation_fraction": 0.055317333333333336
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802218198776245,
+        "max_tilt_deg": 5.3712627845862,
+        "mean_joint_rmse_rad": 0.06232510986845365,
+        "saturation_fraction": 0.05524
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802239060401917,
+        "max_tilt_deg": 5.386427842787812,
+        "mean_joint_rmse_rad": 0.06232020417801499,
+        "saturation_fraction": 0.055072
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802256941795349,
+        "max_tilt_deg": 5.375050011480033,
+        "mean_joint_rmse_rad": 0.0623270217708847,
+        "saturation_fraction": 0.055050666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802208065986633,
+        "max_tilt_deg": 5.3717797009861465,
+        "mean_joint_rmse_rad": 0.06232232749008144,
+        "saturation_fraction": 0.05518666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802245616912842,
+        "max_tilt_deg": 5.372213582509134,
+        "mean_joint_rmse_rad": 0.06232820730167407,
+        "saturation_fraction": 0.05524266666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802252769470215,
+        "max_tilt_deg": 5.376114394806001,
+        "mean_joint_rmse_rad": 0.06232856930617607,
+        "saturation_fraction": 0.055112
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802253365516663,
+        "max_tilt_deg": 5.371815307977477,
+        "mean_joint_rmse_rad": 0.06232123520578447,
+        "saturation_fraction": 0.055114666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802212238311768,
+        "max_tilt_deg": 5.404266609430599,
+        "mean_joint_rmse_rad": 0.06233679652784601,
+        "saturation_fraction": 0.05518933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802213430404663,
+        "max_tilt_deg": 5.375691024899224,
+        "mean_joint_rmse_rad": 0.06232200856935824,
+        "saturation_fraction": 0.055197333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231907844543,
+        "max_tilt_deg": 5.371238576141085,
+        "mean_joint_rmse_rad": 0.06232319993275739,
+        "saturation_fraction": 0.055072
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802255153656006,
+        "max_tilt_deg": 5.371959426916762,
+        "mean_joint_rmse_rad": 0.06231995272931101,
+        "saturation_fraction": 0.055216
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802249193191528,
+        "max_tilt_deg": 5.371893209589806,
+        "mean_joint_rmse_rad": 0.06231898848522553,
+        "saturation_fraction": 0.05497333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802255749702454,
+        "max_tilt_deg": 5.372054350197839,
+        "mean_joint_rmse_rad": 0.06231943581608251,
+        "saturation_fraction": 0.055016
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242636680603,
+        "max_tilt_deg": 5.37586183166268,
+        "mean_joint_rmse_rad": 0.06232329205207493,
+        "saturation_fraction": 0.054968
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802238464355469,
+        "max_tilt_deg": 5.371721769205079,
+        "mean_joint_rmse_rad": 0.062325245053134914,
+        "saturation_fraction": 0.05518666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802203297615051,
+        "max_tilt_deg": 5.371550572779481,
+        "mean_joint_rmse_rad": 0.06232141025655395,
+        "saturation_fraction": 0.055114666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802194356918335,
+        "max_tilt_deg": 5.371764518097609,
+        "mean_joint_rmse_rad": 0.06232479444325245,
+        "saturation_fraction": 0.05508533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802292108535767,
+        "max_tilt_deg": 5.3715922418874635,
+        "mean_joint_rmse_rad": 0.06232340060023028,
+        "saturation_fraction": 0.05522666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802226543426514,
+        "max_tilt_deg": 5.375090186273787,
+        "mean_joint_rmse_rad": 0.06232253584074622,
+        "saturation_fraction": 0.05517866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802224159240723,
+        "max_tilt_deg": 5.402978910273192,
+        "mean_joint_rmse_rad": 0.06233997773312016,
+        "saturation_fraction": 0.05504266666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231311798096,
+        "max_tilt_deg": 5.371930860228679,
+        "mean_joint_rmse_rad": 0.0623198954499448,
+        "saturation_fraction": 0.055208
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802229523658752,
+        "max_tilt_deg": 5.371969293302302,
+        "mean_joint_rmse_rad": 0.062326079985024194,
+        "saturation_fraction": 0.055141333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802199125289917,
+        "max_tilt_deg": 5.386882327530519,
+        "mean_joint_rmse_rad": 0.06232421934911942,
+        "saturation_fraction": 0.055101333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802246809005737,
+        "max_tilt_deg": 5.371679112423608,
+        "mean_joint_rmse_rad": 0.06232028992741008,
+        "saturation_fraction": 0.05518933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802227139472961,
+        "max_tilt_deg": 5.3717871933451615,
+        "mean_joint_rmse_rad": 0.06232073246900101,
+        "saturation_fraction": 0.055184
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802221775054932,
+        "max_tilt_deg": 5.377126946689819,
+        "mean_joint_rmse_rad": 0.062320344426354646,
+        "saturation_fraction": 0.055272
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780224084854126,
+        "max_tilt_deg": 5.371100727019591,
+        "mean_joint_rmse_rad": 0.06232364309711554,
+        "saturation_fraction": 0.05523466666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802257537841797,
+        "max_tilt_deg": 5.379832368851444,
+        "mean_joint_rmse_rad": 0.062331997324266836,
+        "saturation_fraction": 0.054954666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802246809005737,
+        "max_tilt_deg": 5.383482725184863,
+        "mean_joint_rmse_rad": 0.06232682633989137,
+        "saturation_fraction": 0.055106666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802249193191528,
+        "max_tilt_deg": 5.371240080087025,
+        "mean_joint_rmse_rad": 0.06232707365404393,
+        "saturation_fraction": 0.05513866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802249789237976,
+        "max_tilt_deg": 5.371487117393537,
+        "mean_joint_rmse_rad": 0.062325173306071215,
+        "saturation_fraction": 0.055149333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780224621295929,
+        "max_tilt_deg": 5.371743722823046,
+        "mean_joint_rmse_rad": 0.062326597356991385,
+        "saturation_fraction": 0.05493866666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802252769470215,
+        "max_tilt_deg": 5.371952000570073,
+        "mean_joint_rmse_rad": 0.06231835769884613,
+        "saturation_fraction": 0.055106666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802250385284424,
+        "max_tilt_deg": 5.37213421626082,
+        "mean_joint_rmse_rad": 0.06231917463814507,
+        "saturation_fraction": 0.05514666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802230715751648,
+        "max_tilt_deg": 5.371812364436098,
+        "mean_joint_rmse_rad": 0.06232555368029448,
+        "saturation_fraction": 0.055202666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802188992500305,
+        "max_tilt_deg": 5.392832994393047,
+        "mean_joint_rmse_rad": 0.06232552131475078,
+        "saturation_fraction": 0.055192
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802192568778992,
+        "max_tilt_deg": 5.404194860826325,
+        "mean_joint_rmse_rad": 0.06233324580221363,
+        "saturation_fraction": 0.055144
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802204489707947,
+        "max_tilt_deg": 5.404421700018557,
+        "mean_joint_rmse_rad": 0.062335572638999644,
+        "saturation_fraction": 0.05522933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802249789237976,
+        "max_tilt_deg": 5.371565754778168,
+        "mean_joint_rmse_rad": 0.062316327197748954,
+        "saturation_fraction": 0.055216
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802191972732544,
+        "max_tilt_deg": 5.403477203542357,
+        "mean_joint_rmse_rad": 0.06233240125044652,
+        "saturation_fraction": 0.055096
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802213430404663,
+        "max_tilt_deg": 5.387064575129701,
+        "mean_joint_rmse_rad": 0.062326458026762274,
+        "saturation_fraction": 0.05508533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802175283432007,
+        "max_tilt_deg": 5.404531038577761,
+        "mean_joint_rmse_rad": 0.06233094090282077,
+        "saturation_fraction": 0.055306666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802234292030334,
+        "max_tilt_deg": 5.371857411829023,
+        "mean_joint_rmse_rad": 0.06232370656462844,
+        "saturation_fraction": 0.05529333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231907844543,
+        "max_tilt_deg": 5.371836848790368,
+        "mean_joint_rmse_rad": 0.06231885877008778,
+        "saturation_fraction": 0.055096
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242040634155,
+        "max_tilt_deg": 5.386440377591756,
+        "mean_joint_rmse_rad": 0.06231771099984079,
+        "saturation_fraction": 0.054976
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802255749702454,
+        "max_tilt_deg": 5.386353075960203,
+        "mean_joint_rmse_rad": 0.06232347142289121,
+        "saturation_fraction": 0.055317333333333336
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780224621295929,
+        "max_tilt_deg": 5.371769758482379,
+        "mean_joint_rmse_rad": 0.062326685157446424,
+        "saturation_fraction": 0.05500533333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802261710166931,
+        "max_tilt_deg": 5.371950322437833,
+        "mean_joint_rmse_rad": 0.06232074474505322,
+        "saturation_fraction": 0.055104
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802245020866394,
+        "max_tilt_deg": 5.374851433924744,
+        "mean_joint_rmse_rad": 0.06232641249108287,
+        "saturation_fraction": 0.055168
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802197933197021,
+        "max_tilt_deg": 5.383865328025627,
+        "mean_joint_rmse_rad": 0.06232241677770718,
+        "saturation_fraction": 0.05507733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802191972732544,
+        "max_tilt_deg": 5.392291762543932,
+        "mean_joint_rmse_rad": 0.06232855771198255,
+        "saturation_fraction": 0.05513066666666667
+      }
+    ],
+    "falls": 0,
+    "nonfinite_worlds": 0,
+    "peak_mib": {
+      "torch_allocated": 20.1923828125,
+      "torch_reserved": 24.0,
+      "warp_pool": 195.34321117401123
+    },
+    "cpu_warnings": 0,
+    "overflow_warnings": []
+  },
+  "128": {
+    "worlds": 128,
+    "mujoco": "4.2.0",
+    "solver": "Newton",
+    "seconds": 15.0,
+    "preflight": {
+      "frames": 12,
+      "passed": true,
+      "atol": {
+        "observation": 1e-06,
+        "action": 0.0001,
+        "target": 5e-05,
+        "torque": 0.008
+      },
+      "max_abs_error": {
+        "observation": 7.450580596923828e-09,
+        "action": 1.1324882507324219e-06,
+        "target": 5.662441253662109e-07,
+        "torque": 2.3126602172851562e-05
+      }
+    },
+    "cpu": {
+      "frames": 750,
+      "finite": true,
+      "fell": false,
+      "min_pelvis_m": 0.7802182426772206,
+      "max_tilt_deg": 5.404117156957904,
+      "mean_joint_rmse_rad": 0.06233463309377989,
+      "saturation_fraction": 0.054728
+    },
+    "warp": [
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231907844543,
+        "max_tilt_deg": 5.371793783112407,
+        "mean_joint_rmse_rad": 0.0623244681802067,
+        "saturation_fraction": 0.05545866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802236080169678,
+        "max_tilt_deg": 5.371768694561276,
+        "mean_joint_rmse_rad": 0.062323558872407744,
+        "saturation_fraction": 0.05525066666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802214026451111,
+        "max_tilt_deg": 5.371812848232396,
+        "mean_joint_rmse_rad": 0.06232529083931788,
+        "saturation_fraction": 0.05514666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.78022700548172,
+        "max_tilt_deg": 5.372136538495825,
+        "mean_joint_rmse_rad": 0.06232139722735976,
+        "saturation_fraction": 0.05497866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802181839942932,
+        "max_tilt_deg": 5.404552738724369,
+        "mean_joint_rmse_rad": 0.06233054096571948,
+        "saturation_fraction": 0.05510933333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802201509475708,
+        "max_tilt_deg": 5.375738097519368,
+        "mean_joint_rmse_rad": 0.06232540215858688,
+        "saturation_fraction": 0.055152
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780221164226532,
+        "max_tilt_deg": 5.3750888911111465,
+        "mean_joint_rmse_rad": 0.06232219754947268,
+        "saturation_fraction": 0.05510933333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802267074584961,
+        "max_tilt_deg": 5.371940215082627,
+        "mean_joint_rmse_rad": 0.06232740654915739,
+        "saturation_fraction": 0.05508266666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802262902259827,
+        "max_tilt_deg": 5.386869357865842,
+        "mean_joint_rmse_rad": 0.06232434510017152,
+        "saturation_fraction": 0.055141333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802228927612305,
+        "max_tilt_deg": 5.372056783045727,
+        "mean_joint_rmse_rad": 0.06232144599139855,
+        "saturation_fraction": 0.05529066666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780219554901123,
+        "max_tilt_deg": 5.404589801011271,
+        "mean_joint_rmse_rad": 0.06233730769677836,
+        "saturation_fraction": 0.055152
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802261710166931,
+        "max_tilt_deg": 5.370608932168731,
+        "mean_joint_rmse_rad": 0.06232712522749774,
+        "saturation_fraction": 0.055192
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802202701568604,
+        "max_tilt_deg": 5.372285961468737,
+        "mean_joint_rmse_rad": 0.06233074346425078,
+        "saturation_fraction": 0.054946666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802218198776245,
+        "max_tilt_deg": 5.371660722665273,
+        "mean_joint_rmse_rad": 0.06232491351349991,
+        "saturation_fraction": 0.054994666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802234888076782,
+        "max_tilt_deg": 5.371937122365588,
+        "mean_joint_rmse_rad": 0.06232486945168399,
+        "saturation_fraction": 0.05513333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802215814590454,
+        "max_tilt_deg": 5.387366816587934,
+        "mean_joint_rmse_rad": 0.06232906484440351,
+        "saturation_fraction": 0.05532533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802248597145081,
+        "max_tilt_deg": 5.375430844222981,
+        "mean_joint_rmse_rad": 0.06232558915734923,
+        "saturation_fraction": 0.05511733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802209854125977,
+        "max_tilt_deg": 5.374971012960193,
+        "mean_joint_rmse_rad": 0.062320397821613915,
+        "saturation_fraction": 0.05513066666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780224084854126,
+        "max_tilt_deg": 5.375300756159959,
+        "mean_joint_rmse_rad": 0.06232485732571242,
+        "saturation_fraction": 0.055093333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802184820175171,
+        "max_tilt_deg": 5.393209405414389,
+        "mean_joint_rmse_rad": 0.06232726154293336,
+        "saturation_fraction": 0.055264
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802236676216125,
+        "max_tilt_deg": 5.371868776182482,
+        "mean_joint_rmse_rad": 0.06231861042953428,
+        "saturation_fraction": 0.055072
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802219986915588,
+        "max_tilt_deg": 5.40332603354097,
+        "mean_joint_rmse_rad": 0.06233673662011534,
+        "saturation_fraction": 0.055010666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802249789237976,
+        "max_tilt_deg": 5.375880383446733,
+        "mean_joint_rmse_rad": 0.06232568536003878,
+        "saturation_fraction": 0.05522933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780217170715332,
+        "max_tilt_deg": 5.4040365516475815,
+        "mean_joint_rmse_rad": 0.06233259815896356,
+        "saturation_fraction": 0.055010666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.78022301197052,
+        "max_tilt_deg": 5.372098858986534,
+        "mean_joint_rmse_rad": 0.06232202195647229,
+        "saturation_fraction": 0.055368
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802210450172424,
+        "max_tilt_deg": 5.38627806800755,
+        "mean_joint_rmse_rad": 0.062324087584433994,
+        "saturation_fraction": 0.05514666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.78022301197052,
+        "max_tilt_deg": 5.371837470732497,
+        "mean_joint_rmse_rad": 0.06232519921713844,
+        "saturation_fraction": 0.05529333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242636680603,
+        "max_tilt_deg": 5.375041018971601,
+        "mean_joint_rmse_rad": 0.06232311271061832,
+        "saturation_fraction": 0.055466666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802249789237976,
+        "max_tilt_deg": 5.376117836506596,
+        "mean_joint_rmse_rad": 0.06232570637076624,
+        "saturation_fraction": 0.055098666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802253365516663,
+        "max_tilt_deg": 5.371961220834249,
+        "mean_joint_rmse_rad": 0.06232615617561921,
+        "saturation_fraction": 0.05528266666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780218780040741,
+        "max_tilt_deg": 5.403560339745945,
+        "mean_joint_rmse_rad": 0.062336125542892216,
+        "saturation_fraction": 0.05513066666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802162766456604,
+        "max_tilt_deg": 5.373240342946882,
+        "mean_joint_rmse_rad": 0.06232855923679002,
+        "saturation_fraction": 0.055210666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802243828773499,
+        "max_tilt_deg": 5.371919405495131,
+        "mean_joint_rmse_rad": 0.06232703714306061,
+        "saturation_fraction": 0.055312
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802233695983887,
+        "max_tilt_deg": 5.374969146622877,
+        "mean_joint_rmse_rad": 0.0623242206802733,
+        "saturation_fraction": 0.055072
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802209854125977,
+        "max_tilt_deg": 5.3870971132588,
+        "mean_joint_rmse_rad": 0.06233030462245514,
+        "saturation_fraction": 0.05522133333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802211046218872,
+        "max_tilt_deg": 5.371784857300299,
+        "mean_joint_rmse_rad": 0.06232434037865523,
+        "saturation_fraction": 0.05512
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802170515060425,
+        "max_tilt_deg": 5.4044944705496265,
+        "mean_joint_rmse_rad": 0.06233078061988169,
+        "saturation_fraction": 0.055064
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802251577377319,
+        "max_tilt_deg": 5.37618463223855,
+        "mean_joint_rmse_rad": 0.06232297851057785,
+        "saturation_fraction": 0.055149333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802220582962036,
+        "max_tilt_deg": 5.374386149874656,
+        "mean_joint_rmse_rad": 0.06232392914235108,
+        "saturation_fraction": 0.05501333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802240252494812,
+        "max_tilt_deg": 5.376260854432622,
+        "mean_joint_rmse_rad": 0.06232505051452307,
+        "saturation_fraction": 0.055301333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802258729934692,
+        "max_tilt_deg": 5.371942345024544,
+        "mean_joint_rmse_rad": 0.06232166903399763,
+        "saturation_fraction": 0.05523733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802175283432007,
+        "max_tilt_deg": 5.404288356506713,
+        "mean_joint_rmse_rad": 0.062333826393906985,
+        "saturation_fraction": 0.055128
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802183032035828,
+        "max_tilt_deg": 5.404136674083967,
+        "mean_joint_rmse_rad": 0.06233602940272754,
+        "saturation_fraction": 0.055101333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802230715751648,
+        "max_tilt_deg": 5.371925289944444,
+        "mean_joint_rmse_rad": 0.06232566064762305,
+        "saturation_fraction": 0.05502666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802274227142334,
+        "max_tilt_deg": 5.3720941692381246,
+        "mean_joint_rmse_rad": 0.062321432345408094,
+        "saturation_fraction": 0.05518933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802209258079529,
+        "max_tilt_deg": 5.3928306968073905,
+        "mean_joint_rmse_rad": 0.06233141770587836,
+        "saturation_fraction": 0.055072
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802253365516663,
+        "max_tilt_deg": 5.371811562960128,
+        "mean_joint_rmse_rad": 0.0623180172860253,
+        "saturation_fraction": 0.054989333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802271246910095,
+        "max_tilt_deg": 5.371847888275297,
+        "mean_joint_rmse_rad": 0.062322648441361934,
+        "saturation_fraction": 0.054976
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802255153656006,
+        "max_tilt_deg": 5.379743461150559,
+        "mean_joint_rmse_rad": 0.0623245583763898,
+        "saturation_fraction": 0.05513333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802203297615051,
+        "max_tilt_deg": 5.381686184998307,
+        "mean_joint_rmse_rad": 0.062322437028813245,
+        "saturation_fraction": 0.055213333333333336
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802207469940186,
+        "max_tilt_deg": 5.404348185746265,
+        "mean_joint_rmse_rad": 0.06233470352199151,
+        "saturation_fraction": 0.055053333333333336
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802222371101379,
+        "max_tilt_deg": 5.376193507458502,
+        "mean_joint_rmse_rad": 0.062322038303005985,
+        "saturation_fraction": 0.055104
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802186012268066,
+        "max_tilt_deg": 5.3869840339325945,
+        "mean_joint_rmse_rad": 0.06232821244400488,
+        "saturation_fraction": 0.05509066666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.78022301197052,
+        "max_tilt_deg": 5.371863959821007,
+        "mean_joint_rmse_rad": 0.06232558041234491,
+        "saturation_fraction": 0.055128
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802237272262573,
+        "max_tilt_deg": 5.375705555815955,
+        "mean_joint_rmse_rad": 0.062324221091566157,
+        "saturation_fraction": 0.055266666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780224084854126,
+        "max_tilt_deg": 5.375875177329854,
+        "mean_joint_rmse_rad": 0.06232781665654747,
+        "saturation_fraction": 0.05488266666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802253365516663,
+        "max_tilt_deg": 5.386377733495167,
+        "mean_joint_rmse_rad": 0.06232135577826329,
+        "saturation_fraction": 0.05501333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802219986915588,
+        "max_tilt_deg": 5.371959385199791,
+        "mean_joint_rmse_rad": 0.062329700847926814,
+        "saturation_fraction": 0.055064
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802170515060425,
+        "max_tilt_deg": 5.403212807642346,
+        "mean_joint_rmse_rad": 0.06233270374800888,
+        "saturation_fraction": 0.05512
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802203297615051,
+        "max_tilt_deg": 5.370254609249818,
+        "mean_joint_rmse_rad": 0.06232591046157055,
+        "saturation_fraction": 0.055216
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802214026451111,
+        "max_tilt_deg": 5.387198761110443,
+        "mean_joint_rmse_rad": 0.06232581107582071,
+        "saturation_fraction": 0.05528533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802172899246216,
+        "max_tilt_deg": 5.4048687158072,
+        "mean_joint_rmse_rad": 0.062334667740273166,
+        "saturation_fraction": 0.05508266666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802183032035828,
+        "max_tilt_deg": 5.403325000205331,
+        "mean_joint_rmse_rad": 0.062330716709129264,
+        "saturation_fraction": 0.05533333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802251577377319,
+        "max_tilt_deg": 5.372191143427862,
+        "mean_joint_rmse_rad": 0.06232583459277319,
+        "saturation_fraction": 0.05513866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780221700668335,
+        "max_tilt_deg": 5.40460288122876,
+        "mean_joint_rmse_rad": 0.06233834821142727,
+        "saturation_fraction": 0.05513866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802196145057678,
+        "max_tilt_deg": 5.387083017483701,
+        "mean_joint_rmse_rad": 0.06233408354943115,
+        "saturation_fraction": 0.05519466666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802209854125977,
+        "max_tilt_deg": 5.404255490712779,
+        "mean_joint_rmse_rad": 0.062335090029140436,
+        "saturation_fraction": 0.05529066666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242040634155,
+        "max_tilt_deg": 5.371476941804892,
+        "mean_joint_rmse_rad": 0.062324397884380746,
+        "saturation_fraction": 0.055162666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802191376686096,
+        "max_tilt_deg": 5.3869669778341,
+        "mean_joint_rmse_rad": 0.06232916069310884,
+        "saturation_fraction": 0.05514666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802250385284424,
+        "max_tilt_deg": 5.372253610053432,
+        "mean_joint_rmse_rad": 0.06231927679667132,
+        "saturation_fraction": 0.055256
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802199125289917,
+        "max_tilt_deg": 5.372970655713122,
+        "mean_joint_rmse_rad": 0.06233149281156767,
+        "saturation_fraction": 0.05487466666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242040634155,
+        "max_tilt_deg": 5.371830615321798,
+        "mean_joint_rmse_rad": 0.06232181106205108,
+        "saturation_fraction": 0.055141333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802252769470215,
+        "max_tilt_deg": 5.3776909796212795,
+        "mean_joint_rmse_rad": 0.062317067899812874,
+        "saturation_fraction": 0.05504
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802228927612305,
+        "max_tilt_deg": 5.371543923142799,
+        "mean_joint_rmse_rad": 0.06232222189977319,
+        "saturation_fraction": 0.05504
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802204489707947,
+        "max_tilt_deg": 5.392824719529146,
+        "mean_joint_rmse_rad": 0.06232866150618401,
+        "saturation_fraction": 0.05517333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802236676216125,
+        "max_tilt_deg": 5.376042316161736,
+        "mean_joint_rmse_rad": 0.06232779234798867,
+        "saturation_fraction": 0.055098666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802167534828186,
+        "max_tilt_deg": 5.391447644307206,
+        "mean_joint_rmse_rad": 0.06233061290913335,
+        "saturation_fraction": 0.055101333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780219316482544,
+        "max_tilt_deg": 5.404320829459602,
+        "mean_joint_rmse_rad": 0.06233243903742989,
+        "saturation_fraction": 0.05512533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802255749702454,
+        "max_tilt_deg": 5.387049828888159,
+        "mean_joint_rmse_rad": 0.062323686260218,
+        "saturation_fraction": 0.05525066666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802221775054932,
+        "max_tilt_deg": 5.371743407515744,
+        "mean_joint_rmse_rad": 0.062326255832572994,
+        "saturation_fraction": 0.055162666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802220582962036,
+        "max_tilt_deg": 5.372057455318715,
+        "mean_joint_rmse_rad": 0.062317721068430934,
+        "saturation_fraction": 0.05523733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802256345748901,
+        "max_tilt_deg": 5.38675141274235,
+        "mean_joint_rmse_rad": 0.062321821432453295,
+        "saturation_fraction": 0.05491733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802281975746155,
+        "max_tilt_deg": 5.371607268179783,
+        "mean_joint_rmse_rad": 0.062320652124467565,
+        "saturation_fraction": 0.05514666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802177667617798,
+        "max_tilt_deg": 5.4035648464551995,
+        "mean_joint_rmse_rad": 0.06233306520077014,
+        "saturation_fraction": 0.05529333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802245616912842,
+        "max_tilt_deg": 5.386350132734397,
+        "mean_joint_rmse_rad": 0.06231924979291896,
+        "saturation_fraction": 0.05516
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802215814590454,
+        "max_tilt_deg": 5.372232397071125,
+        "mean_joint_rmse_rad": 0.06232599094681864,
+        "saturation_fraction": 0.05523733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802245020866394,
+        "max_tilt_deg": 5.376054648832837,
+        "mean_joint_rmse_rad": 0.06232543423797904,
+        "saturation_fraction": 0.055322666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780222475528717,
+        "max_tilt_deg": 5.3721676175659825,
+        "mean_joint_rmse_rad": 0.06232426900882577,
+        "saturation_fraction": 0.055205333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802250385284424,
+        "max_tilt_deg": 5.386023833035509,
+        "mean_joint_rmse_rad": 0.0623180783197635,
+        "saturation_fraction": 0.055016
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780220627784729,
+        "max_tilt_deg": 5.371824788113061,
+        "mean_joint_rmse_rad": 0.06232466631651329,
+        "saturation_fraction": 0.055093333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802227139472961,
+        "max_tilt_deg": 5.371884351729984,
+        "mean_joint_rmse_rad": 0.0623193490824786,
+        "saturation_fraction": 0.05506666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231311798096,
+        "max_tilt_deg": 5.372156383453569,
+        "mean_joint_rmse_rad": 0.0623203478306329,
+        "saturation_fraction": 0.05512533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802227735519409,
+        "max_tilt_deg": 5.372089374264454,
+        "mean_joint_rmse_rad": 0.06232682317753052,
+        "saturation_fraction": 0.055264
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802201509475708,
+        "max_tilt_deg": 5.387286205664444,
+        "mean_joint_rmse_rad": 0.062328413058680476,
+        "saturation_fraction": 0.055272
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231311798096,
+        "max_tilt_deg": 5.372074092864077,
+        "mean_joint_rmse_rad": 0.06232598885579594,
+        "saturation_fraction": 0.05550133333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802219390869141,
+        "max_tilt_deg": 5.371799311803392,
+        "mean_joint_rmse_rad": 0.062321153023740285,
+        "saturation_fraction": 0.05529066666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.78022700548172,
+        "max_tilt_deg": 5.371824036465956,
+        "mean_joint_rmse_rad": 0.062320972383504813,
+        "saturation_fraction": 0.055176
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802203893661499,
+        "max_tilt_deg": 5.372104194876205,
+        "mean_joint_rmse_rad": 0.062325227648619225,
+        "saturation_fraction": 0.055141333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802256941795349,
+        "max_tilt_deg": 5.376073526108895,
+        "mean_joint_rmse_rad": 0.06232629787519744,
+        "saturation_fraction": 0.05518133333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802248597145081,
+        "max_tilt_deg": 5.372013663239343,
+        "mean_joint_rmse_rad": 0.062326087475761675,
+        "saturation_fraction": 0.055002666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802201509475708,
+        "max_tilt_deg": 5.405350816565402,
+        "mean_joint_rmse_rad": 0.06233235682331718,
+        "saturation_fraction": 0.05502133333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802248597145081,
+        "max_tilt_deg": 5.372214174009683,
+        "mean_joint_rmse_rad": 0.06231411038420388,
+        "saturation_fraction": 0.055368
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802213430404663,
+        "max_tilt_deg": 5.3715140175525775,
+        "mean_joint_rmse_rad": 0.06232469776313951,
+        "saturation_fraction": 0.05518666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780225396156311,
+        "max_tilt_deg": 5.371964447117533,
+        "mean_joint_rmse_rad": 0.06232699099501471,
+        "saturation_fraction": 0.055024
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802189588546753,
+        "max_tilt_deg": 5.374854526922984,
+        "mean_joint_rmse_rad": 0.06232549725464562,
+        "saturation_fraction": 0.05534133333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802188396453857,
+        "max_tilt_deg": 5.375881856001843,
+        "mean_joint_rmse_rad": 0.06232437527740617,
+        "saturation_fraction": 0.055170666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802220582962036,
+        "max_tilt_deg": 5.38654639077781,
+        "mean_joint_rmse_rad": 0.06232182434714555,
+        "saturation_fraction": 0.05526933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802191972732544,
+        "max_tilt_deg": 5.403239526502139,
+        "mean_joint_rmse_rad": 0.062328398450756266,
+        "saturation_fraction": 0.055032
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802246809005737,
+        "max_tilt_deg": 5.371876149509727,
+        "mean_joint_rmse_rad": 0.06232895920252654,
+        "saturation_fraction": 0.05490933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.78022301197052,
+        "max_tilt_deg": 5.371817875733748,
+        "mean_joint_rmse_rad": 0.0623261392731034,
+        "saturation_fraction": 0.05517866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231311798096,
+        "max_tilt_deg": 5.375179150871224,
+        "mean_joint_rmse_rad": 0.0623228527405535,
+        "saturation_fraction": 0.055106666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802234888076782,
+        "max_tilt_deg": 5.384805938189631,
+        "mean_joint_rmse_rad": 0.06232440644149157,
+        "saturation_fraction": 0.05498666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802246809005737,
+        "max_tilt_deg": 5.375147835989686,
+        "mean_joint_rmse_rad": 0.062323524627324614,
+        "saturation_fraction": 0.055168
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780217707157135,
+        "max_tilt_deg": 5.403990193530707,
+        "mean_joint_rmse_rad": 0.06233036526635025,
+        "saturation_fraction": 0.055114666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802230715751648,
+        "max_tilt_deg": 5.371099428481593,
+        "mean_joint_rmse_rad": 0.062324251264531595,
+        "saturation_fraction": 0.05533866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802238464355469,
+        "max_tilt_deg": 5.37512632895095,
+        "mean_joint_rmse_rad": 0.062325990298078456,
+        "saturation_fraction": 0.055317333333333336
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802248001098633,
+        "max_tilt_deg": 5.371938928651629,
+        "mean_joint_rmse_rad": 0.06232614368942194,
+        "saturation_fraction": 0.05514666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242636680603,
+        "max_tilt_deg": 5.386168450109662,
+        "mean_joint_rmse_rad": 0.06231912979574943,
+        "saturation_fraction": 0.054949333333333336
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780219554901123,
+        "max_tilt_deg": 5.393252768518168,
+        "mean_joint_rmse_rad": 0.06233178088809477,
+        "saturation_fraction": 0.05525066666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802257537841797,
+        "max_tilt_deg": 5.371942709633881,
+        "mean_joint_rmse_rad": 0.06232288323524964,
+        "saturation_fraction": 0.055176
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802265882492065,
+        "max_tilt_deg": 5.371685512594176,
+        "mean_joint_rmse_rad": 0.062320447356306374,
+        "saturation_fraction": 0.055104
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802239656448364,
+        "max_tilt_deg": 5.371018724968406,
+        "mean_joint_rmse_rad": 0.06232214548565909,
+        "saturation_fraction": 0.055104
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802176475524902,
+        "max_tilt_deg": 5.401850387669417,
+        "mean_joint_rmse_rad": 0.0623330796307764,
+        "saturation_fraction": 0.05522933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231311798096,
+        "max_tilt_deg": 5.3719082676717855,
+        "mean_joint_rmse_rad": 0.062326155193828524,
+        "saturation_fraction": 0.055010666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231907844543,
+        "max_tilt_deg": 5.37531528829679,
+        "mean_joint_rmse_rad": 0.06232133023475609,
+        "saturation_fraction": 0.05524266666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231311798096,
+        "max_tilt_deg": 5.371681334733005,
+        "mean_joint_rmse_rad": 0.062325265693896646,
+        "saturation_fraction": 0.055264
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802247405052185,
+        "max_tilt_deg": 5.371844502065322,
+        "mean_joint_rmse_rad": 0.062324894989502215,
+        "saturation_fraction": 0.05502666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802220582962036,
+        "max_tilt_deg": 5.3713032502238045,
+        "mean_joint_rmse_rad": 0.06232134627061459,
+        "saturation_fraction": 0.05509066666666667
+      }
+    ],
+    "falls": 0,
+    "nonfinite_worlds": 0,
+    "peak_mib": {
+      "torch_allocated": 27.33544921875,
+      "torch_reserved": 38.0,
+      "warp_pool": 343.82636547088623
+    },
+    "cpu_warnings": 0,
+    "overflow_warnings": []
+  },
+  "256": {
+    "worlds": 256,
+    "mujoco": "4.2.0",
+    "solver": "Newton",
+    "seconds": 15.0,
+    "preflight": {
+      "frames": 12,
+      "passed": true,
+      "atol": {
+        "observation": 1e-06,
+        "action": 0.0001,
+        "target": 5e-05,
+        "torque": 0.008
+      },
+      "max_abs_error": {
+        "observation": 7.450580596923828e-09,
+        "action": 9.5367431640625e-07,
+        "target": 4.76837158203125e-07,
+        "torque": 1.6823410987854004e-05
+      }
+    },
+    "cpu": {
+      "frames": 750,
+      "finite": true,
+      "fell": false,
+      "min_pelvis_m": 0.7802182426772206,
+      "max_tilt_deg": 5.404117156957904,
+      "mean_joint_rmse_rad": 0.06233463309377989,
+      "saturation_fraction": 0.054728
+    },
+    "warp": [
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802221775054932,
+        "max_tilt_deg": 5.376032989848188,
+        "mean_joint_rmse_rad": 0.062325357664851345,
+        "saturation_fraction": 0.055056
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802259922027588,
+        "max_tilt_deg": 5.3720476391399785,
+        "mean_joint_rmse_rad": 0.0623213608876548,
+        "saturation_fraction": 0.05523733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802245020866394,
+        "max_tilt_deg": 5.375048429964914,
+        "mean_joint_rmse_rad": 0.06232056954906968,
+        "saturation_fraction": 0.055045333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802232503890991,
+        "max_tilt_deg": 5.375115429090805,
+        "mean_joint_rmse_rad": 0.06231730931926082,
+        "saturation_fraction": 0.05504
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802157998085022,
+        "max_tilt_deg": 5.392982371452811,
+        "mean_joint_rmse_rad": 0.062332913910162775,
+        "saturation_fraction": 0.055317333333333336
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802245020866394,
+        "max_tilt_deg": 5.375094236025512,
+        "mean_joint_rmse_rad": 0.0623246305978231,
+        "saturation_fraction": 0.05506666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802199721336365,
+        "max_tilt_deg": 5.371620856952921,
+        "mean_joint_rmse_rad": 0.0623189360685048,
+        "saturation_fraction": 0.055096
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802258729934692,
+        "max_tilt_deg": 5.3718005536350635,
+        "mean_joint_rmse_rad": 0.062323112857949954,
+        "saturation_fraction": 0.054994666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802264094352722,
+        "max_tilt_deg": 5.37197903630308,
+        "mean_joint_rmse_rad": 0.06232201396389664,
+        "saturation_fraction": 0.05502933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802247405052185,
+        "max_tilt_deg": 5.375115580530514,
+        "mean_joint_rmse_rad": 0.062324626968634056,
+        "saturation_fraction": 0.055032
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802209258079529,
+        "max_tilt_deg": 5.375856962998817,
+        "mean_joint_rmse_rad": 0.06232524613989371,
+        "saturation_fraction": 0.054994666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802253365516663,
+        "max_tilt_deg": 5.375224230241903,
+        "mean_joint_rmse_rad": 0.062323866621523394,
+        "saturation_fraction": 0.055248
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802177667617798,
+        "max_tilt_deg": 5.38694469661225,
+        "mean_joint_rmse_rad": 0.06232800100132998,
+        "saturation_fraction": 0.05496533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802239656448364,
+        "max_tilt_deg": 5.371855204310097,
+        "mean_joint_rmse_rad": 0.062317333767456545,
+        "saturation_fraction": 0.055296
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802232503890991,
+        "max_tilt_deg": 5.371828289807696,
+        "mean_joint_rmse_rad": 0.06232482545659122,
+        "saturation_fraction": 0.05506933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242040634155,
+        "max_tilt_deg": 5.386200513769021,
+        "mean_joint_rmse_rad": 0.062321283404054136,
+        "saturation_fraction": 0.05508266666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802261710166931,
+        "max_tilt_deg": 5.371948305801782,
+        "mean_joint_rmse_rad": 0.06232616008692336,
+        "saturation_fraction": 0.055224
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802225351333618,
+        "max_tilt_deg": 5.371786276820011,
+        "mean_joint_rmse_rad": 0.06232394746608853,
+        "saturation_fraction": 0.055312
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802229523658752,
+        "max_tilt_deg": 5.3720859343994105,
+        "mean_joint_rmse_rad": 0.06232748669375106,
+        "saturation_fraction": 0.055253333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802192568778992,
+        "max_tilt_deg": 5.393494461177088,
+        "mean_joint_rmse_rad": 0.062327669251303876,
+        "saturation_fraction": 0.05528
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802236676216125,
+        "max_tilt_deg": 5.37199108099582,
+        "mean_joint_rmse_rad": 0.06232602194757467,
+        "saturation_fraction": 0.055205333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802207469940186,
+        "max_tilt_deg": 5.3928162654956635,
+        "mean_joint_rmse_rad": 0.062328011375814736,
+        "saturation_fraction": 0.055322666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780221164226532,
+        "max_tilt_deg": 5.375885097419619,
+        "mean_joint_rmse_rad": 0.062326501761575136,
+        "saturation_fraction": 0.05513066666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780222475528717,
+        "max_tilt_deg": 5.3714836214721435,
+        "mean_joint_rmse_rad": 0.062321761825804005,
+        "saturation_fraction": 0.05512533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802218794822693,
+        "max_tilt_deg": 5.403920615894237,
+        "mean_joint_rmse_rad": 0.06233705186900568,
+        "saturation_fraction": 0.055232
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802207469940186,
+        "max_tilt_deg": 5.371558327077145,
+        "mean_joint_rmse_rad": 0.062320533624323646,
+        "saturation_fraction": 0.055112
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802229523658752,
+        "max_tilt_deg": 5.371613915324912,
+        "mean_joint_rmse_rad": 0.062329685236485945,
+        "saturation_fraction": 0.05523466666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802184820175171,
+        "max_tilt_deg": 5.404279395652173,
+        "mean_joint_rmse_rad": 0.06233034983953007,
+        "saturation_fraction": 0.05512533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802225947380066,
+        "max_tilt_deg": 5.375095591660805,
+        "mean_joint_rmse_rad": 0.062323727907908126,
+        "saturation_fraction": 0.05528533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802257537841797,
+        "max_tilt_deg": 5.376054466403434,
+        "mean_joint_rmse_rad": 0.06232613904830854,
+        "saturation_fraction": 0.055144
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802197933197021,
+        "max_tilt_deg": 5.372919159946571,
+        "mean_joint_rmse_rad": 0.06233017853987756,
+        "saturation_fraction": 0.055114666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802237272262573,
+        "max_tilt_deg": 5.371863652200868,
+        "mean_joint_rmse_rad": 0.06232410195977541,
+        "saturation_fraction": 0.05526933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802183628082275,
+        "max_tilt_deg": 5.403168922210522,
+        "mean_joint_rmse_rad": 0.06232620546811731,
+        "saturation_fraction": 0.05513066666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802215218544006,
+        "max_tilt_deg": 5.375151660770748,
+        "mean_joint_rmse_rad": 0.0623242024274662,
+        "saturation_fraction": 0.05517866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802232503890991,
+        "max_tilt_deg": 5.371304101494625,
+        "mean_joint_rmse_rad": 0.06232432141562482,
+        "saturation_fraction": 0.05513333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780224084854126,
+        "max_tilt_deg": 5.375302300442285,
+        "mean_joint_rmse_rad": 0.06232516071969889,
+        "saturation_fraction": 0.055064
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802245020866394,
+        "max_tilt_deg": 5.371899823253096,
+        "mean_joint_rmse_rad": 0.062315717428051885,
+        "saturation_fraction": 0.055098666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802268266677856,
+        "max_tilt_deg": 5.37200143728437,
+        "mean_joint_rmse_rad": 0.06232140230443881,
+        "saturation_fraction": 0.055141333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.78022301197052,
+        "max_tilt_deg": 5.375796844976813,
+        "mean_joint_rmse_rad": 0.06232046380265975,
+        "saturation_fraction": 0.05529866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802220582962036,
+        "max_tilt_deg": 5.374929180554439,
+        "mean_joint_rmse_rad": 0.06232328395491189,
+        "saturation_fraction": 0.05506933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802240252494812,
+        "max_tilt_deg": 5.371628044434853,
+        "mean_joint_rmse_rad": 0.06232077709955875,
+        "saturation_fraction": 0.05498133333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802226543426514,
+        "max_tilt_deg": 5.376033255300584,
+        "mean_joint_rmse_rad": 0.06232304603403534,
+        "saturation_fraction": 0.055088
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802212238311768,
+        "max_tilt_deg": 5.3717520392641225,
+        "mean_joint_rmse_rad": 0.062323941974531845,
+        "saturation_fraction": 0.055032
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802218794822693,
+        "max_tilt_deg": 5.376217129206557,
+        "mean_joint_rmse_rad": 0.06232808146107674,
+        "saturation_fraction": 0.054906666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802164554595947,
+        "max_tilt_deg": 5.404134005359456,
+        "mean_joint_rmse_rad": 0.06233331102086883,
+        "saturation_fraction": 0.055114666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780215859413147,
+        "max_tilt_deg": 5.404181389215377,
+        "mean_joint_rmse_rad": 0.06233059431792657,
+        "saturation_fraction": 0.05511733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780225932598114,
+        "max_tilt_deg": 5.374953797627714,
+        "mean_joint_rmse_rad": 0.06232480946292776,
+        "saturation_fraction": 0.055056
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802222371101379,
+        "max_tilt_deg": 5.3861877600908645,
+        "mean_joint_rmse_rad": 0.06232003731857344,
+        "saturation_fraction": 0.05506666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802215814590454,
+        "max_tilt_deg": 5.371911861658621,
+        "mean_joint_rmse_rad": 0.06232591884274533,
+        "saturation_fraction": 0.055104
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802237868309021,
+        "max_tilt_deg": 5.3716550238523375,
+        "mean_joint_rmse_rad": 0.06232492348619284,
+        "saturation_fraction": 0.055016
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802220582962036,
+        "max_tilt_deg": 5.371785041344658,
+        "mean_joint_rmse_rad": 0.06232212366543134,
+        "saturation_fraction": 0.055312
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802229523658752,
+        "max_tilt_deg": 5.371806966148091,
+        "mean_joint_rmse_rad": 0.06232604763294516,
+        "saturation_fraction": 0.055216
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231311798096,
+        "max_tilt_deg": 5.375811992610074,
+        "mean_joint_rmse_rad": 0.062324858418377004,
+        "saturation_fraction": 0.055088
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802255749702454,
+        "max_tilt_deg": 5.375864986736861,
+        "mean_joint_rmse_rad": 0.06232656861668893,
+        "saturation_fraction": 0.05503466666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802180051803589,
+        "max_tilt_deg": 5.403142192331745,
+        "mean_joint_rmse_rad": 0.062331754095315585,
+        "saturation_fraction": 0.055208
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802249789237976,
+        "max_tilt_deg": 5.371178210689948,
+        "mean_joint_rmse_rad": 0.062325235543326266,
+        "saturation_fraction": 0.05527733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802188396453857,
+        "max_tilt_deg": 5.375114091011155,
+        "mean_joint_rmse_rad": 0.062324728501990896,
+        "saturation_fraction": 0.054994666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802215218544006,
+        "max_tilt_deg": 5.386360496351129,
+        "mean_joint_rmse_rad": 0.062320304927754346,
+        "saturation_fraction": 0.055106666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802229523658752,
+        "max_tilt_deg": 5.371799324103347,
+        "mean_joint_rmse_rad": 0.062323153724234755,
+        "saturation_fraction": 0.055197333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802225351333618,
+        "max_tilt_deg": 5.371358882696883,
+        "mean_joint_rmse_rad": 0.06231904649364327,
+        "saturation_fraction": 0.055224
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802222371101379,
+        "max_tilt_deg": 5.371788378483137,
+        "mean_joint_rmse_rad": 0.06232139615377579,
+        "saturation_fraction": 0.05529066666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802219390869141,
+        "max_tilt_deg": 5.374486174281776,
+        "mean_joint_rmse_rad": 0.06232143965705752,
+        "saturation_fraction": 0.0552
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802206873893738,
+        "max_tilt_deg": 5.371910424359916,
+        "mean_joint_rmse_rad": 0.062322138895638875,
+        "saturation_fraction": 0.055296
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802216410636902,
+        "max_tilt_deg": 5.371586544207317,
+        "mean_joint_rmse_rad": 0.06232558186356914,
+        "saturation_fraction": 0.055296
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802246809005737,
+        "max_tilt_deg": 5.372667889530011,
+        "mean_joint_rmse_rad": 0.06231984930803306,
+        "saturation_fraction": 0.055106666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242040634155,
+        "max_tilt_deg": 5.371900350872294,
+        "mean_joint_rmse_rad": 0.06232246050060074,
+        "saturation_fraction": 0.055141333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802229523658752,
+        "max_tilt_deg": 5.371893152373612,
+        "mean_joint_rmse_rad": 0.062325043651423453,
+        "saturation_fraction": 0.05512533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780222475528717,
+        "max_tilt_deg": 5.371270452118551,
+        "mean_joint_rmse_rad": 0.062325135729618515,
+        "saturation_fraction": 0.055154666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802213430404663,
+        "max_tilt_deg": 5.3757917773600585,
+        "mean_joint_rmse_rad": 0.06232396725724503,
+        "saturation_fraction": 0.05518133333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242636680603,
+        "max_tilt_deg": 5.376183825682597,
+        "mean_joint_rmse_rad": 0.06232680481520293,
+        "saturation_fraction": 0.05514666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802239656448364,
+        "max_tilt_deg": 5.375925397229365,
+        "mean_joint_rmse_rad": 0.06232795099051863,
+        "saturation_fraction": 0.055152
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802272439002991,
+        "max_tilt_deg": 5.371842896538744,
+        "mean_joint_rmse_rad": 0.06232174829083997,
+        "saturation_fraction": 0.05496266666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242040634155,
+        "max_tilt_deg": 5.37517736716669,
+        "mean_joint_rmse_rad": 0.06232699995831384,
+        "saturation_fraction": 0.055210666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802206873893738,
+        "max_tilt_deg": 5.386330951867627,
+        "mean_joint_rmse_rad": 0.06232233862137794,
+        "saturation_fraction": 0.05496
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802239060401917,
+        "max_tilt_deg": 5.371754482522512,
+        "mean_joint_rmse_rad": 0.062321534795708025,
+        "saturation_fraction": 0.055248
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802243828773499,
+        "max_tilt_deg": 5.3752814540559655,
+        "mean_joint_rmse_rad": 0.06232130562032673,
+        "saturation_fraction": 0.055106666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242040634155,
+        "max_tilt_deg": 5.37516559162537,
+        "mean_joint_rmse_rad": 0.06232332640170849,
+        "saturation_fraction": 0.05523466666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802247405052185,
+        "max_tilt_deg": 5.37209129928316,
+        "mean_joint_rmse_rad": 0.062326404170939285,
+        "saturation_fraction": 0.054949333333333336
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.78022301197052,
+        "max_tilt_deg": 5.371413453412391,
+        "mean_joint_rmse_rad": 0.06232086241095874,
+        "saturation_fraction": 0.05538666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802262306213379,
+        "max_tilt_deg": 5.371713954895491,
+        "mean_joint_rmse_rad": 0.062328434178202864,
+        "saturation_fraction": 0.055413333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231311798096,
+        "max_tilt_deg": 5.371796480350804,
+        "mean_joint_rmse_rad": 0.06232577083836732,
+        "saturation_fraction": 0.055272
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802192568778992,
+        "max_tilt_deg": 5.404716898063838,
+        "mean_joint_rmse_rad": 0.062333111808309125,
+        "saturation_fraction": 0.05509066666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802243232727051,
+        "max_tilt_deg": 5.372034638321065,
+        "mean_joint_rmse_rad": 0.06232539334295592,
+        "saturation_fraction": 0.055208
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802247405052185,
+        "max_tilt_deg": 5.372018023479833,
+        "mean_joint_rmse_rad": 0.06232648380756378,
+        "saturation_fraction": 0.055141333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802207469940186,
+        "max_tilt_deg": 5.375900005288979,
+        "mean_joint_rmse_rad": 0.06232510918117661,
+        "saturation_fraction": 0.055192
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802236676216125,
+        "max_tilt_deg": 5.386242630957999,
+        "mean_joint_rmse_rad": 0.06232647752884712,
+        "saturation_fraction": 0.055154666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802253365516663,
+        "max_tilt_deg": 5.371853123903705,
+        "mean_joint_rmse_rad": 0.06232251820367173,
+        "saturation_fraction": 0.05506133333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802250981330872,
+        "max_tilt_deg": 5.371720741469803,
+        "mean_joint_rmse_rad": 0.06232257520584012,
+        "saturation_fraction": 0.055002666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802256345748901,
+        "max_tilt_deg": 5.371346441807371,
+        "mean_joint_rmse_rad": 0.06232808233565368,
+        "saturation_fraction": 0.05518133333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802234888076782,
+        "max_tilt_deg": 5.379651432732718,
+        "mean_joint_rmse_rad": 0.06233263563511895,
+        "saturation_fraction": 0.05502666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802206873893738,
+        "max_tilt_deg": 5.403208675955397,
+        "mean_joint_rmse_rad": 0.06233500869668451,
+        "saturation_fraction": 0.055376
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802236080169678,
+        "max_tilt_deg": 5.3718063085802354,
+        "mean_joint_rmse_rad": 0.06232333371874629,
+        "saturation_fraction": 0.05517333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802225351333618,
+        "max_tilt_deg": 5.386057905337748,
+        "mean_joint_rmse_rad": 0.062326232193799076,
+        "saturation_fraction": 0.055024
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802149057388306,
+        "max_tilt_deg": 5.393214582648586,
+        "mean_joint_rmse_rad": 0.06232971631545128,
+        "saturation_fraction": 0.055192
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802186608314514,
+        "max_tilt_deg": 5.404436439807811,
+        "mean_joint_rmse_rad": 0.062327444726033195,
+        "saturation_fraction": 0.0552
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802216410636902,
+        "max_tilt_deg": 5.371391203784604,
+        "mean_joint_rmse_rad": 0.06232054086725349,
+        "saturation_fraction": 0.05528266666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802188992500305,
+        "max_tilt_deg": 5.392828438848002,
+        "mean_joint_rmse_rad": 0.06233429879199504,
+        "saturation_fraction": 0.05522666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802225947380066,
+        "max_tilt_deg": 5.3718580482651745,
+        "mean_joint_rmse_rad": 0.062327615789971945,
+        "saturation_fraction": 0.05523466666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802178263664246,
+        "max_tilt_deg": 5.404561299487938,
+        "mean_joint_rmse_rad": 0.062333759204995405,
+        "saturation_fraction": 0.055210666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802236080169678,
+        "max_tilt_deg": 5.3758764613902335,
+        "mean_joint_rmse_rad": 0.06232897116428875,
+        "saturation_fraction": 0.055232
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802257537841797,
+        "max_tilt_deg": 5.371588172671308,
+        "mean_joint_rmse_rad": 0.06232783694851378,
+        "saturation_fraction": 0.05533066666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780223548412323,
+        "max_tilt_deg": 5.3760187842269955,
+        "mean_joint_rmse_rad": 0.06232666130654957,
+        "saturation_fraction": 0.055205333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802244424819946,
+        "max_tilt_deg": 5.380096458185756,
+        "mean_joint_rmse_rad": 0.06232198788171447,
+        "saturation_fraction": 0.05497866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802202701568604,
+        "max_tilt_deg": 5.386126370006193,
+        "mean_joint_rmse_rad": 0.06232281709048802,
+        "saturation_fraction": 0.05517333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802224159240723,
+        "max_tilt_deg": 5.371684602280655,
+        "mean_joint_rmse_rad": 0.06232141171061508,
+        "saturation_fraction": 0.055274666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802205681800842,
+        "max_tilt_deg": 5.403066559302437,
+        "mean_joint_rmse_rad": 0.062337665927451005,
+        "saturation_fraction": 0.055210666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231907844543,
+        "max_tilt_deg": 5.371657450123559,
+        "mean_joint_rmse_rad": 0.062322665548686484,
+        "saturation_fraction": 0.055253333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802180647850037,
+        "max_tilt_deg": 5.404197054391186,
+        "mean_joint_rmse_rad": 0.06233642365994972,
+        "saturation_fraction": 0.055176
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802175283432007,
+        "max_tilt_deg": 5.373768301211595,
+        "mean_joint_rmse_rad": 0.06233028528837056,
+        "saturation_fraction": 0.05522933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802196741104126,
+        "max_tilt_deg": 5.3934884052532635,
+        "mean_joint_rmse_rad": 0.06233011172863145,
+        "saturation_fraction": 0.055258666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802216410636902,
+        "max_tilt_deg": 5.372061110919086,
+        "mean_joint_rmse_rad": 0.06232571598051205,
+        "saturation_fraction": 0.05510933333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802212834358215,
+        "max_tilt_deg": 5.371982844302074,
+        "mean_joint_rmse_rad": 0.06232012779084734,
+        "saturation_fraction": 0.055202666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802250981330872,
+        "max_tilt_deg": 5.371937521449694,
+        "mean_joint_rmse_rad": 0.06231689400880893,
+        "saturation_fraction": 0.05517866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802196145057678,
+        "max_tilt_deg": 5.40372106772117,
+        "mean_joint_rmse_rad": 0.06233300781807581,
+        "saturation_fraction": 0.05511733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802236080169678,
+        "max_tilt_deg": 5.372032945496596,
+        "mean_joint_rmse_rad": 0.06232208221099517,
+        "saturation_fraction": 0.05493866666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802256941795349,
+        "max_tilt_deg": 5.3720618809077525,
+        "mean_joint_rmse_rad": 0.06231977252615094,
+        "saturation_fraction": 0.055216
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231907844543,
+        "max_tilt_deg": 5.371622538683382,
+        "mean_joint_rmse_rad": 0.062325503630001965,
+        "saturation_fraction": 0.05512
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802264094352722,
+        "max_tilt_deg": 5.371609002056022,
+        "mean_joint_rmse_rad": 0.062324928322696364,
+        "saturation_fraction": 0.055253333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802236676216125,
+        "max_tilt_deg": 5.371411274373981,
+        "mean_joint_rmse_rad": 0.06232422276068553,
+        "saturation_fraction": 0.05513333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802240252494812,
+        "max_tilt_deg": 5.37207369139792,
+        "mean_joint_rmse_rad": 0.06231608447875727,
+        "saturation_fraction": 0.054976
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802203893661499,
+        "max_tilt_deg": 5.371521357356939,
+        "mean_joint_rmse_rad": 0.06232346294839819,
+        "saturation_fraction": 0.055168
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802172303199768,
+        "max_tilt_deg": 5.403541665065354,
+        "mean_joint_rmse_rad": 0.06233492842241388,
+        "saturation_fraction": 0.055093333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802248597145081,
+        "max_tilt_deg": 5.371922320446933,
+        "mean_joint_rmse_rad": 0.062329190963995765,
+        "saturation_fraction": 0.055154666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802228927612305,
+        "max_tilt_deg": 5.371867949785767,
+        "mean_joint_rmse_rad": 0.062325804883831645,
+        "saturation_fraction": 0.055296
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780221164226532,
+        "max_tilt_deg": 5.371576327054256,
+        "mean_joint_rmse_rad": 0.06232328032801172,
+        "saturation_fraction": 0.05524266666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802191376686096,
+        "max_tilt_deg": 5.386149734371505,
+        "mean_joint_rmse_rad": 0.06232188413289428,
+        "saturation_fraction": 0.05516533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802233695983887,
+        "max_tilt_deg": 5.371761763515409,
+        "mean_joint_rmse_rad": 0.06232571545349025,
+        "saturation_fraction": 0.055002666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231907844543,
+        "max_tilt_deg": 5.371807395167886,
+        "mean_joint_rmse_rad": 0.06232570423734923,
+        "saturation_fraction": 0.05538666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802243828773499,
+        "max_tilt_deg": 5.3761230250192105,
+        "mean_joint_rmse_rad": 0.06232531865317973,
+        "saturation_fraction": 0.054997333333333336
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802213430404663,
+        "max_tilt_deg": 5.371978520585367,
+        "mean_joint_rmse_rad": 0.062321956301573174,
+        "saturation_fraction": 0.05529333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802238464355469,
+        "max_tilt_deg": 5.374613751265306,
+        "mean_joint_rmse_rad": 0.062317751720377505,
+        "saturation_fraction": 0.055008
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802248001098633,
+        "max_tilt_deg": 5.371977592393509,
+        "mean_joint_rmse_rad": 0.06232636832969141,
+        "saturation_fraction": 0.055128
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802218794822693,
+        "max_tilt_deg": 5.3715510153143775,
+        "mean_joint_rmse_rad": 0.06232512842797832,
+        "saturation_fraction": 0.055264
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780222475528717,
+        "max_tilt_deg": 5.376000550591238,
+        "mean_joint_rmse_rad": 0.0623239867930417,
+        "saturation_fraction": 0.055253333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802247405052185,
+        "max_tilt_deg": 5.37599022839757,
+        "mean_joint_rmse_rad": 0.06232781630258633,
+        "saturation_fraction": 0.055213333333333336
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802249193191528,
+        "max_tilt_deg": 5.371914456748467,
+        "mean_joint_rmse_rad": 0.06231760503733781,
+        "saturation_fraction": 0.055088
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231907844543,
+        "max_tilt_deg": 5.3748965119018735,
+        "mean_joint_rmse_rad": 0.06232467758211279,
+        "saturation_fraction": 0.055136
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802175283432007,
+        "max_tilt_deg": 5.4042839004150025,
+        "mean_joint_rmse_rad": 0.0623350709190435,
+        "saturation_fraction": 0.05518666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802216410636902,
+        "max_tilt_deg": 5.370313516156378,
+        "mean_joint_rmse_rad": 0.062322775510271336,
+        "saturation_fraction": 0.05516533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231907844543,
+        "max_tilt_deg": 5.37184973871656,
+        "mean_joint_rmse_rad": 0.06232578686039172,
+        "saturation_fraction": 0.055392
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780221700668335,
+        "max_tilt_deg": 5.3718252705664264,
+        "mean_joint_rmse_rad": 0.062318264895635384,
+        "saturation_fraction": 0.05508533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802238464355469,
+        "max_tilt_deg": 5.371719406837148,
+        "mean_joint_rmse_rad": 0.06232277510890437,
+        "saturation_fraction": 0.05506933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802263498306274,
+        "max_tilt_deg": 5.371779294495278,
+        "mean_joint_rmse_rad": 0.06232867863534862,
+        "saturation_fraction": 0.055058666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802273035049438,
+        "max_tilt_deg": 5.386402276491802,
+        "mean_joint_rmse_rad": 0.06232313340338961,
+        "saturation_fraction": 0.05532
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802215814590454,
+        "max_tilt_deg": 5.371815640653078,
+        "mean_joint_rmse_rad": 0.06232609101273759,
+        "saturation_fraction": 0.055096
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802223563194275,
+        "max_tilt_deg": 5.371881895209083,
+        "mean_joint_rmse_rad": 0.06232468466167196,
+        "saturation_fraction": 0.055216
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802261710166931,
+        "max_tilt_deg": 5.374944266404347,
+        "mean_joint_rmse_rad": 0.062325606180749116,
+        "saturation_fraction": 0.055162666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802230715751648,
+        "max_tilt_deg": 5.3722498392501326,
+        "mean_joint_rmse_rad": 0.062321888659042625,
+        "saturation_fraction": 0.05503466666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802232503890991,
+        "max_tilt_deg": 5.37186886300115,
+        "mean_joint_rmse_rad": 0.06232632395998344,
+        "saturation_fraction": 0.0552
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802226543426514,
+        "max_tilt_deg": 5.375200783566528,
+        "mean_joint_rmse_rad": 0.06232431686031617,
+        "saturation_fraction": 0.055024
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802244424819946,
+        "max_tilt_deg": 5.371509623839646,
+        "mean_joint_rmse_rad": 0.06232438916449837,
+        "saturation_fraction": 0.05513866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802197337150574,
+        "max_tilt_deg": 5.371830604275875,
+        "mean_joint_rmse_rad": 0.06232660998397427,
+        "saturation_fraction": 0.055053333333333336
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802205681800842,
+        "max_tilt_deg": 5.371759329590369,
+        "mean_joint_rmse_rad": 0.062326203074247,
+        "saturation_fraction": 0.055205333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802184820175171,
+        "max_tilt_deg": 5.393187170903223,
+        "mean_joint_rmse_rad": 0.062331817621537264,
+        "saturation_fraction": 0.055104
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780223548412323,
+        "max_tilt_deg": 5.3759176948582175,
+        "mean_joint_rmse_rad": 0.062324188913421535,
+        "saturation_fraction": 0.05506666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802206873893738,
+        "max_tilt_deg": 5.386876689299759,
+        "mean_joint_rmse_rad": 0.06232785320150502,
+        "saturation_fraction": 0.05506933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780224084854126,
+        "max_tilt_deg": 5.379737939668996,
+        "mean_joint_rmse_rad": 0.062319827627871256,
+        "saturation_fraction": 0.05527733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802205085754395,
+        "max_tilt_deg": 5.371685245082001,
+        "mean_joint_rmse_rad": 0.06232446430626471,
+        "saturation_fraction": 0.05496533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802249193191528,
+        "max_tilt_deg": 5.371393028747142,
+        "mean_joint_rmse_rad": 0.062329543413886995,
+        "saturation_fraction": 0.055093333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802219390869141,
+        "max_tilt_deg": 5.380017663846803,
+        "mean_joint_rmse_rad": 0.062322452290730995,
+        "saturation_fraction": 0.055301333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802212238311768,
+        "max_tilt_deg": 5.371850583409411,
+        "mean_joint_rmse_rad": 0.06232425988296813,
+        "saturation_fraction": 0.055272
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802189588546753,
+        "max_tilt_deg": 5.40469367900416,
+        "mean_joint_rmse_rad": 0.06233305748093372,
+        "saturation_fraction": 0.055258666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802180051803589,
+        "max_tilt_deg": 5.4034190704045875,
+        "mean_joint_rmse_rad": 0.06232895734898447,
+        "saturation_fraction": 0.054954666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802218198776245,
+        "max_tilt_deg": 5.371515849297546,
+        "mean_joint_rmse_rad": 0.0623255509899002,
+        "saturation_fraction": 0.055168
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802203297615051,
+        "max_tilt_deg": 5.404324384604432,
+        "mean_joint_rmse_rad": 0.062334922795233304,
+        "saturation_fraction": 0.055144
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802249789237976,
+        "max_tilt_deg": 5.372341401746505,
+        "mean_joint_rmse_rad": 0.062326243741660466,
+        "saturation_fraction": 0.05512
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802234888076782,
+        "max_tilt_deg": 5.371732669428574,
+        "mean_joint_rmse_rad": 0.062324209924679165,
+        "saturation_fraction": 0.055216
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802224159240723,
+        "max_tilt_deg": 5.371993247928003,
+        "mean_joint_rmse_rad": 0.062325947544844294,
+        "saturation_fraction": 0.055232
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802219390869141,
+        "max_tilt_deg": 5.379522032685561,
+        "mean_joint_rmse_rad": 0.06232315627467236,
+        "saturation_fraction": 0.05506933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802222371101379,
+        "max_tilt_deg": 5.371815821351351,
+        "mean_joint_rmse_rad": 0.06232512427166942,
+        "saturation_fraction": 0.05529066666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802229523658752,
+        "max_tilt_deg": 5.371899571629735,
+        "mean_joint_rmse_rad": 0.06232618131507136,
+        "saturation_fraction": 0.05517866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802216410636902,
+        "max_tilt_deg": 5.371612603432117,
+        "mean_joint_rmse_rad": 0.0623254997663471,
+        "saturation_fraction": 0.05522133333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802214026451111,
+        "max_tilt_deg": 5.379492987337205,
+        "mean_joint_rmse_rad": 0.06232888583677629,
+        "saturation_fraction": 0.055192
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802214622497559,
+        "max_tilt_deg": 5.37506365302169,
+        "mean_joint_rmse_rad": 0.062324746968150595,
+        "saturation_fraction": 0.055045333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802259922027588,
+        "max_tilt_deg": 5.371887519604047,
+        "mean_joint_rmse_rad": 0.062319601462161166,
+        "saturation_fraction": 0.055309333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802261710166931,
+        "max_tilt_deg": 5.372044206840509,
+        "mean_joint_rmse_rad": 0.062318830362039314,
+        "saturation_fraction": 0.05519466666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802180647850037,
+        "max_tilt_deg": 5.404570388210807,
+        "mean_joint_rmse_rad": 0.062331505910207946,
+        "saturation_fraction": 0.05517866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231311798096,
+        "max_tilt_deg": 5.371962083433507,
+        "mean_joint_rmse_rad": 0.06232607657796236,
+        "saturation_fraction": 0.05528266666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242636680603,
+        "max_tilt_deg": 5.375942863754055,
+        "mean_joint_rmse_rad": 0.062325910497619826,
+        "saturation_fraction": 0.055304
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802233695983887,
+        "max_tilt_deg": 5.374907442512257,
+        "mean_joint_rmse_rad": 0.06232462932940878,
+        "saturation_fraction": 0.055152
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802257537841797,
+        "max_tilt_deg": 5.371920932508447,
+        "mean_joint_rmse_rad": 0.062318692056053136,
+        "saturation_fraction": 0.054954666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802221775054932,
+        "max_tilt_deg": 5.371901073485072,
+        "mean_joint_rmse_rad": 0.06232202406072447,
+        "saturation_fraction": 0.055106666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802209258079529,
+        "max_tilt_deg": 5.375030733254086,
+        "mean_joint_rmse_rad": 0.062321218955110926,
+        "saturation_fraction": 0.055106666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802237272262573,
+        "max_tilt_deg": 5.375030984605195,
+        "mean_joint_rmse_rad": 0.06232364900074749,
+        "saturation_fraction": 0.05496533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802249789237976,
+        "max_tilt_deg": 5.371729546079655,
+        "mean_joint_rmse_rad": 0.062316909617958154,
+        "saturation_fraction": 0.055149333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802263498306274,
+        "max_tilt_deg": 5.371740836959515,
+        "mean_joint_rmse_rad": 0.062318002502758776,
+        "saturation_fraction": 0.05508
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802233099937439,
+        "max_tilt_deg": 5.3749584888694395,
+        "mean_joint_rmse_rad": 0.06232266839487099,
+        "saturation_fraction": 0.055016
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802233099937439,
+        "max_tilt_deg": 5.371346718157961,
+        "mean_joint_rmse_rad": 0.06232522715665619,
+        "saturation_fraction": 0.054890666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802258729934692,
+        "max_tilt_deg": 5.3716520320278,
+        "mean_joint_rmse_rad": 0.06232094943919672,
+        "saturation_fraction": 0.05517866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802234292030334,
+        "max_tilt_deg": 5.372183680854108,
+        "mean_joint_rmse_rad": 0.06232277823140775,
+        "saturation_fraction": 0.05514666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802236080169678,
+        "max_tilt_deg": 5.3714653713999105,
+        "mean_joint_rmse_rad": 0.06232150600125034,
+        "saturation_fraction": 0.05522933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780221700668335,
+        "max_tilt_deg": 5.372020439339517,
+        "mean_joint_rmse_rad": 0.06232621197399711,
+        "saturation_fraction": 0.05524
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802232503890991,
+        "max_tilt_deg": 5.375903627269122,
+        "mean_joint_rmse_rad": 0.06232206498471018,
+        "saturation_fraction": 0.05504266666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802214622497559,
+        "max_tilt_deg": 5.375299832568652,
+        "mean_joint_rmse_rad": 0.062324018124245706,
+        "saturation_fraction": 0.05513866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802148461341858,
+        "max_tilt_deg": 5.404586017186863,
+        "mean_joint_rmse_rad": 0.06233044741657073,
+        "saturation_fraction": 0.05528533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802236080169678,
+        "max_tilt_deg": 5.372057208090133,
+        "mean_joint_rmse_rad": 0.062326203206452685,
+        "saturation_fraction": 0.05486933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802197337150574,
+        "max_tilt_deg": 5.404272785540973,
+        "mean_joint_rmse_rad": 0.06233193132576741,
+        "saturation_fraction": 0.05523733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802243828773499,
+        "max_tilt_deg": 5.374889455039742,
+        "mean_joint_rmse_rad": 0.06232363285623025,
+        "saturation_fraction": 0.055072
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802203297615051,
+        "max_tilt_deg": 5.375218057793411,
+        "mean_joint_rmse_rad": 0.06232299180773951,
+        "saturation_fraction": 0.055258666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231311798096,
+        "max_tilt_deg": 5.372046818018706,
+        "mean_joint_rmse_rad": 0.06232593177129967,
+        "saturation_fraction": 0.055010666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242040634155,
+        "max_tilt_deg": 5.384829643680234,
+        "mean_joint_rmse_rad": 0.062326597971494285,
+        "saturation_fraction": 0.055
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802178263664246,
+        "max_tilt_deg": 5.3929541796298155,
+        "mean_joint_rmse_rad": 0.062331449350341225,
+        "saturation_fraction": 0.055016
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802236080169678,
+        "max_tilt_deg": 5.3719351650338165,
+        "mean_joint_rmse_rad": 0.06232642057354474,
+        "saturation_fraction": 0.05506933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231907844543,
+        "max_tilt_deg": 5.3719802950365025,
+        "mean_joint_rmse_rad": 0.0623255781761493,
+        "saturation_fraction": 0.05508533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802232503890991,
+        "max_tilt_deg": 5.371699722488662,
+        "mean_joint_rmse_rad": 0.06232553069672317,
+        "saturation_fraction": 0.05512266666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802183628082275,
+        "max_tilt_deg": 5.383162625649557,
+        "mean_joint_rmse_rad": 0.06233198114090939,
+        "saturation_fraction": 0.05508
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802239060401917,
+        "max_tilt_deg": 5.375020319113675,
+        "mean_joint_rmse_rad": 0.062319726531802115,
+        "saturation_fraction": 0.05524
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802268266677856,
+        "max_tilt_deg": 5.371836440940256,
+        "mean_joint_rmse_rad": 0.062321521585283715,
+        "saturation_fraction": 0.055314666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802248001098633,
+        "max_tilt_deg": 5.371661593856962,
+        "mean_joint_rmse_rad": 0.06232604764663024,
+        "saturation_fraction": 0.05513866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802211046218872,
+        "max_tilt_deg": 5.404395245389934,
+        "mean_joint_rmse_rad": 0.06233631295437921,
+        "saturation_fraction": 0.05508
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802171111106873,
+        "max_tilt_deg": 5.386823689568988,
+        "mean_joint_rmse_rad": 0.06232761919046234,
+        "saturation_fraction": 0.055058666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802233695983887,
+        "max_tilt_deg": 5.375493172252087,
+        "mean_joint_rmse_rad": 0.062322170604167726,
+        "saturation_fraction": 0.055208
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802222967147827,
+        "max_tilt_deg": 5.386411318267878,
+        "mean_joint_rmse_rad": 0.06231765202905837,
+        "saturation_fraction": 0.055037333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802237868309021,
+        "max_tilt_deg": 5.371762012496875,
+        "mean_joint_rmse_rad": 0.062321842453968865,
+        "saturation_fraction": 0.055304
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802255749702454,
+        "max_tilt_deg": 5.371931334806345,
+        "mean_joint_rmse_rad": 0.06231939365295958,
+        "saturation_fraction": 0.05517333333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802255749702454,
+        "max_tilt_deg": 5.371924211991193,
+        "mean_joint_rmse_rad": 0.06232079000097654,
+        "saturation_fraction": 0.055093333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802219986915588,
+        "max_tilt_deg": 5.376088151988116,
+        "mean_joint_rmse_rad": 0.0623224382750376,
+        "saturation_fraction": 0.05504
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802226543426514,
+        "max_tilt_deg": 5.371500458286038,
+        "mean_joint_rmse_rad": 0.06232485340673144,
+        "saturation_fraction": 0.05527733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802253365516663,
+        "max_tilt_deg": 5.386169304346395,
+        "mean_joint_rmse_rad": 0.06232358425457896,
+        "saturation_fraction": 0.055205333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802239060401917,
+        "max_tilt_deg": 5.376066098696995,
+        "mean_joint_rmse_rad": 0.062322713952312085,
+        "saturation_fraction": 0.05514666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802232503890991,
+        "max_tilt_deg": 5.374953498050168,
+        "mean_joint_rmse_rad": 0.0623238188180156,
+        "saturation_fraction": 0.055296
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802221775054932,
+        "max_tilt_deg": 5.372082101593714,
+        "mean_joint_rmse_rad": 0.06232247722451197,
+        "saturation_fraction": 0.055157333333333336
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802192568778992,
+        "max_tilt_deg": 5.403205066685831,
+        "mean_joint_rmse_rad": 0.06233156697404249,
+        "saturation_fraction": 0.05507466666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802178859710693,
+        "max_tilt_deg": 5.404477176184253,
+        "mean_joint_rmse_rad": 0.06233144612114551,
+        "saturation_fraction": 0.055349333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802217602729797,
+        "max_tilt_deg": 5.375166506348417,
+        "mean_joint_rmse_rad": 0.06232353876929137,
+        "saturation_fraction": 0.055114666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802225351333618,
+        "max_tilt_deg": 5.371615936241251,
+        "mean_joint_rmse_rad": 0.06232202486077662,
+        "saturation_fraction": 0.055106666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780222475528717,
+        "max_tilt_deg": 5.393011096541049,
+        "mean_joint_rmse_rad": 0.06232941961631293,
+        "saturation_fraction": 0.054944
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802216410636902,
+        "max_tilt_deg": 5.3720501431768435,
+        "mean_joint_rmse_rad": 0.06232601363953089,
+        "saturation_fraction": 0.055008
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780219554901123,
+        "max_tilt_deg": 5.372181023863469,
+        "mean_joint_rmse_rad": 0.06232570922883556,
+        "saturation_fraction": 0.05522666666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802268862724304,
+        "max_tilt_deg": 5.371540638838087,
+        "mean_joint_rmse_rad": 0.06232106601475046,
+        "saturation_fraction": 0.05529866666666667
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231907844543,
+        "max_tilt_deg": 5.371517202125613,
+        "mean_joint_rmse_rad": 0.06232527254399389,
+        "saturation_fraction": 0.055274666666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802207469940186,
+        "max_tilt_deg": 5.3719705633730825,
+        "mean_joint_rmse_rad": 0.06232297673527331,
+        "saturation_fraction": 0.05518933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802255749702454,
+        "max_tilt_deg": 5.371937708093395,
+        "mean_joint_rmse_rad": 0.06231782288079341,
+        "saturation_fraction": 0.055328
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802248001098633,
+        "max_tilt_deg": 5.371759723920836,
+        "mean_joint_rmse_rad": 0.06232623329759025,
+        "saturation_fraction": 0.055202666666666664
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802234888076782,
+        "max_tilt_deg": 5.37225590016844,
+        "mean_joint_rmse_rad": 0.062322683016198775,
+        "saturation_fraction": 0.055048
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780224621295929,
+        "max_tilt_deg": 5.371292224626611,
+        "mean_joint_rmse_rad": 0.06232607538579797,
+        "saturation_fraction": 0.05516533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802191972732544,
+        "max_tilt_deg": 5.375028611631628,
+        "mean_joint_rmse_rad": 0.06232223368808283,
+        "saturation_fraction": 0.0552
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231311798096,
+        "max_tilt_deg": 5.375821407184132,
+        "mean_joint_rmse_rad": 0.06232265545096275,
+        "saturation_fraction": 0.055208
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802225947380066,
+        "max_tilt_deg": 5.3717258028406905,
+        "mean_joint_rmse_rad": 0.062322155119384076,
+        "saturation_fraction": 0.05526933333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802225351333618,
+        "max_tilt_deg": 5.376248126135629,
+        "mean_joint_rmse_rad": 0.06232923784587356,
+        "saturation_fraction": 0.055
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802218198776245,
+        "max_tilt_deg": 5.3715843038296445,
+        "mean_joint_rmse_rad": 0.06231751709011049,
+        "saturation_fraction": 0.05506133333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780227541923523,
+        "max_tilt_deg": 5.3716328381016325,
+        "mean_joint_rmse_rad": 0.06232890606370976,
+        "saturation_fraction": 0.05507733333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780226469039917,
+        "max_tilt_deg": 5.371736314711253,
+        "mean_joint_rmse_rad": 0.06232190059375007,
+        "saturation_fraction": 0.05525066666666666
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.780225396156311,
+        "max_tilt_deg": 5.386227558239886,
+        "mean_joint_rmse_rad": 0.062320202072221074,
+        "saturation_fraction": 0.054984
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802242636680603,
+        "max_tilt_deg": 5.372035936342726,
+        "mean_joint_rmse_rad": 0.06232539562856992,
+        "saturation_fraction": 0.055176
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.78022700548172,
+        "max_tilt_deg": 5.371692593339844,
+        "mean_joint_rmse_rad": 0.06232390180791002,
+        "saturation_fraction": 0.05532
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802231907844543,
+        "max_tilt_deg": 5.37195037533719,
+        "mean_joint_rmse_rad": 0.0623258106764783,
+        "saturation_fraction": 0.05512
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802233695983887,
+        "max_tilt_deg": 5.371489468336835,
+        "mean_joint_rmse_rad": 0.062327702405631215,
+        "saturation_fraction": 0.055301333333333334
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802228927612305,
+        "max_tilt_deg": 5.371814572806288,
+        "mean_joint_rmse_rad": 0.062327006857154206,
+        "saturation_fraction": 0.05508533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802224159240723,
+        "max_tilt_deg": 5.3719641327503975,
+        "mean_joint_rmse_rad": 0.062321625784515666,
+        "saturation_fraction": 0.05508533333333333
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802219986915588,
+        "max_tilt_deg": 5.371936436575103,
+        "mean_joint_rmse_rad": 0.06232253837788833,
+        "saturation_fraction": 0.055106666666666665
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802218198776245,
+        "max_tilt_deg": 5.37153595914084,
+        "mean_joint_rmse_rad": 0.06232540991669685,
+        "saturation_fraction": 0.055045333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802215814590454,
+        "max_tilt_deg": 5.371752847504529,
+        "mean_joint_rmse_rad": 0.062325792113008226,
+        "saturation_fraction": 0.055128
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802238464355469,
+        "max_tilt_deg": 5.375146118866547,
+        "mean_joint_rmse_rad": 0.06232181254667654,
+        "saturation_fraction": 0.054941333333333335
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802220582962036,
+        "max_tilt_deg": 5.375052262325242,
+        "mean_joint_rmse_rad": 0.0623264024069435,
+        "saturation_fraction": 0.055032
+      },
+      {
+        "frames": 750,
+        "finite": true,
+        "fell": false,
+        "min_pelvis_m": 0.7802191376686096,
+        "max_tilt_deg": 5.403145933405729,
+        "mean_joint_rmse_rad": 0.06233119271783292,
+        "saturation_fraction": 0.055210666666666665
+      }
+    ],
+    "falls": 0,
+    "nonfinite_worlds": 0,
+    "peak_mib": {
+      "torch_allocated": 41.34326171875,
+      "torch_reserved": 48.0,
+      "warp_pool": 362.98017406463623
+    },
+    "cpu_warnings": 0,
+    "overflow_warnings": []
+  }
+}
