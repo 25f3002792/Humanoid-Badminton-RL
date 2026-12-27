@@ -264,3 +264,89 @@ The two-feed-per-stage smoke run gave mean sparse/shaped scores of
 0.50/8.618 fixed, 0.20/4.276 random, 0.90/14.342 BC and 0.90/14.327 planner.
 All 40 episodes recovered. This stage-balanced integration check cannot
 estimate full-distribution success or the effect of reward choice on learning.
+
+## Phase 5D.1A CUDA demonstration search
+
+Run the paired 256-feed pilot from the checkout. The second command continues
+an interrupted run or rebuilds exports from completed groups.
+
+```bash
+py=~/.venvs/badminton-warp/bin/python
+$py -m g1_badminton.warp_search --feeds 256 --seed 54102 --batch 1024 --output runs/phase5d1a/pilot-54102
+$py -m g1_badminton.warp_search --feeds 256 --seed 54102 --batch 1024 --output runs/phase5d1a/pilot-54102 --resume
+```
+
+Each full-distribution launch uses the curriculum hash partition. The pilot
+contains 205 training and 51 validation launches. Filter by `split` before
+using labels. Reserved launches are excluded. All methods receive the same
+feeds and 128 decisions each, totalling 98,304 scored candidates. Random
+samples all six coordinates uniformly. Sobol uses an independent scramble
+per feed. Hybrid starts with 64 proposals including nominal, available planner
+and cloned actions, forecast offsets, local perturbations and uniform draws.
+Two cross-entropy updates sample 32 actions each from the best eighth of
+the cumulative history (minimum two elites when available). Use `--stages`
+to change all three counts. The comparison budgets follow their sum.
+
+Default inputs are the Phase 4C smoke calibration, Phase 4D large dataset
+and Phase 4E full CPU checkpoint. Use `--no-planner` or `--no-bc` if those
+assets are unavailable. Resume requires matching proposal inputs and settings.
+The environment caches preparation once across all methods. Each flushed
+`progress.jsonl` line commits one feed group (16 feeds by default).
+
+`candidates.jsonl` records seven release values, six normalized actions,
+proposal provenance, shaped reward and scalar outcomes. Missing event
+measurements use null. `successes.jsonl` keeps every legal, recovered return.
+`experts.jsonl` selects one per solved feed across methods by shaped reward,
+then smaller landing error. `summary.json` reports per-split coverage,
+candidate success and mean rewards. Search timing includes first preparation,
+proposal generation, resets and rollouts. It excludes model loading, journal
+writes and export. Memory includes peak Torch allocation and device-wide
+usage sampled after each group.
+
+## Phase 5D.1B.2 adaptive pilot
+
+```bash
+~/.venvs/badminton-warp/bin/python -m g1_badminton.warp_search --mode paired --feeds 256 --seed 54123 --batch 1024 --max-budget 256 --output runs/phase5d1b2/paired-54123
+```
+
+Append `--resume` to continue with identical settings. Paired mode replays
+the same launch panel for adaptive and the original 64/32/32 hybrid. Use
+`--mode adaptive` for adaptive alone. Omitting the mode retains the Phase 5D.1A
+comparison. Each adaptive feed has its own seeded stream. At batch 1024,
+128 feeds share a checkpoint group. Completed feeds leave the active batch.
+
+Adaptive starts with 16 prior, local forecast and uniform proposals.
+Unsolved feeds draw another 16 global actions per round through attempt 64.
+After that, contact failures focus on amplitude and wrist roll, and near
+misses within 10 cm focus on timing and spatial offsets. Both reserve a
+quarter of each full round for uniform exploration. Persistent wide misses
+use all six coordinates globally. The first successful round triggers a
+single 16-action CEM round fitted to successful elites. The cap includes
+refinement and can shorten or exhaust it.
+
+Join `feeds.jsonl` by feed_id across methods for actual budgets, one-based
+first success (null for misses), expert reward and landing error. Candidate
+attempt indices remain zero-based. The methods section of `summary.json`
+aggregates coverage, success, reward quality, budget and scored throughput.
+The first method includes shared preparation time. Padding consumes time
+and contributes zero scored attempts. Compare coverage alongside cost.
+
+## Phase 5D.1C.1 hybrid-only collection
+
+Run each command from the checkout with a fresh output directory. These
+independent seeds produce separate full-distribution panels. The default
+64/32/32 stages score 128 actions per feed, including early successes.
+
+```bash
+py=~/.venvs/badminton-warp/bin/python
+$py -m g1_badminton.warp_search --mode hybrid --feeds 1024 --seed 54132 --batch 1024 --output runs/phase5d1c1/hybrid-1024-54132
+$py -m g1_badminton.warp_search --mode hybrid --feeds 10000 --seed 54133 --batch 1024 --output runs/phase5d1c1/hybrid-10000-54133
+```
+
+Expect 131,072 and 1,280,000 candidates respectively. Append `--resume`
+to the matching command to reuse complete 16-feed groups. The runner checks
+`config.json` before reopening the journal. Keep the journal for recovery.
+Export streams groups from disk into `candidates.jsonl`, `successes.jsonl`,
+`experts.jsonl` and `feeds.jsonl`. Check `summary.json` for unique solved feeds,
+coverage, mean expert reward, candidate throughput, peak Torch allocation
+and sampled device usage. Use the split field to select training records.

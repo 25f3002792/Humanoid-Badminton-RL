@@ -1,0 +1,102 @@
+{
+  "validation": {
+    "adaptive": {
+      "successes": 639,
+      "feeds": 51,
+      "solved": 33,
+      "candidates": 6000,
+      "mean_budget": 117.6470588235294,
+      "coverage": 0.6470588235294118,
+      "mean_reward": 2.213437033520682,
+      "mean_best_reward": 10.672679023008936,
+      "mean_expert_reward": 15.929543337603064,
+      "median_first_success": 2.0,
+      "success_rate": 0.1065
+    },
+    "hybrid": {
+      "successes": 2452,
+      "feeds": 51,
+      "solved": 33,
+      "candidates": 6528,
+      "mean_budget": 128.0,
+      "coverage": 0.6470588235294118,
+      "mean_reward": 6.378535154829588,
+      "mean_best_reward": 10.582059280918664,
+      "mean_expert_reward": 15.93479236457682,
+      "median_first_success": 2.0,
+      "success_rate": 0.3756127450980392
+    },
+    "experts": 34
+  },
+  "train": {
+    "adaptive": {
+      "successes": 2614,
+      "feeds": 205,
+      "solved": 130,
+      "candidates": 24384,
+      "mean_budget": 118.94634146341464,
+      "coverage": 0.6341463414634146,
+      "mean_reward": 2.142121166119736,
+      "mean_best_reward": 10.47398592156488,
+      "mean_expert_reward": 15.928461877738954,
+      "median_first_success": 2.0,
+      "success_rate": 0.1072014435695538
+    },
+    "hybrid": {
+      "successes": 9336,
+      "feeds": 205,
+      "solved": 127,
+      "candidates": 26240,
+      "mean_budget": 128.0,
+      "coverage": 0.6195121951219512,
+      "mean_reward": 6.02466160383948,
+      "mean_best_reward": 10.162992925427297,
+      "mean_expert_reward": 15.93362325055614,
+      "median_first_success": 2.0,
+      "success_rate": 0.35579268292682925
+    },
+    "experts": 130
+  },
+  "feeds": 256,
+  "candidates": 63152,
+  "methods": {
+    "adaptive": {
+      "feeds": 256,
+      "solved": 163,
+      "candidates": 30384,
+      "mean_budget": 118.6875,
+      "coverage": 0.63671875,
+      "mean_reward": 2.156204078323715,
+      "mean_best_reward": 10.513569312868189,
+      "mean_expert_reward": 15.928680823601015,
+      "median_first_success": 2.0,
+      "seconds": 375.0559984619995,
+      "candidates_s": 81.01190255480874,
+      "feeds_s": 0.6825647397982832,
+      "successes": 3253,
+      "success_rate": 0.10706292785676672
+    },
+    "hybrid": {
+      "feeds": 256,
+      "solved": 160,
+      "candidates": 32768,
+      "mean_budget": 128.0,
+      "coverage": 0.625,
+      "mean_reward": 6.09515985032579,
+      "mean_best_reward": 10.246478800935343,
+      "mean_expert_reward": 15.933864380322905,
+      "median_first_success": 2.0,
+      "seconds": 325.42209308100064,
+      "candidates_s": 100.69383946788068,
+      "feeds_s": 0.7866706208428178,
+      "successes": 11788,
+      "success_rate": 0.3597412109375
+    }
+  },
+  "seconds": 700.4791098679998,
+  "candidates_s": 90.15543662950996,
+  "feeds_s": 0.3654641464586165,
+  "batches": 68,
+  "peak_torch_mib": 272.82763671875,
+  "sampled_device_used_mib": 1813.7999992370605
+}

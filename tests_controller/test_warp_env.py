@@ -40,6 +40,15 @@ def test_actions_and_motion(device):
             motion.decode(actions.fill_(bad))
 
 
+def test_planner_withdrawals():
+    motion = BatchedMotion("cpu")
+    branches = branch_times(torch.tensor([2.3, 2.4], dtype=torch.float64))
+    for branch, refs in zip(branches.tolist(), motion.withdrawal(branches), strict=True):
+        withdrawal = Motion(branch, None)
+        expected = np.stack([withdrawal(k*.02)[0] for k in range(1, 301)])
+        np.testing.assert_array_equal(refs.numpy(), expected.astype(np.float32))
+
+
 @pytest.mark.parametrize("reward", [SparseReward(), ShapedReward(), EventReward()])
 def test_reward_parity(reward):
     base = dict(contact=True, contact_x_m=-1., contact_s=2.6, net_s=3., net_clear=True,
@@ -50,9 +59,10 @@ def test_reward_parity(reward):
             dict(base, net_s=2.4, landing_region="out", legal_return=False, truncated=True),
             dict(base, contact=False, legal_return=False, min_miss_m=.03, stroke_slip_m_s=1.),
             dict(base, contact=False, legal_return=False, min_miss_m=.02, truncated=True),
-            dict(base, contact_x_m=.1, legal_return=False, saturation_fraction=.6)]
+            dict(base, contact_x_m=.1, legal_return=False, saturation_fraction=.6),
+            dict(base, abstained=True), dict(base, abstained=True, contact=False, min_miss_m=.02)]
     tensors = {key: torch.tensor([row[key] for row in rows]) for key in base if key != "landing_region"}
-    tensors["landing_region"] = torch.tensor([OPPONENT, OPPONENT, OUT, OUT, OUT, OUT])
+    tensors["landing_region"] = torch.tensor([OPPONENT, OPPONENT, OUT, OUT, OUT, OUT, OPPONENT, OPPONENT])
     terms = reward_components(reward, tensors)
     for i, row in enumerate(rows):
         assert {k: v[i].item() for k, v in terms.items()} == pytest.approx(reward.components(row))

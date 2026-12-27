@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "seed": 54102,
+  "feeds": 256,
+  "stages": [
+    64,
+    32,
+    32
+  ],
+  "batch": 1024,
+  "trials": 16,
+  "checkpoint": "0ec24c54c1e1502f5c7bd27efb39ecc0630c06b5c01dc640a6d493d672fc515c",
+  "calibration": "ccfdc8e73e684163d262dc1ee091fa5441ad0a3215c9dab26b13e79a2a1dfc79",
+  "policy": "607bb1b1308eca671b374997f11906eb212d018283dadc8a2aa1e0daf511b549",
+  "methods": [
+    "random",
+    "sobol",
+    "hybrid"
+  ],
+  "reward": "shaped",
+  "torch": "2.6.0+cu126",
+  "numpy": "2.2.6",
+  "panel": "cbf017f5849c2784fd4cb274733db296c852c81e439b8929016a8545fd0a92a9"
+}

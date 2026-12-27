@@ -113,7 +113,8 @@ def measurements(result):
         recovery_xy_excursion_m=result.get("recovery_xy_excursion_m"))
 
 
-def checkpoint(output, config, resume):
+def checkpoint_rows(output, config, resume):
+    """Stream committed trials so large collections can bound host memory."""
     manifest = output/"config.json"
     path = output/"progress.jsonl"
     if not resume:
@@ -124,15 +125,17 @@ def checkpoint(output, config, resume):
         raise ValueError("Resume requires the original seed, trial count, design and versions")
     # A newline commits one complete trial. Discard only a torn final write.
     with path.open("rb+") as stream:
-        rows = []
-        while line := stream.readline():
+        for index, line in enumerate(iter(stream.readline, b"")):
             if not line.endswith(b"\n"):
                 stream.truncate(stream.tell()-len(line))
                 break
-            rows.append(json.loads(line))
-    if len(rows) > config["trials"]:
-        raise ValueError("Checkpoint exceeds trial count")
-    return rows
+            if index >= config["trials"]:
+                raise ValueError("Checkpoint exceeds trial count")
+            yield json.loads(line)
+
+
+def checkpoint(output, config, resume):
+    return list(checkpoint_rows(output, config, resume))
 
 
 def execute(output, trials, seed, resume=False):

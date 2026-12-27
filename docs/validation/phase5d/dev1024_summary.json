@@ -1,0 +1,60 @@
+{
+  "validation": {
+    "hybrid": {
+      "successes": 8466,
+      "feeds": 205,
+      "solved": 118,
+      "candidates": 26240,
+      "mean_budget": 128.0,
+      "coverage": 0.5756097560975609,
+      "mean_reward": 5.483590967860832,
+      "mean_best_reward": 9.531196137248083,
+      "mean_expert_reward": 15.932747835140017,
+      "median_first_success": 2.0,
+      "success_rate": 0.3226371951219512
+    },
+    "experts": 118
+  },
+  "train": {
+    "hybrid": {
+      "successes": 39275,
+      "feeds": 819,
+      "solved": 530,
+      "candidates": 104832,
+      "mean_budget": 128.0,
+      "coverage": 0.6471306471306472,
+      "mean_reward": 6.326781661072709,
+      "mean_best_reward": 10.62105946740929,
+      "mean_expert_reward": 15.933314536027714,
+      "median_first_success": 2.0,
+      "success_rate": 0.3746470543345543
+    },
+    "experts": 530
+  },
+  "feeds": 1024,
+  "candidates": 131072,
+  "methods": {
+    "hybrid": {
+      "feeds": 1024,
+      "solved": 648,
+      "candidates": 131072,
+      "mean_budget": 128.0,
+      "coverage": 0.6328125,
+      "mean_reward": 6.1579788367480655,
+      "mean_best_reward": 10.402873937445378,
+      "mean_expert_reward": 15.933211340495696,
+      "median_first_success": 2.0,
+      "seconds": 2023.2327977159948,
+      "candidates_s": 64.78344960993402,
+      "feeds_s": 0.5061207000776096,
+      "successes": 47741,
+      "success_rate": 0.36423492431640625
+    }
+  },
+  "seconds": 2023.2503980359834,
+  "candidates_s": 64.78288605663178,
+  "feeds_s": 0.5061162973174358,
+  "batches": 192,
+  "peak_torch_mib": 272.82763671875,
+  "sampled_device_used_mib": 1813.7999992370605
+}

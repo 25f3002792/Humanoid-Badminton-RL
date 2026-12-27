@@ -1,0 +1,131 @@
+{
+  "training": {
+    "cpu": {
+      "training_s": 0.7547730959995533,
+      "best_epoch": 116,
+      "best_loss": 0.08260048925876617,
+      "hardware": "CPU"
+    },
+    "cuda": {
+      "training_s": 3.0490250830007426,
+      "best_epoch": 116,
+      "best_loss": 0.08260048925876617,
+      "hardware": "NVIDIA GeForce RTX 3050 Laptop GPU"
+    }
+  },
+  "evaluation": {
+    "fixed": {
+      "feeds": 205,
+      "mean_reward": 3.2682584723697192,
+      "landings": 187,
+      "mean_landing_error_m": 3.7856065838382444,
+      "median_inference_us": 1.4280012692324817,
+      "p95_inference_us": 2.864000271074474,
+      "withdrawals": 0,
+      "legal_and_recovered": 38,
+      "legal_return": 38,
+      "legal_return_rate": 0.18536585365853658,
+      "contact": 56,
+      "contact_rate": 0.2731707317073171,
+      "recovered": 205,
+      "recovered_rate": 1.0
+    },
+    "random": {
+      "feeds": 205,
+      "mean_reward": 1.8736539620121293,
+      "landings": 194,
+      "mean_landing_error_m": 4.06962927793009,
+      "median_inference_us": 19.295999663881958,
+      "p95_inference_us": 43.31640157033684,
+      "withdrawals": 0,
+      "legal_and_recovered": 20,
+      "legal_return": 20,
+      "legal_return_rate": 0.0975609756097561,
+      "contact": 37,
+      "contact_rate": 0.18048780487804877,
+      "recovered": 205,
+      "recovered_rate": 1.0
+    },
+    "nearest": {
+      "feeds": 205,
+      "mean_reward": 4.860178968933147,
+      "landings": 194,
+      "mean_landing_error_m": 3.3984392048447782,
+      "median_inference_us": 35.34400093485601,
+      "p95_inference_us": 58.836401149164864,
+      "withdrawals": 0,
+      "legal_and_recovered": 59,
+      "legal_return": 59,
+      "legal_return_rate": 0.28780487804878047,
+      "contact": 70,
+      "contact_rate": 0.34146341463414637,
+      "recovered": 205,
+      "recovered_rate": 1.0
+    },
+    "planner": {
+      "feeds": 205,
+      "mean_reward": 5.467564514782735,
+      "landings": 197,
+      "mean_landing_error_m": 3.192158083695376,
+      "median_inference_us": 3472.1199990599416,
+      "p95_inference_us": 13850.891999027224,
+      "withdrawals": 127,
+      "legal_and_recovered": 70,
+      "legal_return": 70,
+      "legal_return_rate": 0.34146341463414637,
+      "contact": 80,
+      "contact_rate": 0.3902439024390244,
+      "recovered": 205,
+      "recovered_rate": 1.0
+    },
+    "bc4": {
+      "feeds": 205,
+      "mean_reward": 6.127632419766308,
+      "landings": 203,
+      "mean_landing_error_m": 3.080747580627067,
+      "median_inference_us": 97.28500299388543,
+      "p95_inference_us": 187.14059988269577,
+      "withdrawals": 0,
+      "legal_and_recovered": 77,
+      "legal_return": 77,
+      "legal_return_rate": 0.375609756097561,
+      "contact": 79,
+      "contact_rate": 0.3853658536585366,
+      "recovered": 205,
+      "recovered_rate": 1.0
+    },
+    "bc6_cpu": {
+      "feeds": 205,
+      "mean_reward": 6.8349480785844365,
+      "landings": 197,
+      "mean_landing_error_m": 2.917450544585788,
+      "median_inference_us": 50.12399924453348,
+      "p95_inference_us": 81.1024016002193,
+      "withdrawals": 0,
+      "legal_and_recovered": 85,
+      "legal_return": 85,
+      "legal_return_rate": 0.4146341463414634,
+      "contact": 93,
+      "contact_rate": 0.45365853658536587,
+      "recovered": 205,
+      "recovered_rate": 1.0
+    },
+    "bc6_cuda": {
+      "feeds": 205,
+      "mean_reward": 6.834962648840963,
+      "landings": 197,
+      "mean_landing_error_m": 2.917452570520852,
+      "median_inference_us": 434.01599759818055,
+      "p95_inference_us": 682.6774028013458,
+      "withdrawals": 0,
+      "legal_and_recovered": 85,
+      "legal_return": 85,
+      "legal_return_rate": 0.4146341463414634,
+      "contact": 93,
+      "contact_rate": 0.45365853658536587,
+      "recovered": 205,
+      "recovered_rate": 1.0
+    }
+  },
+  "evaluation_s": 45.13475379400188
+}

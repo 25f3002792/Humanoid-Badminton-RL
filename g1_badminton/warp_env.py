@@ -7,7 +7,7 @@ from twist_baseline.controller import FrozenPolicy, STAND
 from .cloning import LOW, HIGH
 from .demo import contact_feed
 from .env import EventReward, ForehandEnv
-from .planner import BRANCHES, LEAD
+from .planner import BRANCHES, LEAD, Motion
 from .reachability import X_PLANE
 from .reference import Forehand, INDICES, KEYS, TIMES, WRIST_WEIGHT, place
 from .rewards import ShapedReward, SparseReward
@@ -48,6 +48,16 @@ class BatchedMotion:
         self.stand = tensor(STAND)
         swing = Forehand()
         self.nominal = tensor(np.stack([swing(t)[0] for t in times]))
+        self.withdrawals = None
+
+    def withdrawal(self, branch):
+        """Reuse the scalar planner's two scripted withdrawal trajectories."""
+        if self.withdrawals is None:
+            times = np.arange(1, len(self.t)+1)*.02
+            motions = [Motion(b, None) for b in BRANCHES]
+            values = np.stack([[motion(t)[0] for t in times] for motion in motions])
+            self.withdrawals = torch.as_tensor(values, device=self.t.device, dtype=torch.float32)
+        return self.withdrawals[(branch == BRANCHES[1]).long()]
 
     def decode(self, actions):
         if (actions.ndim != 2 or actions.shape[1] != 6 or actions.device != self.low.device
@@ -81,18 +91,19 @@ class BatchedMotion:
 def reward_components(reward, info):
     """Vectorized reward terms for completed swing decisions."""
     if isinstance(reward, SparseReward):
-        return {"legal_return": info["legal_return"].double()}
+        return {"legal_return": (info["legal_return"] & ~info["abstained"]).double()}
     if isinstance(reward, EventReward):
-        return {name: weight*info[name].double() for name, weight in vars(reward).items()}
+        return {name: weight*(info[name] if name == "fall" else info[name] & ~info["abstained"]).double()
+                for name, weight in vars(reward).items()}
     if not isinstance(reward, ShapedReward):
         raise TypeError("Expected EventReward, SparseReward or ShapedReward")
-    hit = info["contact"] & (info["contact_x_m"] < 0)
+    hit = ~info["abstained"] & info["contact"] & (info["contact_x_m"] < 0)
     crossed = hit & info["net_s"].isfinite() & (info["net_s"] > info["contact_s"])
     clear = crossed & info["net_clear"]
     fault = (crossed & ~clear) | (hit & (info["landing_region"] == OUT))
     complete = ~info["fall"] & ~info["truncated"]
     gap = info["min_miss_m"]
-    miss = ~info["contact"] & complete & (gap >= 0) & (gap < reward.near_radius_m)
+    miss = ~info["abstained"] & ~info["contact"] & complete & (gap >= 0) & (gap < reward.near_radius_m)
     return dict(contact=2*hit.double(), clearance=3*clear.double(),
                 landing=10*(clear & info["legal_return"]).double(),
                 near_miss=torch.where(miss, .5*(1-gap/reward.near_radius_m), 0.),
@@ -233,7 +244,7 @@ class WarpForehandEnv:
         return torch.cat((time[:, None], s.p, s.v), 1), {}
 
     @torch.no_grad()
-    def step(self, actions):
+    def step(self, actions, *, abstain=None):
         if self._closed or not self.ready.any():
             raise gym.error.ResetNeeded("Call reset before each decision")
         actions = torch.as_tensor(actions, device=self.device)
@@ -242,6 +253,11 @@ class WarpForehandEnv:
         params = self.motion.decode(actions)
         branch = branch_times(self.shuttle.release)
         refs = self.motion.references(params, branch)
+        if abstain is not None:
+            abstain = torch.as_tensor(abstain, device=self.device)
+            if abstain.dtype != torch.bool or abstain.shape != self.ready.shape:
+                raise ValueError("Expected one abstention flag per world")
+            refs = torch.where(abstain[:, None, None], self.motion.withdrawal(branch), refs)
         valid = self.ready.clone()
         self.ready.zero_()
         s = self.shuttle
@@ -252,6 +268,8 @@ class WarpForehandEnv:
         info = self._rollout(refs, valid)
         self._restore(fields, previous, ~valid)
         info.update(action=params, branch_s=branch, valid=valid)
+        if abstain is not None:
+            info["abstained"] = abstain & valid
         components = reward_components(self.reward, info)
         for term in components.values():
             term.masked_fill_(~valid, 0)

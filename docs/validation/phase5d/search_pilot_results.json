@@ -1,0 +1,76 @@
+{
+  "validation": {
+    "random": {
+      "feeds": 51,
+      "solved": 32,
+      "successes": 964,
+      "candidates": 6528,
+      "mean_reward": 2.7681244849788724,
+      "mean_best_reward": 10.387013157524194,
+      "coverage": 0.6274509803921569,
+      "success_rate": 0.14767156862745098
+    },
+    "sobol": {
+      "feeds": 51,
+      "solved": 31,
+      "successes": 932,
+      "candidates": 6528,
+      "mean_reward": 2.675478978364174,
+      "mean_best_reward": 10.249608460144778,
+      "coverage": 0.6078431372549019,
+      "success_rate": 0.14276960784313725
+    },
+    "hybrid": {
+      "feeds": 51,
+      "solved": 31,
+      "successes": 2413,
+      "candidates": 6528,
+      "mean_reward": 6.244311275716629,
+      "mean_best_reward": 10.059391977353538,
+      "coverage": 0.6078431372549019,
+      "success_rate": 0.36963848039215685
+    },
+    "experts": 33
+  },
+  "train": {
+    "random": {
+      "feeds": 205,
+      "solved": 118,
+      "successes": 4005,
+      "candidates": 26240,
+      "mean_reward": 2.840146427230776,
+      "mean_best_reward": 9.464552060826048,
+      "coverage": 0.5756097560975609,
+      "success_rate": 0.1526295731707317
+    },
+    "sobol": {
+      "feeds": 205,
+      "solved": 120,
+      "successes": 4057,
+      "candidates": 26240,
+      "mean_reward": 2.869695245179341,
+      "mean_best_reward": 9.581272953837798,
+      "coverage": 0.5853658536585366,
+      "success_rate": 0.15461128048780487
+    },
+    "hybrid": {
+      "feeds": 205,
+      "solved": 124,
+      "successes": 9210,
+      "candidates": 26240,
+      "mean_reward": 5.935072239470801,
+      "mean_best_reward": 9.90821379351094,
+      "coverage": 0.6048780487804878,
+      "success_rate": 0.3509908536585366
+    },
+    "experts": 129
+  },
+  "feeds": 256,
+  "candidates": 98304,
+  "seconds": 1177.6485871340028,
+  "candidates_s": 83.47481674413467,
+  "feeds_s": 0.21738233527118406,
+  "batches": 112,
+  "peak_torch_mib": 272.82763671875,
+  "sampled_device_used_mib": 1813.7999992370605
+}
